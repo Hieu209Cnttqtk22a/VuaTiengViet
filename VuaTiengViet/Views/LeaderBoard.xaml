@@ -100,7 +100,7 @@
         </Style>
     </Window.Resources>
 
-    <Grid Margin="20" x:Name="RootGrid">
+    <Grid Margin="20,0,20,20" x:Name="RootGrid">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>  <!-- top bar -->
             <RowDefinition Height="Auto"/>  <!-- header block -->
@@ -139,7 +139,7 @@
         </Grid>
 
         <!-- Centered header content -->
-    <StackPanel Grid.Row="1" Margin="0,-8,0,6" HorizontalAlignment="Center">
+    <StackPanel Grid.Row="1" Margin="0,-24,0,4" HorizontalAlignment="Center">
             <!-- Crown icon without yellow background -->
             <Grid Width="96" Height="96" Margin="0,0,0,4" Background="Transparent">
                 <TextBlock Text="👑" FontSize="40" VerticalAlignment="Center" HorizontalAlignment="Center"/>
@@ -180,7 +180,7 @@
                       AlternationCount="100000"
                       RowBackground="Transparent"
                       AlternatingRowBackground="Transparent"
-                      RowHeight="40"
+                      MinRowHeight="40"
                       ColumnHeaderHeight="30"
                       HorizontalGridLinesBrush="Transparent"
                       VerticalGridLinesBrush="Transparent"
@@ -206,7 +206,23 @@
                         <Setter Property="BorderBrush" Value="Transparent"/>
                         <Setter Property="SnapsToDevicePixels" Value="True"/>
                         <Setter Property="Padding" Value="0"/>
+                        <Setter Property="MinHeight" Value="40"/>
                         <Style.Triggers>
+                            <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=(ItemsControl.AlternationIndex)}" Value="0">
+                                <Setter Property="FontSize" Value="24"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="MinHeight" Value="56"/>
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=(ItemsControl.AlternationIndex)}" Value="1">
+                                <Setter Property="FontSize" Value="24"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="MinHeight" Value="56"/>
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=(ItemsControl.AlternationIndex)}" Value="2">
+                                <Setter Property="FontSize" Value="24"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="MinHeight" Value="56"/>
+                            </DataTrigger>
                             <Trigger Property="IsMouseOver" Value="True">
                                 <Setter Property="Background" Value="#14FFFFFF"/>
                             </Trigger>

@@ -31,6 +31,11 @@ namespace VuaTiengViet.ViewModels
                 var store = new PlayerDataStore();
                 var list = store.LoadAll() ?? new List<PlayerData>();
 
+                // Bỏ các bản ghi rác không có email (thường sinh ra khi lỗi sync)
+                list = list
+                    .Where(p => p != null && !string.IsNullOrWhiteSpace(p.Email))
+                    .ToList();
+
                 // If DB empty, fallback to JSON file in Data/playerdata.json if present
                 if (list.Count == 0)
                 {
@@ -57,7 +62,7 @@ namespace VuaTiengViet.ViewModels
                         .ToHashSet(StringComparer.OrdinalIgnoreCase);
 
                     return list
-                        .Where(p => p != null)
+                        .Where(p => p != null && !string.IsNullOrWhiteSpace(p.Email))
                         .Select(p => { p.Username ??= ""; return p; })
                         .Where(p => !(p.Email ?? "").Trim().Equals("") ? !admins.Contains((p.Email ?? "").Trim()) : true)
                         .OrderByDescending(p => p.HighestScore)
@@ -68,7 +73,7 @@ namespace VuaTiengViet.ViewModels
                 {
                     // If AuthStore fails for any reason, fall back to showing all non-null players
                     return list
-                        .Where(p => p != null)
+                        .Where(p => p != null && !string.IsNullOrWhiteSpace(p.Email))
                         .Select(p => { p.Username ??= ""; return p; })
                         .OrderByDescending(p => p.HighestScore)
                         .ThenBy(p => p.Username, StringComparer.OrdinalIgnoreCase)
