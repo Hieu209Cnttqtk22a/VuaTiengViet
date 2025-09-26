@@ -15,7 +15,7 @@ namespace VuaTiengViet.ViewModels
 {
     public class Vong2ViewModel : INotifyPropertyChanged
     {
-        public enum AiUseResult { Failed, NotEnoughCoins, Pushed, AutoSkipped }
+    public enum AiUseResult { Failed, NotEnoughCoins, Pushed, AutoSkipped, LimitReached }
         // ===== Services & player =====
         private readonly PlayerDataStore _playerStore = new();
         private PlayerData? _player = new();
@@ -170,8 +170,13 @@ namespace VuaTiengViet.ViewModels
         public ICommand SkipCommand { get; }
 
         // Controls whether skip is available for the current question
-        public bool CanSkip { get; private set; } = true;
-        public bool Can5050 { get; private set; } = false; // Not applicable in Vòng 2, keep for binding compatibility
+    public bool CanSkip { get; private set; } = true;
+    public bool Can5050 { get; private set; } = false; // Not applicable in Vòng 2, keep for binding compatibility
+    private const int MaxAiUsesPerRound = 5;
+    private int _aiUses = 0;
+    public int AiUsesLeft => Math.Max(0, MaxAiUsesPerRound - _aiUses);
+    public bool CanUseAI => !Answered && _aiUses < MaxAiUsesPerRound;
+    public string AiTooltip => $"AI còn {AiUsesLeft} lần";
 
         // State for view/control flow
         public bool Answered { get; private set; } = false;
@@ -220,6 +225,10 @@ namespace VuaTiengViet.ViewModels
             Score = 0;
                 _correctStreak = 0;
             QuestionIndex = -1;
+            _aiUses = 0;
+            OnPropertyChanged(nameof(AiUsesLeft));
+            OnPropertyChanged(nameof(CanUseAI));
+            OnPropertyChanged(nameof(AiTooltip));
             NextQuestion();
         }
 
@@ -239,6 +248,7 @@ namespace VuaTiengViet.ViewModels
             CanSkip = true;
             OnPropertyChanged(nameof(Answered));
             OnPropertyChanged(nameof(CanSkip));
+            OnPropertyChanged(nameof(CanUseAI));
 
             QuestionIndex++;
             if (QuestionIndex >= TotalQuestions)
@@ -287,11 +297,17 @@ namespace VuaTiengViet.ViewModels
             // Skipping breaks the correct streak
             _correctStreak = 0;
             OnPropertyChanged(nameof(Answered));
+            OnPropertyChanged(nameof(CanUseAI));
         }
 
         // ===== AI Assist (replaces 50:50): costs 30 coins, pushes 1 correct char; if >60% filled then auto-skip (no points)
         public AiUseResult UseAI()
         {
+            if (_aiUses >= MaxAiUsesPerRound)
+            {
+                OnToast?.Invoke($"AI đã dùng hết {MaxAiUsesPerRound} lần trong ván này.");
+                return AiUseResult.LimitReached;
+            }
             if (_player == null) return AiUseResult.Failed;
             // Admins bypass coin cost for AI
             if (!IsAdmin)
@@ -331,6 +347,11 @@ namespace VuaTiengViet.ViewModels
                 RaisePlayerTexts();
             }
 
+            _aiUses++;
+            OnPropertyChanged(nameof(AiUsesLeft));
+            OnPropertyChanged(nameof(CanUseAI));
+            OnPropertyChanged(nameof(AiTooltip));
+
             // Push character
             slot.IsTaken = true;
             CurrentAnswerChars.Add(slot);
@@ -345,6 +366,7 @@ namespace VuaTiengViet.ViewModels
                 CanSkip = false;
                 OnPropertyChanged(nameof(Answered));
                 OnPropertyChanged(nameof(CanSkip));
+                OnPropertyChanged(nameof(CanUseAI));
                 return AiUseResult.AutoSkipped;
             }
 
@@ -409,6 +431,7 @@ namespace VuaTiengViet.ViewModels
             CanSkip = false;
             OnPropertyChanged(nameof(Answered));
             OnPropertyChanged(nameof(CanSkip));
+            OnPropertyChanged(nameof(CanUseAI));
             return isCorrect;
         }
 

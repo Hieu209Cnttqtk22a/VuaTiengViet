@@ -142,14 +142,17 @@ namespace VuaTiengViet.ViewModels
         public bool Answered { get; private set; } = false;
 
         public OptionVisualState[] OptionStates { get; } = new OptionVisualState[4];
-        public bool CanNext { get; private set; }
-        public bool Can5050 { get; private set; }
+    public bool CanNext { get; private set; }
+    public bool Can5050 { get; private set; }
         public bool CanSkip { get; private set; }
         public string FeedbackText { get; private set; } = "";
 
         private string[] _displayOptions = new string[4];
         private int _displayCorrectIndex = -1;
         private int _correctStreak = 0;
+
+    private const int MaxFiftyFiftyUsesPerRound = 5;
+    private int _fiftyFiftyUses = 0;
 
         public event PropertyChangedEventHandler? PropertyChanged;
         public event Action? OnGameEnded;
@@ -427,6 +430,7 @@ namespace VuaTiengViet.ViewModels
             CurrentIndex = -1;
             Score = 0;
             _correctStreak = 0;
+            _fiftyFiftyUses = 0;
 
             NextQuestion();
             Info("V1 NextQuestion called from StartGame");
@@ -442,7 +446,7 @@ namespace VuaTiengViet.ViewModels
             Array.Fill(OptionStates, OptionVisualState.Normal);
             Answered = false;
             CanNext = false;
-            Can5050 = true;
+            Can5050 = _fiftyFiftyUses < MaxFiftyFiftyUsesPerRound;
             CanSkip = true;
 
             CurrentIndex++;
@@ -545,7 +549,20 @@ namespace VuaTiengViet.ViewModels
 
         public void FiftyFifty()
         {
-            if (!Can5050 || Answered || !HasValidAnswer) return;
+            if (!Can5050 || Answered || !HasValidAnswer)
+            {
+                if (!Answered && _fiftyFiftyUses >= MaxFiftyFiftyUsesPerRound)
+                    OnToast?.Invoke($"50:50 đã dùng hết {MaxFiftyFiftyUsesPerRound} lần trong ván này.");
+                return;
+            }
+
+            if (_fiftyFiftyUses >= MaxFiftyFiftyUsesPerRound)
+            {
+                OnToast?.Invoke($"50:50 đã dùng hết {MaxFiftyFiftyUsesPerRound} lần trong ván này.");
+                Can5050 = false;
+                RaiseAll();
+                return;
+            }
 
             if (!IsAdmin)
             {
@@ -570,6 +587,9 @@ namespace VuaTiengViet.ViewModels
                 wrong.RemoveAt(i);
             }
 
+            _fiftyFiftyUses++;
+            if (_fiftyFiftyUses >= MaxFiftyFiftyUsesPerRound)
+                Can5050 = false;
             Can5050 = false;
             RaiseAll();
         }
@@ -672,7 +692,7 @@ namespace VuaTiengViet.ViewModels
             Array.Fill(OptionStates, OptionVisualState.Normal);
             Answered = false;
             CanNext = false;
-            Can5050 = true;
+            Can5050 = _fiftyFiftyUses < MaxFiftyFiftyUsesPerRound;
             CanSkip = true;
             FeedbackText = "";
 
@@ -719,8 +739,13 @@ namespace VuaTiengViet.ViewModels
             OnPropertyChanged(nameof(CanSkip));
             OnPropertyChanged(nameof(FeedbackText));
             OnPropertyChanged(nameof(OptionStates));
+            OnPropertyChanged(nameof(FiftyFiftyUsesRemaining));
+            OnPropertyChanged(nameof(FiftyFiftyTooltip));
             RaisePlayerTexts();
         }
+
+        public int FiftyFiftyUsesRemaining => Math.Max(0, MaxFiftyFiftyUsesPerRound - _fiftyFiftyUses);
+        public string FiftyFiftyTooltip => $"50/50 còn {FiftyFiftyUsesRemaining} lần";
 
         private void OnPropertyChanged([CallerMemberName] string? name = null)
             => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));

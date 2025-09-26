@@ -249,6 +249,10 @@ namespace VuaTiengViet.Views
                         afterAction: () => { try { _vm.NextQuestion(); } catch { } },
                         hideIcon: false, highlightToken: ">60%", subline: "Không tính điểm", colorizeIcon: false);
                     break;
+                case Vong2ViewModel.AiUseResult.LimitReached:
+                    ShowPopup("AI đã dùng hết 5 lần trong ván này", "🤖", new SolidColorBrush(Color.FromRgb(245, 158, 11)),
+                        afterAction: () => { }, hideIcon: false, highlightToken: null, subline: null, colorizeIcon: false);
+                    break;
                 default:
                     ShowPopup("AI không thể đẩy ký tự lúc này", "🤖", new SolidColorBrush(Color.FromRgb(239, 68, 68)),
                         afterAction: () => { }, hideIcon: false, highlightToken: null, subline: null, colorizeIcon: false);

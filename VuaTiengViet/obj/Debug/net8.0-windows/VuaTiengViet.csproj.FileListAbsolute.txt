@@ -117,3 +117,4 @@ c:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj
 c:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj\Debug\net8.0-windows\Views\RegisterWindow.baml
 c:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj\Debug\net8.0-windows\Admin\ManageQuestions.baml
 c:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj\Debug\net8.0-windows\Admin\ManageQuestions.g.cs
+c:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj\Debug\net8.0-windows\VuaTiengViet.sourcelink.json

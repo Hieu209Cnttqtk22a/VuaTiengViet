@@ -360,7 +360,7 @@
                                         <TextBlock Text="Tạm dừng" FontSize="18" VerticalAlignment="Center" Foreground="White"/>
                                     </StackPanel>
                                 </Button>
-                                <Button x:Name="Btn5050" Style="{StaticResource SecondaryButton}" IsEnabled="True">
+                                <Button x:Name="Btn5050" Style="{StaticResource SecondaryButton}" IsEnabled="{Binding CanUseAI}" ToolTip="{Binding AiTooltip}">
                                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
                                         <!-- Lightbulb icon (white) -->
                                         <Grid Width="18" Height="18" Margin="0,0,8,0" VerticalAlignment="Center">
