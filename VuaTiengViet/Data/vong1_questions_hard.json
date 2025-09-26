@@ -1,0 +1,1002 @@
+[
+  {
+    "Q": "Đói ăn vụng, ... làm liều",
+    "Options": [
+      "Hèn",
+      "Túng",
+      "Tính",
+      "Hay"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Ở chi hai dạ ba lòng, Dạ cam thì ngọt, dạ bòng thì ...",
+    "Options": [
+      "Chua",
+      "Đắng",
+      "Chát",
+      "Lạt"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Trầu này đủ vỏ, đủ ... Đủ cau, đủ thuốc, đủ mùi xạ hương",
+    "Options": [
+      "Lòng",
+      "Cay",
+      "Đắng",
+      "Vôi"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Đẫ từng ăn bát cơm đầy. Đã từng ... đói cả ngày chẳng ăn",
+    "Options": [
+      "Bụng",
+      "Miệng",
+      "Tay",
+      "Lưỡi"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Trách anh sao vội ra về. Để cho giông bão ê ... trong em",
+    "Options": [
+      "Chê",
+      "Chè",
+      "Chề",
+      "Chệ"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Ở nuôi cha mẹ trọn niềm, Bao giờ trăng khuyết ... ... sẽ hay",
+    "Options": [
+      "Lưỡi Liền",
+      "Lưỡi Liềm",
+      "Lưỡi Liêm",
+      "Liềm Lưỡi"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "hoàn thành cụm từ sau: 'D_i d_ng _ă_ t_",
+    "Options": [
+      "a, o, b, i, o",
+      "a, o, v, n, ự",
+      "a, o, d, t, u",
+      "o, a, r, n, ự"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Tiền nghìn ... ...",
+    "Options": [
+      "Bạc vạn",
+      "Bạc vàng",
+      "Bạc ngàn",
+      "Bậc vạn"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Vật gì càng nhiều lỗ càng giữ được nước?",
+    "Options": [
+      "Tấm vải",
+      "Cái rổ",
+      "Miếng bọt biển",
+      "Áo len"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chìa khóa để mở miệng người khác là gì?",
+    "Options": [
+      "Quà",
+      "Tiền",
+      "Nụ cười",
+      "Im lặng"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Thứ gì càng bị lấy cắp càng lớn?",
+    "Options": [
+      "Bí mật",
+      "Đá",
+      "Tiền",
+      "Bánh"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Khi nào một cánh cửa không còn là cánh cửa?",
+    "Options": [
+      "Khi nó hỏng",
+      "Khi nó mở hé",
+      "Khi khóa",
+      "Khi sơn lại"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Cái gì có thể mang tiếng nhưng không có tai?",
+    "Options": [
+      "Tiếng vang",
+      "Đàn violon",
+      "Sóng radio",
+      "Cái loa"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Cái gì có thể bị bắt nhưng không thể ném?",
+    "Options": [
+      "Cảm lạnh",
+      "Bướm",
+      "Bóng",
+      "Cá"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Cái gì có giường nhưng không ngủ?",
+    "Options": [
+      "Cây",
+      "Đồng hồ",
+      "Khách sạn",
+      "Con sông"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Cái gì có thành phố nhưng không có nhà, sông mà không có nước?",
+    "Options": [
+      "Bản đồ",
+      "Kế hoạch",
+      "Tranh vẽ",
+      "Ảnh chụp"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Bạn chỉ có thể có nó sau khi cho đi. Là gì?",
+    "Options": [
+      "Quà",
+      "Bí mật",
+      "Tiền",
+      "Lời tha thứ"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Thứ gì ai cũng có nhưng hiếm khi dùng đúng cách?",
+    "Options": [
+      "Đôi tay",
+      "Thời gian",
+      "Giọng nói",
+      "Tiền lẻ"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Cái gì có thể bị bẻ nhưng không cầm nắm?",
+    "Options": [
+      "Lời hứa",
+      "Kẹo",
+      "Que kem",
+      "Bút chì"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Cái gì có chân nhưng không di chuyển?",
+    "Options": [
+      "Bàn",
+      "Ghế",
+      "Giường",
+      "Cột đèn"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Bạn thấy người lạ ngất xỉu nơi công cộng, việc đầu tiên nên làm là gì?",
+    "Options": [
+      "Quay video",
+      "Di chuyển nạn nhân ngay",
+      "Đưa nước ngọt",
+      "Đảm bảo an toàn và gọi trợ giúp"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Bạn nhặt được ví tiền có giấy tờ, cách xử lý đúng nhất?",
+    "Options": [
+      "Liên hệ trả lại qua thông tin giấy tờ",
+      "Bỏ mặc",
+      "Lấy tiền, bỏ ví",
+      "Giữ lại dùng tạm"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Tin nhắn lạ yêu cầu cung cấp mã OTP, bạn nên?",
+    "Options": [
+      "Cung cấp ngay để tránh khóa",
+      "Chia sẻ cho bạn bè xem",
+      "Không cung cấp và báo xấu/lừa đảo",
+      "Bấm vào liên kết lạ"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Bạn nhận cuộc gọi tự xưng ngân hàng yêu cầu mật khẩu, bạn nên?",
+    "Options": [
+      "Gửi email mật khẩu",
+      "Từ chối, liên hệ qua kênh chính thức",
+      "Nhắn bạn bè hỏi",
+      "Cung cấp ngay"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Bạn cần góp ý thẳng thắn với bạn cùng lớp, cách nói phù hợp?",
+    "Options": [
+      "Chỉ trích trước đám đông",
+      "Nói rõ vấn đề và tôn trọng",
+      "Im lặng mãi",
+      "Mỉa mai trên mạng"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu dùng 'tuy nhiên' đúng:",
+    "Options": [
+      "Tuy nhiên trời mưa chúng em vẫn đi học.",
+      "Trời mưa tuy nhiên, chúng em vẫn đi học.",
+      "Trời mưa, tuy nhiên chúng em vẫn đi học.",
+      "Trời mưa, chúng em tuy nhiên vẫn đi học."
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn câu dùng 'mặc dù... nhưng...' đúng:",
+    "Options": [
+      "Trời mưa mặc dù nhưng chúng em vẫn đi học.",
+      "Chúng em mặc dù vẫn đi học nhưng trời mưa.",
+      "Mặc dù nhưng trời mưa chúng em vẫn đi học.",
+      "Mặc dù trời mưa nhưng chúng em vẫn đi học."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Một người mặc đồ đen, không đèn, đi trên đường nông thôn; một chiếc xe đen không bật đèn đi tới nhưng vẫn tránh được. Vì sao?",
+    "Options": [
+      "Ban ngày",
+      "Có biển cảnh báo",
+      "May mắn",
+      "Tài xế có mắt thần"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Bạn vào phòng chỉ có một que diêm, trong phòng có đèn dầu, bếp củi, bếp than. Bạn thắp gì trước?",
+    "Options": [
+      "Que diêm",
+      "Bếp củi",
+      "Đèn dầu",
+      "Bếp than"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Nếu có một thứ của bạn, người khác có thể làm nhưng bạn không thể ở cùng lúc, đó là gì?",
+    "Options": [
+      "Chụp ảnh bạn",
+      "Ăn cơm của bạn",
+      "Đọc sách của bạn",
+      "Đi giày của bạn"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Cái gì có một mắt nhưng không nhìn thấy?",
+    "Options": [
+      "Cơn lốc",
+      "Cây kim",
+      "Cá voi",
+      "Cơn bão"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Thứ gì bạn càng giặt càng bẩn?",
+    "Options": [
+      "Nước",
+      "Thảm",
+      "Quần áo",
+      "Bàn"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Người ta mua để ăn nhưng không ăn được, là gì?",
+    "Options": [
+      "Giấy ăn",
+      "Nồi",
+      "Đĩa",
+      "Muỗng"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Bạn có thể nghe mà không bao giờ nhìn thấy, chạm được. Là gì?",
+    "Options": [
+      "Mùi hương",
+      "Sóng",
+      "Âm thanh",
+      "Gió"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Cánh cửa nào không mở được?",
+    "Options": [
+      "Cửa cuốn",
+      "Cửa sổ",
+      "Cửa hàng",
+      "Cửa gió"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Vật gì càng nhiều lỗ càng giữ được nước?",
+    "Options": [
+      "Tấm vải",
+      "Miếng bọt biển",
+      "Cái rổ",
+      "Áo len"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chìa khóa để mở miệng người khác là gì?",
+    "Options": [
+      "Quà",
+      "Nụ cười",
+      "Tiền",
+      "Im lặng"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Thứ gì càng bị lấy cắp càng lớn?",
+    "Options": [
+      "Bánh",
+      "Bí mật",
+      "Tiền",
+      "Đá"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Khi nào một cánh cửa không còn là cánh cửa?",
+    "Options": [
+      "Khi khóa",
+      "Khi nó mở hé",
+      "Khi nó hỏng",
+      "Khi sơn lại"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Cái gì có thể mang tiếng nhưng không có tai?",
+    "Options": [
+      "Cái loa",
+      "Sóng radio",
+      "Đàn violon",
+      "Tiếng vang"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Cái gì có thể bị bắt nhưng không thể ném?",
+    "Options": [
+      "Bóng",
+      "Cảm lạnh",
+      "Bướm",
+      "Cá"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Cái gì có giường nhưng không ngủ?",
+    "Options": [
+      "Đồng hồ",
+      "Khách sạn",
+      "Cây",
+      "Con sông"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Cái gì có thành phố nhưng không có nhà, sông mà không có nước?",
+    "Options": [
+      "Ảnh chụp",
+      "Kế hoạch",
+      "Bản đồ",
+      "Tranh vẽ"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Bạn chỉ có thể có nó sau khi cho đi. Là gì?",
+    "Options": [
+      "Lời tha thứ",
+      "Bí mật",
+      "Tiền",
+      "Quà"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Thứ gì ai cũng có nhưng hiếm khi dùng đúng cách?",
+    "Options": [
+      "Thời gian",
+      "Tiền lẻ",
+      "Giọng nói",
+      "Đôi tay"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Cái gì có thể bị bẻ nhưng không cầm nắm?",
+    "Options": [
+      "Kẹo",
+      "Lời hứa",
+      "Que kem",
+      "Bút chì"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Cái gì có chân nhưng không di chuyển?",
+    "Options": [
+      "Cột đèn",
+      "Giường",
+      "Ghế",
+      "Bàn"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Bạn thấy người lạ ngất xỉu nơi công cộng, việc đầu tiên nên làm là gì?",
+    "Options": [
+      "Quay video",
+      "Di chuyển nạn nhân ngay",
+      "Đảm bảo an toàn và gọi trợ giúp",
+      "Đưa nước ngọt"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Bạn nhặt được ví tiền có giấy tờ, cách xử lý đúng nhất?",
+    "Options": [
+      "Giữ lại dùng tạm",
+      "Lấy tiền, bỏ ví",
+      "Bỏ mặc",
+      "Liên hệ trả lại qua thông tin giấy tờ"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Tin nhắn lạ yêu cầu cung cấp mã OTP, bạn nên?",
+    "Options": [
+      "Cung cấp ngay để tránh khóa",
+      "Chia sẻ cho bạn bè xem",
+      "Bấm vào liên kết lạ",
+      "Không cung cấp và báo xấu/lừa đảo"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Bạn nhận cuộc gọi tự xưng ngân hàng yêu cầu mật khẩu, bạn nên?",
+    "Options": [
+      "Từ chối, liên hệ qua kênh chính thức",
+      "Cung cấp ngay",
+      "Nhắn bạn bè hỏi",
+      "Gửi email mật khẩu"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Bạn cần góp ý thẳng thắn với bạn cùng lớp, cách nói phù hợp?",
+    "Options": [
+      "Chỉ trích trước đám đông",
+      "Mỉa mai trên mạng",
+      "Im lặng mãi",
+      "Nói rõ vấn đề và tôn trọng"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn câu dùng 'tuy nhiên' đúng:",
+    "Options": [
+      "Trời mưa, chúng em tuy nhiên vẫn đi học.",
+      "Tuy nhiên trời mưa chúng em vẫn đi học.",
+      "Trời mưa, tuy nhiên chúng em vẫn đi học.",
+      "Trời mưa tuy nhiên, chúng em vẫn đi học."
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn câu dùng 'mặc dù... nhưng...' đúng:",
+    "Options": [
+      "Chúng em mặc dù vẫn đi học nhưng trời mưa.",
+      "Mặc dù nhưng trời mưa chúng em vẫn đi học.",
+      "Trời mưa mặc dù nhưng chúng em vẫn đi học.",
+      "Mặc dù trời mưa nhưng chúng em vẫn đi học."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Một người mặc đồ đen, không đèn, đi trên đường nông thôn; một chiếc xe đen không bật đèn đi tới nhưng vẫn tránh được. Vì sao?",
+    "Options": [
+      "Có biển cảnh báo",
+      "Tài xế có mắt thần",
+      "Ban ngày",
+      "May mắn"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Bạn vào phòng chỉ có một que diêm, trong phòng có đèn dầu, bếp củi, bếp than. Bạn thắp gì trước?",
+    "Options": [
+      "Bếp than",
+      "Đèn dầu",
+      "Bếp củi",
+      "Que diêm"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Nếu có một thứ của bạn, người khác có thể làm nhưng bạn không thể ở cùng lúc, đó là gì?",
+    "Options": [
+      "Đi giày của bạn",
+      "Chụp ảnh bạn",
+      "Ăn cơm của bạn",
+      "Đọc sách của bạn"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Cái gì có một mắt nhưng không nhìn thấy?",
+    "Options": [
+      "Cá voi",
+      "Cây kim",
+      "Cơn bão",
+      "Cơn lốc"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Thứ gì bạn càng giặt càng bẩn?",
+    "Options": [
+      "Quần áo",
+      "Thảm",
+      "Nước",
+      "Bàn"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Người ta mua để ăn nhưng không ăn được, là gì?",
+    "Options": [
+      "Muỗng",
+      "Nồi",
+      "Giấy ăn",
+      "Đĩa"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Bạn có thể nghe mà không bao giờ nhìn thấy, chạm được. Là gì?",
+    "Options": [
+      "Mùi hương",
+      "Âm thanh",
+      "Sóng",
+      "Gió"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Cánh cửa nào không mở được?",
+    "Options": [
+      "Cửa cuốn",
+      "Cửa hàng",
+      "Cửa gió",
+      "Cửa sổ"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Vật gì càng nhiều lỗ càng giữ được nước?",
+    "Options": [
+      "Tấm vải",
+      "Miếng bọt biển",
+      "Áo len",
+      "Cái rổ"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chìa khóa để mở miệng người khác là gì?",
+    "Options": [
+      "Nụ cười",
+      "Quà",
+      "Tiền",
+      "Im lặng"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Thứ gì càng bị lấy cắp càng lớn?",
+    "Options": [
+      "Tiền",
+      "Bí mật",
+      "Đá",
+      "Bánh"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Khi nào một cánh cửa không còn là cánh cửa?",
+    "Options": [
+      "Khi sơn lại",
+      "Khi khóa",
+      "Khi nó mở hé",
+      "Khi nó hỏng"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Cái gì có thể mang tiếng nhưng không có tai?",
+    "Options": [
+      "Tiếng vang",
+      "Đàn violon",
+      "Cái loa",
+      "Sóng radio"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Cái gì có thể bị bắt nhưng không thể ném?",
+    "Options": [
+      "Cảm lạnh",
+      "Cá",
+      "Bướm",
+      "Bóng"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Cái gì có giường nhưng không ngủ?",
+    "Options": [
+      "Cây",
+      "Khách sạn",
+      "Con sông",
+      "Đồng hồ"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Cái gì có thành phố nhưng không có nhà, sông mà không có nước?",
+    "Options": [
+      "Tranh vẽ",
+      "Kế hoạch",
+      "Ảnh chụp",
+      "Bản đồ"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Bạn chỉ có thể có nó sau khi cho đi. Là gì?",
+    "Options": [
+      "Quà",
+      "Bí mật",
+      "Lời tha thứ",
+      "Tiền"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Thứ gì ai cũng có nhưng hiếm khi dùng đúng cách?",
+    "Options": [
+      "Tiền lẻ",
+      "Thời gian",
+      "Đôi tay",
+      "Giọng nói"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Cái gì có thể bị bẻ nhưng không cầm nắm?",
+    "Options": [
+      "Kẹo",
+      "Bút chì",
+      "Lời hứa",
+      "Que kem"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Cái gì có chân nhưng không di chuyển?",
+    "Options": [
+      "Giường",
+      "Bàn",
+      "Ghế",
+      "Cột đèn"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Bạn thấy người lạ ngất xỉu nơi công cộng, việc đầu tiên nên làm là gì?",
+    "Options": [
+      "Di chuyển nạn nhân ngay",
+      "Đảm bảo an toàn và gọi trợ giúp",
+      "Quay video",
+      "Đưa nước ngọt"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Bạn nhặt được ví tiền có giấy tờ, cách xử lý đúng nhất?",
+    "Options": [
+      "Bỏ mặc",
+      "Liên hệ trả lại qua thông tin giấy tờ",
+      "Giữ lại dùng tạm",
+      "Lấy tiền, bỏ ví"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Tin nhắn lạ yêu cầu cung cấp mã OTP, bạn nên?",
+    "Options": [
+      "Chia sẻ cho bạn bè xem",
+      "Bấm vào liên kết lạ",
+      "Không cung cấp và báo xấu/lừa đảo",
+      "Cung cấp ngay để tránh khóa"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Bạn nhận cuộc gọi tự xưng ngân hàng yêu cầu mật khẩu, bạn nên?",
+    "Options": [
+      "Cung cấp ngay",
+      "Gửi email mật khẩu",
+      "Từ chối, liên hệ qua kênh chính thức",
+      "Nhắn bạn bè hỏi"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Bạn cần góp ý thẳng thắn với bạn cùng lớp, cách nói phù hợp?",
+    "Options": [
+      "Nói rõ vấn đề và tôn trọng",
+      "Chỉ trích trước đám đông",
+      "Mỉa mai trên mạng",
+      "Im lặng mãi"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn câu dùng 'tuy nhiên' đúng:",
+    "Options": [
+      "Trời mưa, chúng em tuy nhiên vẫn đi học.",
+      "Trời mưa, tuy nhiên chúng em vẫn đi học.",
+      "Trời mưa tuy nhiên, chúng em vẫn đi học.",
+      "Tuy nhiên trời mưa chúng em vẫn đi học."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu dùng 'mặc dù... nhưng...' đúng:",
+    "Options": [
+      "Chúng em mặc dù vẫn đi học nhưng trời mưa.",
+      "Mặc dù nhưng trời mưa chúng em vẫn đi học.",
+      "Trời mưa mặc dù nhưng chúng em vẫn đi học.",
+      "Mặc dù trời mưa nhưng chúng em vẫn đi học."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Một người mặc đồ đen, không đèn, đi trên đường nông thôn; một chiếc xe đen không bật đèn đi tới nhưng vẫn tránh được. Vì sao?",
+    "Options": [
+      "Ban ngày",
+      "May mắn",
+      "Có biển cảnh báo",
+      "Tài xế có mắt thần"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Bạn vào phòng chỉ có một que diêm, trong phòng có đèn dầu, bếp củi, bếp than. Bạn thắp gì trước?",
+    "Options": [
+      "Bếp củi",
+      "Đèn dầu",
+      "Que diêm",
+      "Bếp than"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Nếu có một thứ của bạn, người khác có thể làm nhưng bạn không thể ở cùng lúc, đó là gì?",
+    "Options": [
+      "Đọc sách của bạn",
+      "Chụp ảnh bạn",
+      "Ăn cơm của bạn",
+      "Đi giày của bạn"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Cái gì có một mắt nhưng không nhìn thấy?",
+    "Options": [
+      "Cơn lốc",
+      "Cá voi",
+      "Cơn bão",
+      "Cây kim"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Thứ gì bạn càng giặt càng bẩn?",
+    "Options": [
+      "Nước",
+      "Thảm",
+      "Quần áo",
+      "Bàn"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Người ta mua để ăn nhưng không ăn được, là gì?",
+    "Options": [
+      "Muỗng",
+      "Đĩa",
+      "Giấy ăn",
+      "Nồi"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Bạn có thể nghe mà không bao giờ nhìn thấy, chạm được. Là gì?",
+    "Options": [
+      "Sóng",
+      "Mùi hương",
+      "Âm thanh",
+      "Gió"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Cánh cửa nào không mở được?",
+    "Options": [
+      "Cửa hàng",
+      "Cửa cuốn",
+      "Cửa sổ",
+      "Cửa gió"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Vật gì càng nhiều lỗ càng giữ được nước?",
+    "Options": [
+      "Tấm vải",
+      "Cái rổ",
+      "Miếng bọt biển",
+      "Áo len"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chìa khóa để mở miệng người khác là gì?",
+    "Options": [
+      "Tiền",
+      "Im lặng",
+      "Nụ cười",
+      "Quà"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Thứ gì càng bị lấy cắp càng lớn?",
+    "Options": [
+      "Tiền",
+      "Đá",
+      "Bí mật",
+      "Bánh"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Khi nào một cánh cửa không còn là cánh cửa?",
+    "Options": [
+      "Khi sơn lại",
+      "Khi nó hỏng",
+      "Khi khóa",
+      "Khi nó mở hé"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Cái gì có thể mang tiếng nhưng không có tai?",
+    "Options": [
+      "Tiếng vang",
+      "Đàn violon",
+      "Sóng radio",
+      "Cái loa"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Cái gì có thể bị bắt nhưng không thể ném?",
+    "Options": [
+      "Bướm",
+      "Bóng",
+      "Cảm lạnh",
+      "Cá"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Cái gì có giường nhưng không ngủ?",
+    "Options": [
+      "Khách sạn",
+      "Đồng hồ",
+      "Con sông",
+      "Cây"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Cái gì có thành phố nhưng không có nhà, sông mà không có nước?",
+    "Options": [
+      "Kế hoạch",
+      "Tranh vẽ",
+      "Bản đồ",
+      "Ảnh chụp"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Bạn chỉ có thể có nó sau khi cho đi. Là gì?",
+    "Options": [
+      "Lời tha thứ",
+      "Quà",
+      "Tiền",
+      "Bí mật"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Thứ gì ai cũng có nhưng hiếm khi dùng đúng cách?",
+    "Options": [
+      "Đôi tay",
+      "Giọng nói",
+      "Thời gian",
+      "Tiền lẻ"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Cái gì có thể bị bẻ nhưng không cầm nắm?",
+    "Options": [
+      "Kẹo",
+      "Lời hứa",
+      "Que kem",
+      "Bút chì"
+    ],
+    "AnswerIndex": 1
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "Q": "Gợi ý: Mất hết tiền của, không còn gì.",
+    "Tips": "N/Ắ/A/R/Y/À/G/T/Ủ",
+    "Answer": "TRẮNGTAY"
+  },
+  {
+    "Q": "Gợi ý: Đến thời điểm chín chắn, thích hợp để làm việc gì đó.",
+    "Tips": "Ủ/M/Í/C/Ồ/H/U/I/N/Ờ",
+    "Answer": "CHÍNMUỒI"
+  },
+  {
+    "Q": "Gợi ý: Tính toán gần đúng, không chính xác tuyệt đối.",
+    "Tips": "Ú/N/Ư/C/H/Í/Ớ/Ẽ/T",
+    "Answer": "ƯỚCTÍNH"
+  },
+  {
+    "Q": "Gợi ý: Tăng thêm số lượng hoặc quy mô (sản xuất, chăn nuôi…).",
+    "Tips": "T/Đ/Ă/G/I/Y/A/N",
+    "Answer": "TĂNGGIA"
+  },
+  {
+    "Q": "Gợi ý: Tròn một tháng tuổi (thường nói về trẻ sơ sinh).",
+    "Tips": "T/N/Ầ/Y/G/Á/H/Đ/I/Ỳ",
+    "Answer": "ĐẦYTHÁNG"
+  },
+  {
+    "Q": "Gợi ý: Ăn quá no; dùng quá nhiều nên chán.",
+    "Tips": "C/B/V/T/Ộ/H/I/Ự/Ỡ",
+    "Answer": "BỘITHỰC"
+  },
+  {
+    "Q": "Gợi ý: Có nhiều lắm, không hề hiếm.",
+    "Tips": "G/H/Ì/I/Ế/T/Ề/Ỳ/U",
+    "Answer": "THIẾUGÌ"
+  },
+  {
+    "Q": "Gợi ý: Chỉ người thân hình mập mạp, đầy đặn.",
+    "Tips": "Ũ/O/Y/É/U/A/B/Q/T",
+    "Answer": "BÉOQUAY"
+  },
+  {
+    "Q": "Gợi ý: Mất bình tĩnh, lung lay ý chí.",
+    "Tips": "N/A/Ồ/O/G/Ú/É",
+    "Answer": "NAONÚNG"
+  },
+  {
+    "Q": "Gợi ý: Sống sa đọa, hưởng lạc quá độ.",
+    "Tips": "T/G/N/C/Ữ/Á/Y/R",
+    "Answer": "TRÁCTÁNG"
+  },
+  {
+    "Q": "Gợi ý: Bướng bỉnh, khó bảo.",
+    "Tips": "C/G/D/Ứ/U/Ộ/Ầ/Đ/N",
+    "Answer": "CỨNGĐẦU"
+  },
+  {
+    "Q": "Gợi ý: Đủ đầy, không thiếu thốn về vật chất.",
+    "Tips": "Ọ/T/C/Ú/N/S/Ỏ/G/U",
+    "Answer": "SUNGTÚC"
+  },
+  {
+    "Q": "Gợi ý: Mộc mạc, thật thà, không kiểu cách.",
+    "Tips": "N/H/T/Ô/C/Ấ/Ộ/Â",
+    "Answer": "CHÂNCHẤT"
+  },
+  {
+    "Q": "Gợi ý: Hậu duệ của con cháu (đời sau).",
+    "Tips": "H/U/T/P/Á/C/Ĩ/Ắ",
+    "Answer": "CHÁUCHẮT"
+  },
+  {
+    "Q": "Gợi ý: So bì, tính toán hơn thua vụn vặt.",
+    "Tips": "Ạ/H/Ẫ/N/T/Ị/Ằ",
+    "Answer": "TỊNẠNH"
+  },
+  {
+    "Q": "Gợi ý: Mời mọc, níu kéo khách mua hàng một cách dai dẳng.",
+    "Tips": "H/É/Ồ/C/O/K/Ả/È",
+    "Answer": "CHÈOKÉO"
+  },
+  {
+    "Q": "Gợi ý: Giữ trạng thái không hoảng hốt, không vội vàng.",
+    "Tips": "H/Ì/M/Ĩ/Ỹ/T/B/N",
+    "Answer": "BÌNHTĨNH"
+  },
+  {
+    "Q": "Gợi ý: Thoải mái, không lo lắng; không vụ lợi.",
+    "Tips": "Ô/T/V/Ỉ/Â/Ư",
+    "Answer": "VÔTƯ"
+  },
+  {
+    "Q": "Gợi ý: Không siêng năng, ngại lao động.",
+    "Tips": "N/I/S/Ư/Ỡ/B/Ờ/Ế/L/G",
+    "Answer": "LƯỜIBIẾNG"
+  },
+  {
+    "Q": "Gợi ý: Muốn mọi thứ hoàn hảo, không sai sót.",
+    "Tips": "À/Ầ/C/Ẫ/N/U/Ắ/T/O",
+    "Answer": "CẦUTOÀN"
+  },
+  {
+    "Q": "Gợi ý: Khó khăn, khắt khe đến mức khổ sở.",
+    "Tips": "Đ/H/K/Ắ/G/T/C/I/Ỵ/Ệ/N",
+    "Answer": "KHẮCNGHIỆT"
+  },
+  {
+    "Q": "Gợi ý: Kín, chặt, không có khe hở; gắn bó.",
+    "Tips": "N/H/Í/T/K/È/Ắ/Ư",
+    "Answer": "KHẮNKHÍT"
+  },
+  {
+    "Q": "Gợi ý: Người thường xuyên mua hàng hoặc lui tới.",
+    "Tips": "Q/U/N/E/C/Ế/H/Á/K/Ẵ",
+    "Answer": "KHÁCHQUEN"
+  },
+  {
+    "Q": "Gợi ý: Người lần đầu hoặc không quen biết.",
+    "Tips": "L/Ẻ/Á/Ẹ/C/Ạ/K/H",
+    "Answer": "KHÁCHLẠ"
+  },
+  {
+    "Q": "Gợi ý: Nói điều không đúng sự thật.",
+    "Tips": "Í/Ó/Ố/Ế/D/I/N",
+    "Answer": "NÓIDỐI"
+  },
+  {
+    "Q": "Gợi ý: Nói khoác, phóng đại sự thật.",
+    "Tips": "I/É/P/N/H/O/Ó/T/Ẩ",
+    "Answer": "NÓIPHÉT"
+  },
+  {
+    "Q": "Gợi ý: Thổ lộ hết tâm tư, tình cảm.",
+    "Tips": "Ô/C/G/Ố/N/Ò/Ấ/D/L",
+    "Answer": "DỐCLÒNG"
+  },
+  {
+    "Q": "Gợi ý: Huy động toàn bộ năng lực để làm việc gì.",
+    "Tips": "Ẹ/Ố/D/C/X/S/Ứ",
+    "Answer": "DỐCSỨC"
+  },
+  {
+    "Q": "Gợi ý: Thái độ lạnh nhạt, không quan tâm.",
+    "Tips": "Ữ/N/H/Ờ/Ự/G/Ộ",
+    "Answer": "HỜHỮNG"
+  },
+  {
+    "Q": "Gợi ý: Thiếu chiều sâu, qua loa đại khái.",
+    "Tips": "Ồ/Ờ/Ợ/Ế/T/H/I",
+    "Answer": "HỜIHỢT"
+  },
+  {
+    "Q": "Gợi ý: Vội vàng, thiếu cân nhắc.",
+    "Tips": "Ĩ/T/P/Ỵ/Ấ/H",
+    "Answer": "HẤPTẤP"
+  },
+  {
+    "Q": "Gợi ý: Làm gấp gáp, không thong thả.",
+    "Tips": "Ộ/G/I/À/Ê/V/Ỡ/N",
+    "Answer": "VỘIVÀNG"
+  },
+  {
+    "Q": "Gợi ý: Từ tốn, không vội.",
+    "Tips": "G/Ả/T/N/Ừ/K/O/H",
+    "Answer": "THONGTHẢ"
+  },
+  {
+    "Q": "Gợi ý: Cẩn thận đến từng chi tiết nhỏ.",
+    "Tips": "T/M/Ỉ/Ê/Ớ",
+    "Answer": "TỈMỈ"
+  },
+  {
+    "Q": "Gợi ý: Không cụ thể, nói đại khái.",
+    "Tips": "C/S/H/G/U/Ỡ/N",
+    "Answer": "CHUNGCHUNG"
+  },
+  {
+    "Q": "Gợi ý: Cụ thể, có nhiều thông tin nhỏ.",
+    "Tips": "Ế/Â/Ở/C/H/T/I",
+    "Answer": "CHITIẾT"
+  },
+  {
+    "Q": "Gợi ý: Rõ ràng, mạch lạc, dễ hiểu.",
+    "Tips": "Ủ/M/N/Ạ/H/C/À/R/Ử",
+    "Answer": "RÀNHMẠCH"
+  },
+  {
+    "Q": "Gợi ý: Không bận rộn, có thời gian trống.",
+    "Tips": "Ữ/I/Q/R/H/Ỗ/Ả/N",
+    "Answer": "RẢNHRỖI"
+  },
+  {
+    "Q": "Gợi ý: Gọn gàng, chỉnh chu.",
+    "Tips": "Ỗ/Ơ/T/Q/M/Ấ/Ư",
+    "Answer": "TƯƠMTẤT"
+  },
+  {
+    "Q": "Gợi ý: Ngăn nắp, trật tự.",
+    "Tips": "À/Ọ/É/G/N/Ỵ",
+    "Answer": "GỌNGÀNG"
+  },
+  {
+    "Q": "Gợi ý: Sắp xếp trật tự, có quy củ.",
+    "Tips": "Ỉ/P/Ắ/Ă/G/À/N",
+    "Answer": "NGĂNNẮP"
+  },
+  {
+    "Q": "Gợi ý: Lung tung, không gọn gàng.",
+    "Tips": "Ừ/Í/A/B/Ẹ/Ộ/N",
+    "Answer": "BỪABỘN"
+  },
+  {
+    "Q": "Gợi ý: Ăn mặc nhếch nhác, bừa bộn.",
+    "Tips": "L/I/H/T/Ỗ/Ệ/Ô",
+    "Answer": "LÔITHÔI"
+  },
+  {
+    "Q": "Gợi ý: Bẩn thỉu, thiếu gọn gàng.",
+    "Tips": "Ả/H/Ă/N/Á/Ế/C",
+    "Answer": "NHẾCHNHÁC"
+  },
+  {
+    "Q": "Gợi ý: Tươm tất, hoàn chỉnh, kỹ lưỡng.",
+    "Tips": "Ừ/Ờ/N/C/Ỉ/U/H",
+    "Answer": "CHỈNCHU"
+  },
+  {
+    "Q": "Gợi ý: Nghiêm túc, đúng mực, chính đáng.",
+    "Tips": "À/N/G/O/Đ/Ữ/H/X",
+    "Answer": "ĐÀNGHOÀNG"
+  },
+  {
+    "Q": "Gợi ý: Lịch sự, nghiêm túc, bề thế.",
+    "Tips": "Í/Ọ/A/N/R/Ĩ/T/G",
+    "Answer": "TRANGTRỌNG"
+  },
+  {
+    "Q": "Gợi ý: Thiếu chăm chút, đơn giản quá mức.",
+    "Tips": "S/Ơ/I/O/Ỉ/À",
+    "Answer": "SƠSÀI"
+  },
+  {
+    "Q": "Gợi ý: Làm ẩu, thiếu cẩn trọng.",
+    "Tips": "E/Ả/Ẩ/T/U/Ặ/C/H",
+    "Answer": "CẨUTHẢ"
+  },
+  {
+    "Q": "Gợi ý: Bộc lộ ra, không che giấu.",
+    "Tips": "N/G/A/I/C/Ù/Ú/K/Ô/H",
+    "Answer": "CÔNGKHAI"
+  },
+  {
+    "Q": "Gợi ý: Che giấu, không công bố.",
+    "Tips": "M/Ỵ/B/Í/T/Ự/Ậ",
+    "Answer": "BÍMẬT"
+  },
+  {
+    "Q": "Gợi ý: Kín đáo, không để lộ ra ngoài.",
+    "Tips": "Q/Ầ/K/T/D/N/H/Í/M",
+    "Answer": "THẦMKÍN"
+  },
+  {
+    "Q": "Gợi ý: Rõ ràng quá mức, dễ bị phát hiện.",
+    "Tips": "L/U/Ộ/È/I/Ỳ/Ễ",
+    "Answer": "LỘLIỄU"
+  },
+  {
+    "Q": "Gợi ý: Thành thật, nói trực tiếp, không vòng vo.",
+    "Tips": "K/G/Ẩ/H/N/Ẳ/T/Ắ",
+    "Answer": "THẲNGTHẮN"
+  },
+  {
+    "Q": "Gợi ý: Trung thực, không dối trá.",
+    "Tips": "Ẫ/À/Ậ/H/Ế/T",
+    "Answer": "THẬTTHÀ"
+  },
+  {
+    "Q": "Gợi ý: Không trung thực, lừa dối.",
+    "Tips": "Ố/Ũ/A/G/D/I/X/N",
+    "Answer": "GIANDỐI"
+  },
+  {
+    "Q": "Gợi ý: Tính từ chỉ sự lừa lọc, không thật.",
+    "Tips": "T/Á/È/Ỵ/I/D/Ố/R",
+    "Answer": "DỐITRÁ"
+  },
+  {
+    "Q": "Gợi ý: Thái độ cửa quyền, xa rời thực tế.",
+    "Tips": "A/U/Ê/I/Ỏ/N/Ò/Q/L",
+    "Answer": "QUANLIÊU"
+  },
+  {
+    "Q": "Gợi ý: Thái độ kẻ cả, coi thường người khác.",
+    "Tips": "Ô/H/Á/D/C/Ị/Ẵ",
+    "Answer": "HÁCHDỊCH"
+  },
+  {
+    "Q": "Gợi ý: Cố chấp, không chịu đổi mới.",
+    "Tips": "H/T/Ủ/Ả/B/Đ/M/O",
+    "Answer": "BẢOTHỦ"
+  },
+  {
+    "Q": "Gợi ý: Hiện đại, tiến bộ.",
+    "Tips": "Ế/N/Ê/Ý/Ã/T/I",
+    "Answer": "TIÊNTIẾN"
+  },
+  {
+    "Q": "Gợi ý: Lạc hậu, quan niệm xưa cũ.",
+    "Tips": "C/H/V/Ẹ/Ủ/Ổ",
+    "Answer": "CỔHỦ"
+  },
+  {
+    "Q": "Gợi ý: Tụt lại phía sau thời đại.",
+    "Tips": "H/L/Ạ/C/U/Ậ/P/Ữ",
+    "Answer": "LẠCHẬU"
+  },
+  {
+    "Q": "Gợi ý: Thiếu cảm xúc, thiếu hấp dẫn.",
+    "Tips": "K/Q/Ô/Ũ/H/A/N",
+    "Answer": "KHÔKHAN"
+  },
+  {
+    "Q": "Gợi ý: Sống động, giàu hình ảnh, hấp dẫn.",
+    "Tips": "Ư/N/Ộ/S/I/H/Ỳ/G/Đ",
+    "Answer": "SINHĐỘNG"
+  },
+  {
+    "Q": "Gợi ý: Nhiệt tình, hoạt bát.",
+    "Tips": "Ô/X/Ổ/N/S/T/I",
+    "Answer": "SÔINỔI"
+  },
+  {
+    "Q": "Gợi ý: Yên tĩnh, ít biểu lộ cảm xúc.",
+    "Tips": "L/T/Ắ/Ơ/Ầ/N/R/Ó/M/G",
+    "Answer": "TRẦMLẮNG"
+  },
+  {
+    "Q": "Gợi ý: Mạnh mẽ, sâu đậm (tình cảm).",
+    "Tips": "Ễ/À/Ồ/N/Ụ/G",
+    "Answer": "NỒNGNÀN"
+  },
+  {
+    "Q": "Gợi ý: Thiếu thân thiện, ít quan tâm.",
+    "Tips": "Í/Ạ/H/N/L/P/T",
+    "Answer": "LẠNHNHẠT"
+  },
+  {
+    "Q": "Gợi ý: Ấm áp, chan hòa tình cảm.",
+    "Tips": "N/Ở/Ắ/Ấ/M/Ồ/G",
+    "Answer": "NỒNGẤM"
+  },
+  {
+    "Q": "Gợi ý: Đậm đà; duyên dáng (vẻ đẹp).",
+    "Tips": "Ặ/Ằ/Ị/Ò/I/N/M",
+    "Answer": "MẶNMÒI"
+  },
+  {
+    "Q": "Gợi ý: Thiếu hấp dẫn, vô vị.",
+    "Tips": "Ẽ/H/Ạ/P/N/O/T/Ễ",
+    "Answer": "NHẠTNHẼO"
+  },
+  {
+    "Q": "Gợi ý: Nhiều hương vị; đậm tình nghĩa.",
+    "Tips": "À/Ú/Ằ/Đ/Ậ/M",
+    "Answer": "ĐẬMĐÀ"
+  },
+  {
+    "Q": "Gợi ý: Ấm cúng, hạnh phúc (gia đình).",
+    "Tips": "Ầ/Đ/A/Ỡ/Ấ/M",
+    "Answer": "ĐẦMẤM"
+  },
+  {
+    "Q": "Gợi ý: Nhiệt độ dễ chịu; cảm giác được yêu thương.",
+    "Tips": "À/Ấ/Ò/M/Á/P",
+    "Answer": "ẤMÁP"
+  },
+  {
+    "Q": "Gợi ý: Rất lạnh; thiếu hơi ấm tình người.",
+    "Tips": "H/R/O/L/Ạ/Ủ/N/Ẽ",
+    "Answer": "LẠNHLẼO"
+  },
+  {
+    "Q": "Gợi ý: Gió lạnh thấu da thịt.",
+    "Tips": "U/N/Ố/I/Ó/Ạ/T/B/G",
+    "Answer": "GIÓBUỐT"
+  },
+  {
+    "Q": "Gợi ý: Ánh nắng mạnh, gay gắt.",
+    "Tips": "Ắ/N/G/Ợ/Ó/T",
+    "Answer": "NẮNGGẮT"
+  },
+  {
+    "Q": "Gợi ý: Mưa rả rích, kéo dài.",
+    "Tips": "Ầ/Ư/A/M/D/Ỵ/Ớ",
+    "Answer": "MƯADẦM"
+  },
+  {
+    "Q": "Gợi ý: Thời tiết dữ dội; ẩn dụ cho biến cố.",
+    "Tips": "K/I/Ã/G/O/N/Ữ/B/Ô",
+    "Answer": "GIÔNGBÃO"
+  },
+  {
+    "Q": "Gợi ý: Tĩnh lặng, không xáo trộn.",
+    "Tips": "Ì/H/Ế/B/Ẫ/Y/Ê/N",
+    "Answer": "YÊNBÌNH"
+  },
+  {
+    "Q": "Gợi ý: Bình an, tốt đẹp.",
+    "Tips": "L/À/H/Y/N/A/Ồ",
+    "Answer": "ANLÀNH"
+  },
+  {
+    "Q": "Gợi ý: Không nguy hiểm, được bảo vệ.",
+    "Tips": "A/T/O/C/N/À/Ư",
+    "Answer": "ANTOÀN"
+  },
+  {
+    "Q": "Gợi ý: Có thể gây hại, rủi ro cao.",
+    "Tips": "H/Ỹ/Ă/G/M/N/Ể/Y/I/U",
+    "Answer": "NGUYHIỂM"
+  },
+  {
+    "Q": "Gợi ý: Nguy cơ bất lợi có thể xảy ra.",
+    "Tips": "Ủ/C/O/Í/I/R",
+    "Answer": "RỦIRO"
+  },
+  {
+    "Q": "Gợi ý: Điều kiện tốt giúp công việc suôn sẻ.",
+    "Tips": "Ậ/T/I/U/Ợ/N/L/Ẹ/É/H",
+    "Answer": "THUẬNLỢI"
+  },
+  {
+    "Q": "Gợi ý: Trở ngại khiến việc khó hoàn thành.",
+    "Tips": "H/Ễ/Ă/Ó/N/K/Ê",
+    "Answer": "KHÓKHĂN"
+  },
+  {
+    "Q": "Gợi ý: Nhiều thử thách, vất vả.",
+    "Tips": "N/G/M/Ủ/A/I",
+    "Answer": "GIANNAN"
+  },
+  {
+    "Q": "Gợi ý: Phải lao lực nhiều, cực nhọc.",
+    "Tips": "Ấ/Ả/Ắ/T/V/Ì",
+    "Answer": "VẤTVẢ"
+  },
+  {
+    "Q": "Gợi ý: Khó khăn, thiếu thốn đủ bề.",
+    "Tips": "Ậ/C/V/T/Õ/Ờ/H",
+    "Answer": "CHẬTVẬT"
+  },
+  {
+    "Q": "Gợi ý: Ít việc, nghỉ ngơi nhiều.",
+    "Tips": "N/À/H/Ẹ/Ạ/Ẽ",
+    "Answer": "NHÀNHẠ"
+  },
+  {
+    "Q": "Gợi ý: Thư thái, không bận tâm.",
+    "Tips": "Ơ/I/N/X/H/Õ/T/Ả",
+    "Answer": "THẢNHTHƠI"
+  },
+  {
+    "Q": "Gợi ý: Bận rộn, đi đi lại lại nhiều.",
+    "Tips": "Ạ/Ấ/B/Q/T/Ậ",
+    "Answer": "TẤTBẬT"
+  },
+  {
+    "Q": "Gợi ý: Niềm nở, thân mật thái quá.",
+    "Tips": "V/Ã/B/Ẵ/Ồ/N",
+    "Answer": "VỒNVÃ"
+  },
+  {
+    "Q": "Gợi ý: Dửng dưng, không quan tâm.",
+    "Tips": "I/Ờ/Ơ/H/T/Ệ",
+    "Answer": "THỜƠ"
+  },
+  {
+    "Q": "Gợi ý: Chú ý, để ý đến ai/việc gì.",
+    "Tips": "Â/M/U/A/Ĩ/Q/T/Ổ/N",
+    "Answer": "QUANTÂM"
+  },
+  {
+    "Q": "Gợi ý: Lo liệu, trông nom tận tình.",
+    "Tips": "M/S/C/Ó/Ỡ/A/Ă/H",
+    "Answer": "CHĂMSÓC"
+  },
+  {
+    "Q": "Gợi ý: Lịch sự, tốt bụng, biết điều.",
+    "Tips": "Ế/U/Ậ/Ử/T",
+    "Answer": "TỬTẾ"
+  },
+  {
+    "Q": "Gợi ý: Rộng rãi, sẵn lòng cho đi.",
+    "Tips": "N/P/Ó/À/Ụ/H/Ẽ/G/O",
+    "Answer": "HÀOPHÓNG"
+  },
+  {
+    "Q": "Gợi ý: Bủn xỉn, không muốn chi tiêu.",
+    "Tips": "T/Ệ/E/A/O/Ắ/I/K",
+    "Answer": "KEOKIỆT"
+  }
+]

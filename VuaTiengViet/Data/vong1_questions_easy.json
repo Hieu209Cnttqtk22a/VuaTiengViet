@@ -1,0 +1,1002 @@
+[
+  {
+    "Q": "Dụng cụ nào dùng để đánh răng?",
+    "Options": [
+      "Thìa",
+      "Lược",
+      "Bút",
+      "Bàn chải"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Dụng cụ nào dùng để mang sách vở?",
+    "Options": [
+      "Bình hoa",
+      "Gối",
+      "Cặp",
+      "Nồi"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để che mưa?",
+    "Options": [
+      "Khăn tắm",
+      "Găng tay",
+      "Mũ len",
+      "Ô"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Dụng cụ nào dùng để cắt giấy?",
+    "Options": [
+      "Thìa",
+      "Đũa",
+      "Kéo",
+      "Bút dạ"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để xem giờ?",
+    "Options": [
+      "Tivi",
+      "Radio",
+      "Bàn phím",
+      "Đồng hồ"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Dụng cụ nào dùng để gọi điện?",
+    "Options": [
+      "Máy ảnh",
+      "Nồi cơm",
+      "Máy in",
+      "Điện thoại"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Dụng cụ nào dùng để tẩy chữ bút chì?",
+    "Options": [
+      "Chuột máy tính",
+      "Kẹp giấy",
+      "Gôm",
+      "Dao"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để nghe nhạc riêng tư?",
+    "Options": [
+      "Loa to",
+      "Trống",
+      "Tai nghe",
+      "Kèn"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để ghi chép?",
+    "Options": [
+      "Vở",
+      "Nồi đất",
+      "Đĩa CD",
+      "Chảo"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Dụng cụ nào dùng để đựng nước mang theo?",
+    "Options": [
+      "Hộp bút",
+      "Ví tiền",
+      "Bình nước",
+      "Túi vải"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để gõ văn bản?",
+    "Options": [
+      "Chổi",
+      "Quạt trần",
+      "Bàn là",
+      "Bàn phím"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Dụng cụ nào dùng để sạc điện thoại?",
+    "Options": [
+      "Ống nhựa",
+      "Băng dính",
+      "Dây thừng",
+      "Cáp sạc"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Dụng cụ nào dùng để mở nắp chai?",
+    "Options": [
+      "Thước kẻ",
+      "Kìm",
+      "Đồ khui nắp",
+      "Cờ lê"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để bảo quản đồ ăn lạnh?",
+    "Options": [
+      "Bếp từ",
+      "Bếp ga",
+      "Lò nướng",
+      "Tủ lạnh"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Khi vào lớp, việc nào đúng?",
+    "Options": [
+      "Chào thầy cô",
+      "Nói chuyện to",
+      "Ăn quà",
+      "Chạy nhảy"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Khi qua đường, việc nào đúng?",
+    "Options": [
+      "Chạy theo xe máy",
+      "Đi theo vạch kẻ",
+      "Bất kỳ chỗ nào",
+      "Đi giữa đường"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Khi đến nhà người khác, việc nào đúng?",
+    "Options": [
+      "Vào luôn",
+      "Ném đồ",
+      "La lớn",
+      "Gõ cửa/xin phép"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Khi đi xe máy, việc nào đúng?",
+    "Options": [
+      "Không đội gì",
+      "Đội mũ lưỡi trai",
+      "Đội mũ bảo hiểm",
+      "Đội mũ len"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Khi ho, việc nào đúng?",
+    "Options": [
+      "Không làm gì",
+      "Ho thật to",
+      "Quay sang người khác",
+      "Che miệng"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Khi trong thư viện, việc nào đúng?",
+    "Options": [
+      "Giữ yên lặng",
+      "Nói chuyện to",
+      "Bật loa",
+      "Chạy nhảy"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Khi làm rơi rác nơi công cộng, việc nào đúng?",
+    "Options": [
+      "Nhặt lên bỏ đúng chỗ",
+      "Đá sang chỗ khác",
+      "Che lại",
+      "Để đó"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Khi thang máy đông người, việc nào đúng?",
+    "Options": [
+      "Đứng gọn, nhường lối",
+      "Ăn uống",
+      "Chen lấn",
+      "Nói to"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Khi thấy người già muốn qua đường, việc nào đúng?",
+    "Options": [
+      "Bỏ qua",
+      "Hò hét",
+      "Trêu chọc",
+      "Giúp đỡ khi an toàn"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Khi đi học muộn, việc nào đúng?",
+    "Options": [
+      "Đổ lỗi",
+      "Cười trừ",
+      "Xin lỗi và xin phép",
+      "Lờ đi"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Em xin phép cô cho em vào lớp ạ",
+      "Em xin phép cô cho em vào lớp ạ.",
+      "Em xin phep co cho em vao lớp a.",
+      "Em sin phep cô cho em vào lớp ạ."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Xin cam on moi nguời.",
+      "Sin cảm ơn mọi người.",
+      "Xin cảm ơn mọi người.",
+      "Xin cảm ơn mọi người"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Sin lổi vi em đến muộn.",
+      "Xin lỗi vì em đến muộn",
+      "Xin lỗi vi em dến muộn.",
+      "Xin lỗi vì em đến muộn."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Chuc thầy co một ngay tốt lanh.",
+      "Chúc thầy cô một ngày tốt lành. ",
+      "Chúc thầy cô một ngày tốt lành.",
+      "Chúc thầy cô một ngày tốt lành"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Bạn có thể giúp mình với không? ",
+      "Ban co thể giup minh với khong?",
+      "Bạn có thể giúp mình với không?",
+      "Bạn có thể giúp mình với không"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Em hứa sẽ giữ trật tự.",
+      "Em hứa se giữ trật tự.",
+      "Em hứa sẽ giữ trật tự",
+      "Em hứa sẽ giữ trật tự. "
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Không xả rác nơi công cộng",
+      "Không xả rác nơi công cộng.",
+      "Không xả rác nơi công cộng. ",
+      "Khong xa rac noi cong cộng."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Em sẽ về đúng giờ ạ.",
+      "Em sẽ về đúng giờ ạ. ",
+      "Em sẽ về đúng giờ ạ",
+      "Em se về dung giờ a."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Chúng em xin phép bắt đầu.",
+      "Chung em xin phep bắt dầu.",
+      "Chúng em xin phép bắt đầu",
+      "Chúng em sin phep bắt đầu."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Cam on ban vi da giup dỡ.",
+      "Cảm ơn bạn vi đã giúp đỡ.",
+      "Cảm ơn bạn vì đã giúp đỡ.",
+      "Cảm ơn bạn vì đã giúp đỡ"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng học tập:",
+    "Options": [
+      "Nồi",
+      "Chổi",
+      "Chảo",
+      "Thước"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng học tập:",
+    "Options": [
+      "Chổi",
+      "Chảo",
+      "Nồi",
+      "Tẩy"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng học tập:",
+    "Options": [
+      "Nồi",
+      "Chảo",
+      "Chổi",
+      "Bút chì"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng học tập:",
+    "Options": [
+      "Chảo",
+      "Chổi",
+      "Nồi",
+      "Bút bi"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng nhà bếp:",
+    "Options": [
+      "Bút",
+      "Nồi",
+      "Vở",
+      "Thước"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng nhà bếp:",
+    "Options": [
+      "Bút",
+      "Thước",
+      "Chảo",
+      "Vở"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng nhà bếp:",
+    "Options": [
+      "Bút",
+      "Vở",
+      "Muôi",
+      "Thước"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng nhà bếp:",
+    "Options": [
+      "Thước",
+      "Vở",
+      "Bút",
+      "Dao"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm phương tiện giao thông:",
+    "Options": [
+      "Bàn",
+      "Ghế",
+      "Xe đạp",
+      "Cái kéo"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm phương tiện giao thông:",
+    "Options": [
+      "Ghế",
+      "Cái kéo",
+      "Xe máy",
+      "Bàn"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm phương tiện giao thông:",
+    "Options": [
+      "Ô tô",
+      "Cái kéo",
+      "Ghế",
+      "Bàn"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm phương tiện giao thông:",
+    "Options": [
+      "Ghế",
+      "Bàn",
+      "Cái kéo",
+      "Tàu hỏa"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng vệ sinh:",
+    "Options": [
+      "Điều hòa",
+      "Máy in",
+      "Quạt",
+      "Xà phòng"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng vệ sinh:",
+    "Options": [
+      "Máy in",
+      "Quạt",
+      "Bàn chải",
+      "Điều hòa"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng vệ sinh:",
+    "Options": [
+      "Khăn tắm",
+      "Máy in",
+      "Điều hòa",
+      "Quạt"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng vệ sinh:",
+    "Options": [
+      "Điều hòa",
+      "Quạt",
+      "Nước súc miệng",
+      "Máy in"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng cá nhân:",
+    "Options": [
+      "Lược",
+      "Bếp ga",
+      "Máy giặt",
+      "Tủ lạnh"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng cá nhân:",
+    "Options": [
+      "Bếp ga",
+      "Tủ lạnh",
+      "Máy giặt",
+      "Gương"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng cá nhân:",
+    "Options": [
+      "Khăn tay",
+      "Bếp ga",
+      "Máy giặt",
+      "Tủ lạnh"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng cá nhân:",
+    "Options": [
+      "Máy giặt",
+      "Mũ",
+      "Tủ lạnh",
+      "Bếp ga"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Dụng cụ nào phù hợp để đánh răng?",
+    "Options": [
+      "Thìa",
+      "Bút",
+      "Lược",
+      "Bàn chải"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Vật nào bạn nên dùng để che mưa?",
+    "Options": [
+      "Khăn tắm",
+      "Găng tay",
+      "Mũ len",
+      "Ô"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Nên giữ trật tự trong lớp học.",
+    "Options": [
+      "Nói chuyện to",
+      "Gây ồn",
+      "Chạy nhảy",
+      "Giữ trật tự"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Dụng cụ nào dùng để đánh răng?",
+    "Options": [
+      "Thìa",
+      "Bút",
+      "Lược",
+      "Bàn chải"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Dụng cụ nào dùng để mang sách vở?",
+    "Options": [
+      "Cặp",
+      "Bình hoa",
+      "Nồi",
+      "Gối"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Dụng cụ nào dùng để che mưa?",
+    "Options": [
+      "Mũ len",
+      "Khăn tắm",
+      "Ô",
+      "Găng tay"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để cắt giấy?",
+    "Options": [
+      "Thìa",
+      "Kéo",
+      "Đũa",
+      "Bút dạ"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Dụng cụ nào dùng để xem giờ?",
+    "Options": [
+      "Tivi",
+      "Đồng hồ",
+      "Radio",
+      "Bàn phím"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Dụng cụ nào dùng để gọi điện?",
+    "Options": [
+      "Máy in",
+      "Điện thoại",
+      "Máy ảnh",
+      "Nồi cơm"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Dụng cụ nào dùng để tẩy chữ bút chì?",
+    "Options": [
+      "Dao",
+      "Gôm",
+      "Chuột máy tính",
+      "Kẹp giấy"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Dụng cụ nào dùng để nghe nhạc riêng tư?",
+    "Options": [
+      "Trống",
+      "Kèn",
+      "Loa to",
+      "Tai nghe"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Dụng cụ nào dùng để ghi chép?",
+    "Options": [
+      "Nồi đất",
+      "Vở",
+      "Đĩa CD",
+      "Chảo"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Dụng cụ nào dùng để đựng nước mang theo?",
+    "Options": [
+      "Ví tiền",
+      "Túi vải",
+      "Bình nước",
+      "Hộp bút"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để gõ văn bản?",
+    "Options": [
+      "Bàn phím",
+      "Bàn là",
+      "Chổi",
+      "Quạt trần"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Dụng cụ nào dùng để sạc điện thoại?",
+    "Options": [
+      "Dây thừng",
+      "Ống nhựa",
+      "Cáp sạc",
+      "Băng dính"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để mở nắp chai?",
+    "Options": [
+      "Cờ lê",
+      "Thước kẻ",
+      "Đồ khui nắp",
+      "Kìm"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Dụng cụ nào dùng để bảo quản đồ ăn lạnh?",
+    "Options": [
+      "Tủ lạnh",
+      "Lò nướng",
+      "Bếp ga",
+      "Bếp từ"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Khi vào lớp, việc nào đúng?",
+    "Options": [
+      "Chạy nhảy",
+      "Nói chuyện to",
+      "Chào thầy cô",
+      "Ăn quà"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Khi qua đường, việc nào đúng?",
+    "Options": [
+      "Chạy theo xe máy",
+      "Bất kỳ chỗ nào",
+      "Đi giữa đường",
+      "Đi theo vạch kẻ"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Khi đến nhà người khác, việc nào đúng?",
+    "Options": [
+      "Vào luôn",
+      "Gõ cửa/xin phép",
+      "La lớn",
+      "Ném đồ"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Khi đi xe máy, việc nào đúng?",
+    "Options": [
+      "Đội mũ bảo hiểm",
+      "Không đội gì",
+      "Đội mũ lưỡi trai",
+      "Đội mũ len"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Khi ho, việc nào đúng?",
+    "Options": [
+      "Quay sang người khác",
+      "Che miệng",
+      "Ho thật to",
+      "Không làm gì"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Khi trong thư viện, việc nào đúng?",
+    "Options": [
+      "Nói chuyện to",
+      "Chạy nhảy",
+      "Bật loa",
+      "Giữ yên lặng"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Khi làm rơi rác nơi công cộng, việc nào đúng?",
+    "Options": [
+      "Để đó",
+      "Đá sang chỗ khác",
+      "Nhặt lên bỏ đúng chỗ",
+      "Che lại"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Khi thang máy đông người, việc nào đúng?",
+    "Options": [
+      "Chen lấn",
+      "Ăn uống",
+      "Nói to",
+      "Đứng gọn, nhường lối"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Khi thấy người già muốn qua đường, việc nào đúng?",
+    "Options": [
+      "Giúp đỡ khi an toàn",
+      "Hò hét",
+      "Bỏ qua",
+      "Trêu chọc"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Khi đi học muộn, việc nào đúng?",
+    "Options": [
+      "Cười trừ",
+      "Đổ lỗi",
+      "Lờ đi",
+      "Xin lỗi và xin phép"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Em xin phép cô cho em vào lớp ạ.",
+      "Em xin phép cô cho em vào lớp ạ",
+      "Em sin phep cô cho em vào lớp ạ.",
+      "Em xin phep co cho em vao lớp a."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Xin cảm ơn mọi người.",
+      "Xin cam on moi nguời.",
+      "Xin cảm ơn mọi người",
+      "Sin cảm ơn mọi người."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Xin lỗi vì em đến muộn",
+      "Xin lỗi vì em đến muộn.",
+      "Xin lỗi vi em dến muộn.",
+      "Sin lổi vi em đến muộn."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Chúc thầy cô một ngày tốt lành",
+      "Chuc thầy co một ngay tốt lanh.",
+      "Chúc thầy cô một ngày tốt lành. ",
+      "Chúc thầy cô một ngày tốt lành."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Bạn có thể giúp mình với không",
+      "Ban co thể giup minh với khong?",
+      "Bạn có thể giúp mình với không? ",
+      "Bạn có thể giúp mình với không?"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Em hứa sẽ giữ trật tự",
+      "Em hứa sẽ giữ trật tự.",
+      "Em hứa se giữ trật tự.",
+      "Em hứa sẽ giữ trật tự. "
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Khong xa rac noi cong cộng.",
+      "Không xả rác nơi công cộng.",
+      "Không xả rác nơi công cộng. ",
+      "Không xả rác nơi công cộng"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Em sẽ về đúng giờ ạ. ",
+      "Em se về dung giờ a.",
+      "Em sẽ về đúng giờ ạ.",
+      "Em sẽ về đúng giờ ạ"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Chúng em sin phep bắt đầu.",
+      "Chung em xin phep bắt dầu.",
+      "Chúng em xin phép bắt đầu.",
+      "Chúng em xin phép bắt đầu"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn câu viết đúng chính tả/lịch sự:",
+    "Options": [
+      "Cam on ban vi da giup dỡ.",
+      "Cảm ơn bạn vì đã giúp đỡ",
+      "Cảm ơn bạn vì đã giúp đỡ.",
+      "Cảm ơn bạn vi đã giúp đỡ."
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng học tập:",
+    "Options": [
+      "Chổi",
+      "Nồi",
+      "Chảo",
+      "Thước"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng học tập:",
+    "Options": [
+      "Chảo",
+      "Nồi",
+      "Tẩy",
+      "Chổi"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng học tập:",
+    "Options": [
+      "Chổi",
+      "Bút chì",
+      "Chảo",
+      "Nồi"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng học tập:",
+    "Options": [
+      "Chổi",
+      "Nồi",
+      "Chảo",
+      "Bút bi"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng nhà bếp:",
+    "Options": [
+      "Thước",
+      "Bút",
+      "Nồi",
+      "Vở"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng nhà bếp:",
+    "Options": [
+      "Thước",
+      "Vở",
+      "Bút",
+      "Chảo"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng nhà bếp:",
+    "Options": [
+      "Thước",
+      "Muôi",
+      "Vở",
+      "Bút"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm đồ dùng nhà bếp:",
+    "Options": [
+      "Dao",
+      "Bút",
+      "Thước",
+      "Vở"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn một từ thuộc nhóm phương tiện giao thông:",
+    "Options": [
+      "Xe đạp",
+      "Bàn",
+      "Cái kéo",
+      "Ghế"
+    ],
+    "AnswerIndex": 0
+  }
+]

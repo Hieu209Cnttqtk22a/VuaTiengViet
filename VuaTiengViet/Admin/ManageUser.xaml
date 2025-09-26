@@ -1,0 +1,142 @@
+﻿<Window x:Class="VuaTiengViet.Admin.ManageUser"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Quản lý người chơi"
+        Width="980" Height="580"
+        WindowStartupLocation="CenterOwner"
+        Background="#F8FAFC">
+
+    <Window.Resources>
+        <SolidColorBrush x:Key="Surface" Color="#FFFFFFFF"/>
+        <SolidColorBrush x:Key="BorderClr" Color="#E2E8F0"/>
+
+        <Style x:Key="Card" TargetType="Border">
+            <Setter Property="Background" Value="{StaticResource Surface}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderClr}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="12"/>
+            <Setter Property="Padding" Value="12"/>
+            <Setter Property="Margin" Value="12"/>
+        </Style>
+
+        <Style x:Key="ToolbarButton" TargetType="Button">
+            <Setter Property="Height" Value="32"/>
+            <Setter Property="Padding" Value="14,4"/>
+            <Setter Property="Margin" Value="0,0,8,0"/>
+        </Style>
+
+        <!-- Radio “User” tự checked khi IsAdmin == false (không cần converter) -->
+        <Style x:Key="UserRoleRadioStyle" TargetType="RadioButton">
+            <Setter Property="IsChecked" Value="False"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding IsAdmin}" Value="False">
+                    <Setter Property="IsChecked" Value="True"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <DockPanel>
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="12,12,12,0">
+            <Button x:Name="BtnSave"      Content="Lưu thay đổi"  Style="{StaticResource ToolbarButton}"/>
+            <Button x:Name="BtnDelete"    Content="Xóa người chơi" Style="{StaticResource ToolbarButton}" IsEnabled="False"/>
+            <Button x:Name="BtnSelectAll" Content="Chọn tất cả"   Style="{StaticResource ToolbarButton}"/>
+
+            <!-- Thêm/Cancelar người dùng mới -->
+            <Button x:Name="BtnAddUser" Content="Thêm người dùng" Style="{StaticResource ToolbarButton}"/>
+            <Button x:Name="BtnCancelNew" Content="Hủy thêm" Style="{StaticResource ToolbarButton}"/>
+        </StackPanel>
+
+
+        <Border Style="{StaticResource Card}">
+            <DataGrid x:Name="Grid"
+                      AutoGenerateColumns="False"
+                      CanUserAddRows="False"
+                      CanUserDeleteRows="False"
+                      IsReadOnly="False"
+                      SelectionMode="Extended"
+                      SelectionUnit="FullRow"
+                      HeadersVisibility="Column"
+                      GridLinesVisibility="Horizontal"
+                      RowHeaderWidth="0"
+                      FontSize="16"
+                      RowHeight="36"
+                      ColumnHeaderHeight="38">
+                <DataGrid.Resources>
+                    <Style TargetType="DataGridCell">
+                        <Setter Property="FontSize" Value="16"/>
+                        <Setter Property="Padding" Value="10,6"/>
+                    </Style>
+                    <Style TargetType="DataGridColumnHeader">
+                        <Setter Property="FontSize" Value="16"/>
+                        <Setter Property="FontWeight" Value="SemiBold"/>
+                        <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                    </Style>
+                </DataGrid.Resources>
+
+                <!-- Row style: highlight duplicates or invalid emails -->
+                <DataGrid.RowStyle>
+                    <Style TargetType="DataGridRow">
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding IsDuplicate}" Value="True">
+                                <Setter Property="Background" Value="#FFFFE0"/>
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding IsInvalidEmail}" Value="True">
+                                <Setter Property="Background" Value="#FFECEE"/>
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </DataGrid.RowStyle>
+
+                <DataGrid.Columns>
+                    <!-- Checkbox chọn xóa -->
+                    <DataGridTemplateColumn Header="Chọn" Width="70">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <CheckBox HorizontalAlignment="Center" VerticalAlignment="Center"
+                                          IsChecked="{Binding IsSelectedForDelete, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                          IsEnabled="{Binding CanDelete}"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTextColumn Header="Email"
+                                        Binding="{Binding Email, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                        Width="2*"/>
+                    <DataGridTextColumn Header="Username"
+                                        Binding="{Binding Username, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                        Width="1.6*"/>
+                    <DataGridTextColumn Header="Password"
+                                        Binding="{Binding Password, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                        Width="1.4*"/>
+                    <DataGridTextColumn Header="Coins"
+                                        Binding="{Binding Coins, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                        Width="100"/>
+                    <DataGridTextColumn Header="HighestScore"
+                                        Binding="{Binding HighestScore, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                        Width="120"/>
+
+                    <!-- Vai trò: User/Admin -->
+                    <DataGridTemplateColumn Header="Role" Width="180">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                    <!-- “User”: hiển thị theo IsAdmin == false, click sẽ set IsAdmin=false -->
+                                    <RadioButton Content="User"
+                                                 GroupName="{Binding Email}"
+                                                 Style="{StaticResource UserRoleRadioStyle}"
+                                                 Click="OnUserRadioClick"
+                                                 Margin="0,0,8,0"/>
+                                    <!-- “Admin”: binding 2 chiều trực tiếp -->
+                                    <RadioButton Content="Admin"
+                                                 GroupName="{Binding Email}"
+                                                 IsChecked="{Binding IsAdmin, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+    </DockPanel>
+</Window>

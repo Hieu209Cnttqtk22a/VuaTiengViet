@@ -1,0 +1,1285 @@
+﻿<Window x:Class="VuaTiengViet.Views.UserMenuWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Vua Tiếng Việt - Menu"
+    Loaded="Window_Loaded"
+    WindowStartupLocation="CenterScreen"
+    ResizeMode="CanResize"
+    FontFamily="Segoe UI"
+    FontSize="18"
+    SizeToContent="Manual">
+
+    <Window.Resources>
+        <!-- Palette -->
+        <Color x:Key="AccentColor">#2563EB</Color>
+        <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}"/>
+        <SolidColorBrush x:Key="Surface" Color="#FFFFFFFF"/>
+        <SolidColorBrush x:Key="BorderClr" Color="#E2E8F0"/>
+        <SolidColorBrush x:Key="Muted" Color="#F1F5F9"/>
+        <SolidColorBrush x:Key="Danger" Color="#EF4444"/>
+        <SolidColorBrush x:Key="Ink" Color="#0F172A"/>
+
+        <!-- Dashboard gradient background: purple to light sky blue -->
+        <LinearGradientBrush x:Key="DashboardBg" StartPoint="0,0" EndPoint="1,1">
+            <!-- Deep purple -->
+            <GradientStop Color="#6D28D9" Offset="0"/>
+            <!-- Mid lavender for smooth transition -->
+            <GradientStop Color="#8B5CF6" Offset="0.48"/>
+            <!-- Light sky blue -->
+            <GradientStop Color="#7DD3FC" Offset="1"/>
+        </LinearGradientBrush>
+
+        <BooleanToVisibilityConverter x:Key="Bool2Vis"/>
+
+        <!-- Difficulty popup animations and styles -->
+        <Style x:Key="DifficultyRadioStyle" TargetType="RadioButton">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <Border x:Name="root" CornerRadius="8" Padding="10" Background="Transparent">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="34"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Width="28" Height="28" CornerRadius="14" Background="#FFF0F4FF" HorizontalAlignment="Left" VerticalAlignment="Center" x:Name="Bubble">
+                                    <Ellipse Width="14" Height="14" Fill="Transparent" HorizontalAlignment="Center" VerticalAlignment="Center" x:Name="Dot"/>
+                                </Border>
+                                <ContentPresenter Grid.Column="1" VerticalAlignment="Center" Margin="12,0,0,0"/>
+                            </Grid>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="root" Property="Background" Value="#FFF7FBFF"/>
+                            </Trigger>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="Bubble" Property="Background" Value="{StaticResource AccentBrush}"/>
+                                <Setter TargetName="Dot" Property="Fill" Value="White"/>
+                                <Setter TargetName="root" Property="Background" Value="#EEF2FF"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Storyboard x:Key="DifficultyPopupShow">
+            <!-- overlay fade in -->
+            <DoubleAnimation Storyboard.TargetName="DifficultyPopupOverlay" Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.22"/>
+            <!-- card fade + scale -->
+            <DoubleAnimation Storyboard.TargetName="DifficultyPopupCard" Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.28"/>
+            <DoubleAnimation Storyboard.TargetName="DifficultyPopupCard" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" From="0.92" To="1.0" Duration="0:0:0.28"/>
+            <DoubleAnimation Storyboard.TargetName="DifficultyPopupCard" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" From="0.92" To="1.0" Duration="0:0:0.28"/>
+        </Storyboard>
+
+        <Storyboard x:Key="DifficultyPopupHide">
+            <DoubleAnimation Storyboard.TargetName="DifficultyPopupCard" Storyboard.TargetProperty="Opacity" From="1" To="0" Duration="0:0:0.20"/>
+            <DoubleAnimation Storyboard.TargetName="DifficultyPopupCard" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" From="1.0" To="0.94" Duration="0:0:0.20"/>
+            <DoubleAnimation Storyboard.TargetName="DifficultyPopupCard" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" From="1.0" To="0.94" Duration="0:0:0.20"/>
+            <DoubleAnimation Storyboard.TargetName="DifficultyPopupOverlay" Storyboard.TargetProperty="Opacity" From="1" To="0" BeginTime="0:0:0.06" Duration="0:0:0.22"/>
+        </Storyboard>
+
+        <!-- Card container -->
+    <Style x:Key="Card" x:Shared="False" TargetType="Border">
+            <Setter Property="CornerRadius" Value="18"/>
+            <Setter Property="Background" Value="{StaticResource Surface}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderClr}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="20"/>
+            <Setter Property="Margin" Value="16"/>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect BlurRadius="18" ShadowDepth="0" Opacity="0.14"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Base button (icon ở Tag, text ở Content) -->
+    <Style x:Key="BtnBase" x:Shared="False" TargetType="Button">
+            <!-- Use MinHeight so buttons can expand/shrink to fit layout -->
+            <Setter Property="MinHeight" Value="56"/>
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderClr}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="root"
+                                CornerRadius="12"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                SnapsToDevicePixels="True">
+
+                            <Grid ClipToBounds="True">
+                                <!-- Hover fill expands left-to-right using ScaleTransform on X -->
+                                <Rectangle x:Name="HoverFill"
+                                           RadiusX="10" RadiusY="10"
+                                           HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
+                                           RenderTransformOrigin="0,0.5"
+                                           IsHitTestVisible="False">
+                                    <Rectangle.Fill>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                            <GradientStop Color="#2563EB" Offset="0"/>
+                                            <GradientStop Color="#60A5FA" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Rectangle.Fill>
+                                    <Rectangle.RenderTransform>
+                                        <ScaleTransform ScaleX="0" ScaleY="1" />
+                                    </Rectangle.RenderTransform>
+                                </Rectangle>
+
+                                <!-- Content layer above hover fill -->
+                                <Grid Margin="12,0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="56"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <!-- Icon (emoji) -->
+                                    <Border Width="48" Height="48" CornerRadius="24" Background="White" VerticalAlignment="Center">
+                                        <TextBlock Text="{TemplateBinding Tag}"
+                                                   Grid.Column="0"
+                                                   HorizontalAlignment="Center"
+                                                   VerticalAlignment="Center"
+                                                   FontSize="20"/>
+                                    </Border>
+
+                                    <!-- Text -->
+                                    <ContentPresenter Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="12,0"/>
+                                </Grid>
+                            </Grid>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Trigger.EnterActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="HoverFill"
+                                                             Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)"
+                                                             To="1" Duration="0:0:0.28" AccelerationRatio="0.2" DecelerationRatio="0.2"/>
+                                            <!-- Also animate Foreground change via Opacity trick: fade text to white by animating a brush? Simpler: change foreground on template binding triggers not supported here. Use VisualBrush not needed. -->
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.EnterActions>
+                                <Trigger.ExitActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="HoverFill"
+                                                             Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)"
+                                                             To="0" Duration="0:0:0.28" AccelerationRatio="0.2" DecelerationRatio="0.2"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.ExitActions>
+                            </Trigger>
+
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="root" Property="Opacity" Value="0.6"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Variants -->
+    <Style x:Key="BtnPrimary" x:Shared="False" BasedOn="{StaticResource BtnBase}" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource AccentBrush}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource AccentBrush}"/>
+        </Style>
+
+    <Style x:Key="BtnGhost" x:Shared="False" BasedOn="{StaticResource BtnBase}" TargetType="Button">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Foreground" Value="{StaticResource Ink}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderClr}"/>
+        </Style>
+
+    <Style x:Key="BtnDanger" x:Shared="False" BasedOn="{StaticResource BtnBase}" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource Danger}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource Danger}"/>
+        </Style>
+
+        <!-- Small info pill -->
+    <Style x:Key="InfoPill" x:Shared="False" TargetType="Border">
+            <Setter Property="CornerRadius" Value="12"/>
+            <Setter Property="Background" Value="{StaticResource Muted}"/>
+            <Setter Property="Padding" Value="14,8"/>
+        </Style>
+
+        <!-- Centered button style (for Play) -->
+    <Style x:Key="BtnCenter" x:Shared="False" BasedOn="{StaticResource BtnBase}" TargetType="Button">
+            <Setter Property="MinHeight" Value="72"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="root"
+                                CornerRadius="12"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                SnapsToDevicePixels="True">
+
+                            <Grid ClipToBounds="True">
+                                <!-- Hover fill expands left-to-right using ScaleTransform on X -->
+                                <Rectangle x:Name="HoverFill"
+                                           RadiusX="10" RadiusY="10"
+                                           HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
+                                           RenderTransformOrigin="0,0.5"
+                                           IsHitTestVisible="False">
+                                    <Rectangle.Fill>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                            <GradientStop Color="#2563EB" Offset="0"/>
+                                            <GradientStop Color="#60A5FA" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Rectangle.Fill>
+                                    <Rectangle.RenderTransform>
+                                        <ScaleTransform ScaleX="0" ScaleY="1" />
+                                    </Rectangle.RenderTransform>
+                                </Rectangle>
+
+                                <!-- Centered content -->
+                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="8,0">
+                                    <TextBlock Text="{TemplateBinding Tag}" FontSize="20" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                                    <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Trigger.EnterActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="HoverFill"
+                                                             Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)"
+                                                             To="1" Duration="0:0:0.28" AccelerationRatio="0.2" DecelerationRatio="0.2"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.EnterActions>
+                                <Trigger.ExitActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="HoverFill"
+                                                             Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)"
+                                                             To="0" Duration="0:0:0.28" AccelerationRatio="0.2" DecelerationRatio="0.2"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.ExitActions>
+                            </Trigger>
+
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="root" Property="Opacity" Value="0.6"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- No-hover Ghost (for Logout) -->
+    <Style x:Key="BtnGhostNoHover" x:Shared="False" BasedOn="{StaticResource BtnBase}" TargetType="Button">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Foreground" Value="{StaticResource Ink}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderClr}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="root"
+                                CornerRadius="12"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                SnapsToDevicePixels="True"
+                                RenderTransformOrigin="0.5,0.5">
+                            <Border.RenderTransform>
+                                <ScaleTransform ScaleX="1" ScaleY="1"/>
+                            </Border.RenderTransform>
+
+                            <Grid>
+                                <Grid Margin="12,0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="56"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Border Width="48" Height="48" CornerRadius="24" Background="White" VerticalAlignment="Center">
+                                        <TextBlock Text="{TemplateBinding Tag}"
+                                                   Grid.Column="0"
+                                                   HorizontalAlignment="Center"
+                                                   VerticalAlignment="Center"
+                                                   FontSize="20"/>
+                                    </Border>
+
+                                    <ContentPresenter Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="12,0"/>
+                                </Grid>
+                            </Grid>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Trigger.EnterActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1.03" Duration="0:0:0.1"/>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1.03" Duration="0:0:0.1"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.EnterActions>
+                                <Trigger.ExitActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.1"/>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.1"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.ExitActions>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Trigger.EnterActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="0.965" Duration="0:0:0.08"/>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="0.965" Duration="0:0:0.08"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.EnterActions>
+                                <Trigger.ExitActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.18">
+                                                <DoubleAnimation.EasingFunction>
+                                                    <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                </DoubleAnimation.EasingFunction>
+                                            </DoubleAnimation>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.18">
+                                                <DoubleAnimation.EasingFunction>
+                                                    <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                </DoubleAnimation.EasingFunction>
+                                            </DoubleAnimation>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.ExitActions>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="root" Property="Opacity" Value="0.6"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- No-hover Danger (for Exit) -->
+    <Style x:Key="BtnDangerNoHover" x:Shared="False" BasedOn="{StaticResource BtnBase}" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource Danger}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource Danger}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="root"
+                                CornerRadius="12"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                SnapsToDevicePixels="True"
+                                RenderTransformOrigin="0.5,0.5">
+                            <Border.RenderTransform>
+                                <ScaleTransform ScaleX="1" ScaleY="1"/>
+                            </Border.RenderTransform>
+
+                            <Grid>
+                                <Grid Margin="12,0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="56"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Border Width="48" Height="48" CornerRadius="24" Background="{TemplateBinding Background}" VerticalAlignment="Center">
+                                        <TextBlock Text="{TemplateBinding Tag}"
+                                                   Grid.Column="0"
+                                                   HorizontalAlignment="Center"
+                                                   VerticalAlignment="Center"
+                                                   FontSize="20" Foreground="{TemplateBinding Foreground}"/>
+                                    </Border>
+
+                                    <ContentPresenter Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="12,0"/>
+                                </Grid>
+                            </Grid>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="root" Property="Opacity" Value="0.92"/>
+                                <Trigger.EnterActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1.03" Duration="0:0:0.1"/>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1.03" Duration="0:0:0.1"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.EnterActions>
+                                <Trigger.ExitActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.1"/>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.1"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.ExitActions>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Trigger.EnterActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="0.965" Duration="0:0:0.08"/>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="0.965" Duration="0:0:0.08"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.EnterActions>
+                                <Trigger.ExitActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.18">
+                                                <DoubleAnimation.EasingFunction>
+                                                    <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                </DoubleAnimation.EasingFunction>
+                                            </DoubleAnimation>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.18">
+                                                <DoubleAnimation.EasingFunction>
+                                                    <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                </DoubleAnimation.EasingFunction>
+                                            </DoubleAnimation>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.ExitActions>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="root" Property="Opacity" Value="0.6"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Compact rounded button (no icon bubble), for dialogs/popups -->
+    <Style x:Key="BtnSmallBase" x:Shared="False" TargetType="Button">
+            <Setter Property="MinHeight" Value="40"/>
+            <Setter Property="MinWidth" Value="90"/>
+            <Setter Property="Padding" Value="14,8"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="root" CornerRadius="10"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="root" Property="Opacity" Value="0.92"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="root" Property="Opacity" Value="0.88"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="root" Property="Opacity" Value="0.6"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    <Style x:Key="BtnSmallPrimary" x:Shared="False" BasedOn="{StaticResource BtnSmallBase}" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource AccentBrush}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource AccentBrush}"/>
+        </Style>
+    <Style x:Key="BtnSmallGhost" x:Shared="False" BasedOn="{StaticResource BtnSmallBase}" TargetType="Button">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Foreground" Value="{StaticResource Ink}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource BorderClr}"/>
+        </Style>
+
+        <!-- Icon button that expands on hover into a labeled button (for Admin/Settings) -->
+    <Style x:Key="BtnIconExpand" x:Shared="False" TargetType="Button">
+            <!-- Slightly smaller icon button so utilities feel lighter -->
+            <Setter Property="Height" Value="56"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="root" Width="56" Height="56" CornerRadius="28" Background="#F8FAFC" BorderBrush="{StaticResource BorderClr}" BorderThickness="1" SnapsToDevicePixels="True">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="56"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <!-- Icon cell (smaller) -->
+                                <Viewbox Grid.Column="0" Stretch="Uniform" Width="22" Height="22" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                    <TextBlock x:Name="GearIcon" Text="⚙" FontSize="18" RenderTransformOrigin="0.5,0.5">
+                                        <TextBlock.RenderTransform>
+                                            <RotateTransform Angle="0"/>
+                                        </TextBlock.RenderTransform>
+                                    </TextBlock>
+                                </Viewbox>
+
+                                <!-- Label cell, initially invisible -->
+                                <Border Grid.Column="1" Background="Transparent" HorizontalAlignment="Left" VerticalAlignment="Center" Padding="6,0">
+                                    <TextBlock x:Name="lbl" Text="Admin panel" FontSize="14" Foreground="{StaticResource Ink}" Opacity="0" VerticalAlignment="Center"/>
+                                </Border>
+                            </Grid>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Trigger.EnterActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="Width" To="160" Duration="0:0:0.22" AccelerationRatio="0.2" DecelerationRatio="0.2" />
+                                            <DoubleAnimation Storyboard.TargetName="lbl" Storyboard.TargetProperty="Opacity" To="1" Duration="0:0:0.16" BeginTime="0:0:0.06" />
+                                            <DoubleAnimation Storyboard.TargetName="GearIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(RotateTransform.Angle)" To="90" Duration="0:0:0.22" />
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.EnterActions>
+                                <Trigger.ExitActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="Width" To="56" Duration="0:0:0.18" AccelerationRatio="0.2" DecelerationRatio="0.2" />
+                                            <DoubleAnimation Storyboard.TargetName="lbl" Storyboard.TargetProperty="Opacity" To="0" Duration="0:0:0.12" />
+                                            <DoubleAnimation Storyboard.TargetName="GearIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(RotateTransform.Angle)" To="0" Duration="0:0:0.18" />
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.ExitActions>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="root" Property="Opacity" Value="0.5"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Dashboard entrance: title, card, then tiles staggered -->
+    <Storyboard x:Key="DashboardEntrance" x:Shared="False">
+            <DoubleAnimation Storyboard.TargetName="TitleBlock" Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.5"/>
+            <DoubleAnimation Storyboard.TargetName="TitleBlock" Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" From="-18" To="0" Duration="0:0:0.5"/>
+
+            <DoubleAnimation Storyboard.TargetName="ProfileCard" Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.6" BeginTime="0:0:0.1"/>
+            <DoubleAnimation Storyboard.TargetName="ProfileCard" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" From="0.96" To="1" Duration="0:0:0.5" BeginTime="0:0:0.1"/>
+            <DoubleAnimation Storyboard.TargetName="ProfileCard" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" From="0.96" To="1" Duration="0:0:0.5" BeginTime="0:0:0.1"/>
+
+            <DoubleAnimation Storyboard.TargetName="PlayButton" Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.4" BeginTime="0:0:0.25"/>
+            <DoubleAnimation Storyboard.TargetName="PlayButton" Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" From="20" To="0" Duration="0:0:0.4" BeginTime="0:0:0.25"/>
+
+            <DoubleAnimation Storyboard.TargetName="LeaderboardButton" Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.4" BeginTime="0:0:0.35"/>
+            <DoubleAnimation Storyboard.TargetName="LeaderboardButton" Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" From="20" To="0" Duration="0:0:0.4" BeginTime="0:0:0.35"/>
+
+            <DoubleAnimation Storyboard.TargetName="ProfileButton" Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.4" BeginTime="0:0:0.45"/>
+            <DoubleAnimation Storyboard.TargetName="ProfileButton" Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" From="20" To="0" Duration="0:0:0.4" BeginTime="0:0:0.45"/>
+
+            <DoubleAnimation Storyboard.TargetName="DifficultyButton" Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.4" BeginTime="0:0:0.55"/>
+            <DoubleAnimation Storyboard.TargetName="DifficultyButton" Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" From="20" To="0" Duration="0:0:0.4" BeginTime="0:0:0.55"/>
+        </Storyboard>
+
+        <!-- Tile button style with hover scale and glow -->
+    <Style x:Key="TileBtn" x:Shared="False" TargetType="Button">
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="root" CornerRadius="16" Background="SlateBlue" Padding="24" SnapsToDevicePixels="True">
+                            <Border.Effect>
+                                <DropShadowEffect x:Name="shadow" BlurRadius="0" ShadowDepth="0" Opacity="0" Color="#000000"/>
+                            </Border.Effect>
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="6"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <TextBlock x:Name="Icon" Text="★" FontSize="28" Opacity="0.9"/>
+                                <TextBlock Grid.Row="2" Text="Title" FontSize="18"/>
+                                <TextBlock Grid.Row="3" Text="Subtitle" FontSize="12" Opacity="0.9"/>
+                            </Grid>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Trigger.EnterActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1.03" Duration="0:0:0.15"/>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1.03" Duration="0:0:0.15"/>
+                                            <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="18" Duration="0:0:0.2"/>
+                                            <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0.35" Duration="0:0:0.2"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.EnterActions>
+                                <Trigger.ExitActions>
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.16"/>
+                                            <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.16"/>
+                                            <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="0" Duration="0:0:0.16"/>
+                                            <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0" Duration="0:0:0.16"/>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </Trigger.ExitActions>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        
+        <!-- RGB gradient brushes for tiles -->
+        <LinearGradientBrush x:Key="PlayGrad" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#10B981" Offset="0"/>
+            <GradientStop Color="#22C55E" Offset="1"/>
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="LeaderGrad" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#F59E0B" Offset="0"/>
+            <GradientStop Color="#F97316" Offset="1"/>
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="ProfileGrad" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#60A5FA" Offset="0"/>
+            <GradientStop Color="#06B6D4" Offset="1"/>
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="DifficultyGrad" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#A78BFA" Offset="0"/>
+            <GradientStop Color="#8B5CF6" Offset="1"/>
+        </LinearGradientBrush>
+        <SolidColorBrush x:Key="TileWhiteBorder" Color="#CCFFFFFF"/>
+
+        <!-- Difficulty color brushes for borders -->
+        <SolidColorBrush x:Key="DiffEasy" Color="#10B981"/>   <!-- green -->
+        <SolidColorBrush x:Key="DiffNormal" Color="#F59E0B"/> <!-- orange -->
+        <SolidColorBrush x:Key="DiffHard" Color="#EF4444"/>   <!-- red -->
+    </Window.Resources>
+    <!-- Root dashboard layout -->
+    <Grid Background="{StaticResource DashboardBg}">
+        <!-- Floating decorative glyphs -->
+        <Canvas IsHitTestVisible="False" Opacity="0.12">
+            <TextBlock Text="👑" FontSize="44" Canvas.Left="40" Canvas.Top="80" RenderTransformOrigin="0.5,0.5">
+                <TextBlock.RenderTransform>
+                    <TranslateTransform Y="0"/>
+                </TextBlock.RenderTransform>
+                <TextBlock.Triggers>
+                    <EventTrigger RoutedEvent="Loaded">
+                        <BeginStoryboard>
+                            <Storyboard RepeatBehavior="Forever" AutoReverse="True">
+                                <DoubleAnimation Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.Y)" From="0" To="10" Duration="0:0:4"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                </TextBlock.Triggers>
+            </TextBlock>
+            <TextBlock Text="/" FontSize="80" Canvas.Left="360" Canvas.Top="220" Opacity="0.2"/>
+            <TextBlock Text="✦" FontSize="52" Canvas.Left="920" Canvas.Top="160"/>
+        </Canvas>
+
+        <!-- Scale the whole dashboard content to avoid emptiness on large screens -->
+        <Viewbox x:Name="RootScaler" Stretch="Uniform" StretchDirection="Both" 
+                 HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Grid Margin="32">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="20"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="8"/>
+                <RowDefinition Height="Auto"/>
+                    <!-- Reduce filler height so utilities sit higher -->
+                    <RowDefinition Height="0"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Title -->
+            <StackPanel Grid.Row="0" HorizontalAlignment="Center">
+                <TextBlock x:Name="TitleBlock" Text="VUA TIẾNG VIỆT" FontSize="56" FontWeight="Black" Foreground="#FF7A18" Opacity="0">
+                    <TextBlock.RenderTransform>
+                        <TranslateTransform Y="0"/>
+                    </TextBlock.RenderTransform>
+                </TextBlock>
+                <Rectangle Height="4" Width="220" Fill="#FF8A00" RadiusX="2" RadiusY="2" HorizontalAlignment="Center" Margin="0,6,0,0"/>
+            </StackPanel>
+
+        <!-- Compact Profile Card (half width, centered) -->
+        <Border x:Name="ProfileCard" Grid.Row="2" CornerRadius="14" Padding="12" Opacity="0" Width="460" HorizontalAlignment="Center"
+            BorderThickness="2">
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#6D28D9" Offset="0"/>
+                        <GradientStop Color="#7C3AED" Offset="1"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+                <Border.Effect>
+                    <DropShadowEffect BlurRadius="18" ShadowDepth="0" Opacity="0.32"/>
+                </Border.Effect>
+                <Border.RenderTransform>
+                    <ScaleTransform ScaleX="1" ScaleY="1"/>
+                </Border.RenderTransform>
+                <Border.Style>
+                    <Style TargetType="Border" BasedOn="{x:Null}">
+                        <Setter Property="BorderBrush" Value="#33FFFFFF"/>
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding SelectedDifficulty}" Value="Dễ">
+                                <Setter Property="BorderBrush" Value="{StaticResource DiffEasy}"/>
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding SelectedDifficulty}" Value="Trung Bình">
+                                <Setter Property="BorderBrush" Value="{StaticResource DiffNormal}"/>
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding SelectedDifficulty}" Value="Khó">
+                                <Setter Property="BorderBrush" Value="{StaticResource DiffHard}"/>
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Border.Style>
+
+                <Grid VerticalAlignment="Center">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="12"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Avatar (match profile button icon): gradient circle + MDL2 person glyph -->
+                    <Grid Grid.Column="0" Width="56" Height="56" VerticalAlignment="Center" HorizontalAlignment="Left">
+                        <Ellipse Fill="{StaticResource ProfileGrad}"/>
+                        <TextBlock Text="&#xE77B;" FontFamily="Segoe MDL2 Assets" FontSize="24" Foreground="White"
+                                   HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Grid>
+
+                    <!-- Name -->
+                    <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                        <TextBlock Text="{Binding PlayerName, FallbackValue=''}" FontSize="22" FontWeight="SemiBold" Foreground="White"/>
+                        <TextBlock Text="{Binding PlayerSubtitle, FallbackValue=''}" FontSize="12" Foreground="#E5ECFF" Opacity="0.9"/>
+                    </StackPanel>
+
+                    <!-- Stat chips (smaller, transparent bg + white border) -->
+                    <StackPanel Grid.Column="3" Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Right">
+                        <Border CornerRadius="10" Background="Transparent" BorderBrush="#CCFFFFFF" BorderThickness="1" Padding="10,6" Margin="6,0">
+                            <StackPanel HorizontalAlignment="Center">
+                                <TextBlock Text="Highest Score" Foreground="#E5ECFF" FontSize="11" HorizontalAlignment="Center"/>
+                                <TextBlock Text="{Binding HighestScore, StringFormat=N0}" Foreground="White" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+
+                        <Border CornerRadius="10" Background="Transparent" BorderBrush="#CCFFFFFF" BorderThickness="1" Padding="10,6" Margin="6,0">
+                            <StackPanel HorizontalAlignment="Center">
+                                <TextBlock Text="Coins" Foreground="#E5ECFF" FontSize="11" HorizontalAlignment="Center"/>
+                                <TextBlock Text="{Binding Coins, StringFormat=N0}" Foreground="White" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+
+                        <Border CornerRadius="10" Background="Transparent" BorderBrush="#CCFFFFFF" BorderThickness="1" Padding="10,6" Margin="6,0">
+                            <StackPanel HorizontalAlignment="Center">
+                                <TextBlock Text="Rank" Foreground="#E5ECFF" FontSize="11" HorizontalAlignment="Center"/>
+                                <TextBlock Text="{Binding RankDisplay}" Foreground="White" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Main menu: 4 tiles in a fixed width container (header removed) -->
+            <StackPanel Grid.Row="4" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Grid Width="920">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                <!-- Play -->
+                <Button x:Name="PlayButton" Grid.Column="0" Margin="12" Command="{Binding PlayCommand}" Opacity="0">
+                    <Button.RenderTransform>
+                        <TranslateTransform Y="0"/>
+                    </Button.RenderTransform>
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border x:Name="root" CornerRadius="20" Padding="18" BorderBrush="{StaticResource TileWhiteBorder}" BorderThickness="2" Height="120">
+                                <Border.Background>
+                                    <StaticResource ResourceKey="PlayGrad"/>
+                                </Border.Background>
+                                <Border.RenderTransform>
+                                    <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                </Border.RenderTransform>
+                                <Border.Effect>
+                                    <DropShadowEffect x:Name="shadow" BlurRadius="0" ShadowDepth="0" Opacity="0"/>
+                                </Border.Effect>
+                                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                                    <TextBlock x:Name="PlayIcon" Text="▶" FontSize="24" Foreground="White" HorizontalAlignment="Center" TextAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                                        <TextBlock.RenderTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                                <RotateTransform Angle="0"/>
+                                                <TranslateTransform X="0" Y="0"/>
+                                            </TransformGroup>
+                                        </TextBlock.RenderTransform>
+                                    </TextBlock>
+                                    <TextBlock Text="Play" FontSize="16" Foreground="White" HorizontalAlignment="Center" TextAlignment="Center"/>
+                                    <TextBlock Text="Bắt đầu chơi ngay" FontSize="10" Foreground="White" Opacity="0.9" HorizontalAlignment="Center" TextAlignment="Center"/>
+                                </StackPanel>
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1.04" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1.04" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="18" Duration="0:0:0.18"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0.35" Duration="0:0:0.18"/>
+                                                <!-- Icon hover wiggle -->
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1.12" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1.12" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(RotateTransform.Angle)" To="8" Duration="0:0:0.12"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="0" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0" Duration="0:0:0.12"/>
+                                                <!-- Icon hover out reset -->
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(RotateTransform.Angle)" To="0" Duration="0:0:0.12"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                                <!-- Icon press bounce -->
+                                <Trigger Property="IsPressed" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="0.94" Duration="0:0:0.08"/>
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="0.94" Duration="0:0:0.08"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                                <DoubleAnimation Storyboard.TargetName="PlayIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                                <Trigger Property="IsPressed" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="0.965" Duration="0:0:0.08"/>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="0.965" Duration="0:0:0.08"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                            </Button.Template>
+                        </Button>
+
+                <!-- Leaderboard -->
+                <Button x:Name="LeaderboardButton" Grid.Column="1" Margin="12" Style="{StaticResource TileBtn}" Command="{Binding LeaderboardCommand}" Opacity="0">
+                    <Button.RenderTransform>
+                        <TranslateTransform Y="0"/>
+                    </Button.RenderTransform>
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border x:Name="root" CornerRadius="20" Padding="18" Height="120" BorderBrush="{StaticResource TileWhiteBorder}" BorderThickness="2">
+                                <Border.Background>
+                                    <StaticResource ResourceKey="LeaderGrad"/>
+                                </Border.Background>
+                                <Border.RenderTransform>
+                                    <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                </Border.RenderTransform>
+                                <Border.Effect>
+                                    <DropShadowEffect x:Name="shadow" BlurRadius="0" ShadowDepth="0" Opacity="0"/>
+                                </Border.Effect>
+                                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                                    <TextBlock x:Name="LeaderIcon" Text="🏆" FontSize="24" Foreground="White" HorizontalAlignment="Center" TextAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                                        <TextBlock.RenderTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                                <RotateTransform Angle="0"/>
+                                                <TranslateTransform X="0" Y="0"/>
+                                            </TransformGroup>
+                                        </TextBlock.RenderTransform>
+                                    </TextBlock>
+                                    <TextBlock Text="LeaderBoard" FontSize="16" Foreground="White" HorizontalAlignment="Center" TextAlignment="Center"/>
+                                    <TextBlock Text="Xem bảng xếp hạng" FontSize="10" Foreground="White" Opacity="0.9" HorizontalAlignment="Center" TextAlignment="Center"/>
+                                </StackPanel>
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1.04" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1.04" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="18" Duration="0:0:0.18"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0.35" Duration="0:0:0.18"/>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1.12" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1.12" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(RotateTransform.Angle)" To="-8" Duration="0:0:0.12"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="0" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(RotateTransform.Angle)" To="0" Duration="0:0:0.12"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                                <Trigger Property="IsPressed" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="0.94" Duration="0:0:0.08"/>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="0.94" Duration="0:0:0.08"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                                <DoubleAnimation Storyboard.TargetName="LeaderIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+
+                <!-- Profile -->
+                <Button x:Name="ProfileButton" Grid.Column="2" Margin="12" Style="{StaticResource TileBtn}" Command="{Binding ProfileCommand}" Opacity="0">
+                    <Button.RenderTransform>
+                        <TranslateTransform Y="0"/>
+                    </Button.RenderTransform>
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border x:Name="root" CornerRadius="20" Padding="18" Height="120" BorderBrush="{StaticResource TileWhiteBorder}" BorderThickness="2">
+                                <Border.Background>
+                                    <StaticResource ResourceKey="ProfileGrad"/>
+                                </Border.Background>
+                                <Border.RenderTransform>
+                                    <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                </Border.RenderTransform>
+                                <Border.Effect>
+                                    <DropShadowEffect x:Name="shadow" BlurRadius="0" ShadowDepth="0" Opacity="0"/>
+                                </Border.Effect>
+                                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                                    <TextBlock x:Name="ProfileIcon" Text="👤" FontSize="24" Foreground="White" HorizontalAlignment="Center" TextAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                                        <TextBlock.RenderTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                                <RotateTransform Angle="0"/>
+                                                <TranslateTransform X="0" Y="0"/>
+                                            </TransformGroup>
+                                        </TextBlock.RenderTransform>
+                                    </TextBlock>
+                                    <TextBlock Text="Profile" FontSize="16" Foreground="White" HorizontalAlignment="Center" TextAlignment="Center"/>
+                                    <TextBlock Text="Thông tin cá nhân" FontSize="10" Foreground="White" Opacity="0.9" HorizontalAlignment="Center" TextAlignment="Center"/>
+                                </StackPanel>
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1.04" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1.04" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="18" Duration="0:0:0.18"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0.35" Duration="0:0:0.18"/>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1.12" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1.12" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(RotateTransform.Angle)" To="6" Duration="0:0:0.12"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="0" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(RotateTransform.Angle)" To="0" Duration="0:0:0.12"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                                <Trigger Property="IsPressed" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="0.94" Duration="0:0:0.08"/>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="0.94" Duration="0:0:0.08"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                                <DoubleAnimation Storyboard.TargetName="ProfileIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+
+                <!-- Difficulty -->
+                <Button x:Name="DifficultyButton" Grid.Column="3" Margin="12" Style="{StaticResource TileBtn}" Command="{Binding DifficultyCommand}" Opacity="0">
+                    <Button.RenderTransform>
+                        <TranslateTransform Y="0"/>
+                    </Button.RenderTransform>
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <!-- Difficulty tile (standard single border) -->
+                            <Border x:Name="root" CornerRadius="20" Padding="18" Height="120" BorderBrush="{StaticResource TileWhiteBorder}" BorderThickness="2">
+                                <Border.Background>
+                                    <StaticResource ResourceKey="DifficultyGrad"/>
+                                </Border.Background>
+                                <Border.RenderTransform>
+                                    <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                </Border.RenderTransform>
+                                <Border.Effect>
+                                    <DropShadowEffect x:Name="shadow" BlurRadius="0" ShadowDepth="0" Opacity="0"/>
+                                </Border.Effect>
+                                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                                    <TextBlock x:Name="DiffIcon" Text="◎" FontSize="24" Foreground="White" HorizontalAlignment="Center" TextAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                                        <TextBlock.RenderTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform ScaleX="1" ScaleY="1"/>
+                                                <RotateTransform Angle="0"/>
+                                                <TranslateTransform X="0" Y="0"/>
+                                            </TransformGroup>
+                                        </TextBlock.RenderTransform>
+                                    </TextBlock>
+                                    <TextBlock Text="Độ khó" FontSize="16" Foreground="White" HorizontalAlignment="Center" TextAlignment="Center"/>
+                                    <TextBlock Text="Chọn mức độ khó" FontSize="10" Foreground="White" Opacity="0.9" HorizontalAlignment="Center" TextAlignment="Center"/>
+                                </StackPanel>
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1.04" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1.04" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="18" Duration="0:0:0.18"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0.35" Duration="0:0:0.18"/>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1.12" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1.12" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(RotateTransform.Angle)" To="-6" Duration="0:0:0.12"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="root" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="BlurRadius" To="0" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="shadow" Storyboard.TargetProperty="Opacity" To="0" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.12"/>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(RotateTransform.Angle)" To="0" Duration="0:0:0.12"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                                <Trigger Property="IsPressed" Value="True">
+                                    <Trigger.EnterActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="0.94" Duration="0:0:0.08"/>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="0.94" Duration="0:0:0.08"/>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.EnterActions>
+                                    <Trigger.ExitActions>
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleX)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                                <DoubleAnimation Storyboard.TargetName="DiffIcon" Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[0].(ScaleTransform.ScaleY)" To="1" Duration="0:0:0.18">
+                                                    <DoubleAnimation.EasingFunction>
+                                                        <ElasticEase EasingMode="EaseOut" Oscillations="1" Springiness="3"/>
+                                                    </DoubleAnimation.EasingFunction>
+                                                </DoubleAnimation>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </Trigger.ExitActions>
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+                </Grid>
+            </StackPanel>
+
+            <!-- Utilities section: 3 evenly spaced buttons (header removed) -->
+            <StackPanel Grid.Row="6" Margin="0,0,0,0" HorizontalAlignment="Center">
+                <Grid Width="920" Margin="0,0,0,0">
+                    <Grid.LayoutTransform>
+                        <ScaleTransform ScaleX="0.80" ScaleY="0.80"/>
+                    </Grid.LayoutTransform>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <!-- Logout (left) -->
+                <Border Grid.Column="0" CornerRadius="12" Background="Transparent" BorderThickness="0" Padding="0" Margin="12,0">
+                <Button Style="{StaticResource BtnGhostNoHover}"
+                    Tag="↺" Content="Đăng xuất"
+                    Command="{Binding LogoutCommand}"
+                    Width="180" Height="44"
+                    HorizontalAlignment="Center" FontSize="14"/>
+                </Border>
+            <Border Grid.Column="1" CornerRadius="12" Background="Transparent" BorderThickness="0" Padding="0" Margin="12,0"
+                Visibility="{Binding IsAdmin, Converter={StaticResource Bool2Vis}}">
+            <Button Style="{StaticResource BtnIconExpand}"
+                HorizontalAlignment="Center" VerticalAlignment="Center"
+                FocusVisualStyle="{x:Null}"
+                Command="{Binding AdminPanelCommand}"
+                ToolTip="Admin panel"/>
+            </Border>
+                    <Border Grid.Column="2" CornerRadius="12" Background="Transparent" BorderThickness="0" Padding="0" Margin="12,0">
+                        <Button Style="{StaticResource BtnDangerNoHover}"
+                                Tag="⛔" Content="Thoát"
+                                Command="{Binding ExitCommand}"
+                                Width="180" Height="44"
+                                HorizontalAlignment="Center" FontSize="14"/>
+                    </Border>
+                    <!-- Removed duplicate Exit button -->
+                </Grid>
+            </StackPanel>
+        </Grid>
+        </Viewbox>
+
+        <!-- Difficulty selection popup overlay (top-level so it sits above the Viewbox content) -->
+        <Border x:Name="DifficultyPopupOverlay" Visibility="Collapsed" Background="#66000000" Panel.ZIndex="50" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Opacity="0">
+            <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Border x:Name="DifficultyPopupCard" Width="420" CornerRadius="12" Background="White" Padding="18" Opacity="0" RenderTransformOrigin="0.5,0.5">
+                    <Border.RenderTransform>
+                        <ScaleTransform ScaleX="0.96" ScaleY="0.96"/>
+                    </Border.RenderTransform>
+                    <StackPanel>
+                        <TextBlock Text="Chọn độ khó" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,12"/>
+
+                        <!-- Radio buttons: Dễ, Trung Bình, Khó with nicer visuals -->
+                        <StackPanel Margin="6,0,6,0">
+                            <RadioButton x:Name="RbEasy" Content="Dễ" GroupName="DifficultyGroup" IsChecked="True" Style="{StaticResource DifficultyRadioStyle}" Margin="0,6"/>
+                            <RadioButton x:Name="RbNormal" Content="Trung Bình" GroupName="DifficultyGroup" Style="{StaticResource DifficultyRadioStyle}" Margin="0,6"/>
+                            <RadioButton x:Name="RbHard" Content="Khó" GroupName="DifficultyGroup" Style="{StaticResource DifficultyRadioStyle}" Margin="0,6"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+                            <!-- Use compact dialog buttons (no icon bubble) to avoid icon artifact -->
+                            <Button x:Name="BtnDifficultyCancel" Content="Hủy" Margin="0,0,8,0" Style="{StaticResource BtnSmallGhost}" IsCancel="True"/>
+                            <Button x:Name="BtnDifficultyOk" Content="OK" Style="{StaticResource BtnSmallPrimary}" IsDefault="True"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+
+        <!-- Footer text at bottom center -->
+        <TextBlock Text="© 2025 Vua Tiếng Việt. Trò chơi giáo dục Tiếng Việt hàng đầu." 
+                   Foreground="#E6FFFFFF" FontSize="12" HorizontalAlignment="Center" 
+                   VerticalAlignment="Bottom" Margin="0,0,0,18"/>
+    </Grid>
+</Window>
