@@ -1309,3 +1309,53 @@
 [2025-09-26T12:11:06.1500896+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
 [2025-09-26T12:11:06.1507069+07:00] INFO: RefreshPlayerFromStoreAsync end
 [2025-09-26T12:11:07.4301897+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-09-26T12:21:23.9249115+07:00] INFO: LoginWindow ctor
+[2025-09-26T12:21:28.7062507+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-09-26T12:21:28.7070887+07:00] INFO: UserMenuWindow ctor start
+[2025-09-26T12:21:28.7268455+07:00] INFO: InitializeComponent completed
+[2025-09-26T12:21:28.7286418+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-09-26T12:21:28.7290494+07:00] INFO: UserMenuWindow ctor end
+[2025-09-26T12:21:28.7298832+07:00] INFO: PlayerDataStore created (background)
+[2025-09-26T12:21:28.7497382+07:00] INFO: Showing UserMenuWindow
+[2025-09-26T12:21:28.8083490+07:00] INFO: UserMenuWindow Activated
+[2025-09-26T12:21:28.8106676+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-26T12:21:28.8404156+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-26T12:21:28.8414198+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-26T12:21:31.9746318+07:00] INFO: Open LeaderBoard requested
+[2025-09-26T12:22:15.5636140+07:00] INFO: UserMenuWindow Activated
+[2025-09-26T12:22:15.5641223+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-26T12:22:15.5741257+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-26T12:22:15.5773381+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-26T12:22:15.5776855+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-26T12:22:15.5781436+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-26T12:22:15.5784075+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-26T12:22:16.3627605+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-09-26T12:25:37.1470343+07:00] INFO: LoginWindow ctor
+[2025-09-26T12:25:41.7272095+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-09-26T12:25:41.7279530+07:00] INFO: UserMenuWindow ctor start
+[2025-09-26T12:25:41.7477167+07:00] INFO: InitializeComponent completed
+[2025-09-26T12:25:41.7496669+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-09-26T12:25:41.7500623+07:00] INFO: UserMenuWindow ctor end
+[2025-09-26T12:25:41.7506015+07:00] INFO: PlayerDataStore created (background)
+[2025-09-26T12:25:41.7673444+07:00] INFO: Showing UserMenuWindow
+[2025-09-26T12:25:41.8364675+07:00] INFO: UserMenuWindow Activated
+[2025-09-26T12:25:41.8387080+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-26T12:25:41.8697482+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-26T12:25:41.8704447+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-26T12:25:45.5291078+07:00] INFO: Profile requested
+[2025-09-26T12:25:46.8744527+07:00] INFO: UserMenuWindow Activated
+[2025-09-26T12:25:46.8752242+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-26T12:25:46.8921448+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-26T12:25:46.8982764+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-26T12:25:46.8987414+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-26T12:25:46.8995610+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-26T12:25:46.9001449+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-26T12:25:47.5918027+07:00] INFO: Open LeaderBoard requested
+[2025-09-26T12:25:52.3601759+07:00] INFO: UserMenuWindow Activated
+[2025-09-26T12:25:52.3610569+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-26T12:25:52.3691216+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-26T12:25:52.3709080+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-26T12:25:52.3713381+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-26T12:25:52.3718082+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-26T12:25:52.3721430+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-26T12:26:00.2776135+07:00] INFO: UserMenuWindow closed. WasLogout=False

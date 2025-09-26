@@ -39,18 +39,6 @@ namespace VuaTiengViet.Views
             }
         }
 
-        private void Refresh_Click(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                DataContext = new LeaderBoardViewModel();
-            }
-            catch (Exception ex)
-            {
-                VuaTiengViet.Services.DebugLog.Error("LeaderBoard refresh failed", ex);
-            }
-        }
-
         // # rank cho từng hàng
         private void RankCell_Loaded(object sender, RoutedEventArgs e)
         {

@@ -111,10 +111,6 @@
 
         <!-- Top bar: back (left) and refresh (right) ghost buttons -->
         <Grid Grid.Row="0">
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*"/>
-                <ColumnDefinition Width="Auto"/>
-            </Grid.ColumnDefinitions>
 
         <Button x:Name="BackButton"
                     Click="Back_Click"
@@ -123,17 +119,6 @@
                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
                     <TextBlock Text="⟵" FontSize="18" Margin="0,0,8,0"/>
                     <TextBlock Text="Quay lại"/>
-                </StackPanel>
-            </Button>
-
-        <Button Grid.Column="1"
-                    x:Name="RefreshButton"
-                    Click="Refresh_Click"
-                    HorizontalAlignment="Right"
-                    Style="{StaticResource PillButton}">
-                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                    <TextBlock Text="⟲" FontSize="18" Margin="0,0,8,0"/>
-                    <TextBlock Text="Làm mới"/>
                 </StackPanel>
             </Button>
         </Grid>
