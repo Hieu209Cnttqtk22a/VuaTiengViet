@@ -160,7 +160,7 @@ VuaTiengViet/
 ## 👨‍💻 Tác Giả
 
 - **Nguyễn Minh Hiếu 20/9** - *Developer & UI Designer*
-- **tạ Việt Quang Khải** - *Developer & UI Designer*
+- **Tạ Việt Quang Khải** - *Developer & UI Designer*
 
 ---
 
