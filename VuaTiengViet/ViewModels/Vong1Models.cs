@@ -590,7 +590,6 @@ namespace VuaTiengViet.ViewModels
             _fiftyFiftyUses++;
             if (_fiftyFiftyUses >= MaxFiftyFiftyUsesPerRound)
                 Can5050 = false;
-            Can5050 = false;
             RaiseAll();
         }
 

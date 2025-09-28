@@ -437,6 +437,7 @@ namespace VuaTiengViet.Views
             }
 
             AnswerPopup.Visibility = Visibility.Visible;
+            AnswerPopup.IsHitTestVisible = true;
             if (PopupCard.RenderTransform is TransformGroup tg)
             {
                 var tt = tg.Children.OfType<TranslateTransform>().FirstOrDefault();
@@ -485,6 +486,7 @@ namespace VuaTiengViet.Views
                 outSb.Completed += (_, __2) =>
                 {
                     AnswerPopup.Visibility = Visibility.Collapsed;
+                    AnswerPopup.IsHitTestVisible = false;
                     _popupActive = false;
                     Dispatcher.BeginInvoke(new Action(() =>
                     {
@@ -770,6 +772,7 @@ namespace VuaTiengViet.Views
 
             // Show popup
             AnswerPopup.Visibility = Visibility.Visible;
+            AnswerPopup.IsHitTestVisible = true;
             if (PopupCard.RenderTransform is TransformGroup tg)
             {
                 var tt = tg.Children.OfType<TranslateTransform>().FirstOrDefault();
@@ -843,6 +846,7 @@ namespace VuaTiengViet.Views
                 outSb.Completed += (_, __2) =>
                 {
                     AnswerPopup.Visibility = Visibility.Collapsed;
+                    AnswerPopup.IsHitTestVisible = false;
                     _popupActive = false;
                     ReturnToMenu = true;
                     Close();

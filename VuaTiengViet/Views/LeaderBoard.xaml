@@ -6,7 +6,8 @@
     WindowStartupLocation="CenterScreen"
     ResizeMode="CanResize"
     Background="{DynamicResource LeaderboardBg}" FontFamily="Segoe UI" FontSize="18"
-    SizeToContent="Manual">
+    SizeToContent="Manual"
+    WindowState="Maximized">
 
     <Window.Resources>
         <!-- Rounded pill button template for ghost buttons on gradient background -->

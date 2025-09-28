@@ -7,7 +7,7 @@
         MinWidth="980" MinHeight="640"
         WindowStartupLocation="CenterScreen"
         ResizeMode="CanResize"
-        WindowState="Normal">
+        WindowState="Maximized">
 
     <Window.Resources>
         <!-- Palette -->
@@ -540,7 +540,8 @@
                     Grid.RowSpan="3"
                               Background="Transparent"
                               Visibility="Collapsed"
-                              Panel.ZIndex="200">
+                              Panel.ZIndex="200"
+                              IsHitTestVisible="False">
                                 <Border x:Name="PopupCard"
                                     Background="{StaticResource SurfaceBrush}"
                                     CornerRadius="14"

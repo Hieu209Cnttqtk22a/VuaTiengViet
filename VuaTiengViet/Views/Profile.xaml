@@ -4,7 +4,8 @@
         Title="Vua Tiếng Việt — Profile"
         WindowStartupLocation="CenterScreen"
     ResizeMode="CanResize"
-    MinWidth="980" MinHeight="720" Height="900">
+    MinWidth="980" MinHeight="720" Height="900"
+    WindowState="Maximized">
 
     <Window.Resources>
         <!-- Palette -->

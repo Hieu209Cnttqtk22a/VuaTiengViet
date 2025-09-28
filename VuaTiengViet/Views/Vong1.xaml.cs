@@ -724,6 +724,8 @@ namespace VuaTiengViet.Views
 
             // Prepare push-up animation: translate Y from 16 -> 0 and fade in
             AnswerPopup.Visibility = Visibility.Visible;
+            AnswerPopup.IsHitTestVisible = true;
+            AnswerPopup.IsHitTestVisible = true;
             if (PopupCard.RenderTransform is TransformGroup tg)
             {
                 // get child TranslateTransform safely
@@ -775,6 +777,7 @@ namespace VuaTiengViet.Views
                 outSb.Completed += (_, __2) =>
                 {
                     AnswerPopup.Visibility = Visibility.Collapsed;
+                    AnswerPopup.IsHitTestVisible = false;
                     _popupActive = false;
                     Dispatcher.BeginInvoke(new Action(() =>
                     {
