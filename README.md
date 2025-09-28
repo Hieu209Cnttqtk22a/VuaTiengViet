@@ -1,7 +1,7 @@
 # 🎯 VuaTiengViet - Game Trí Tuệ Tiếng Việt
 
 <div align="center">
-  <img src="VuaTiengViet/Assets/logo.png" alt="VuaTiengViet Logo" width="300" height="300"/>
+  <img src="VuaTiengViet/Assets/logo.png" alt="VuaTiengViet Logo" width="1500" height="1500"/>
   
   [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/)
   [![WPF](https://img.shields.io/badge/WPF-Windows-0078D4?style=for-the-badge&logo=windows)](https://docs.microsoft.com/en-us/dotnet/desktop/wpf/)
