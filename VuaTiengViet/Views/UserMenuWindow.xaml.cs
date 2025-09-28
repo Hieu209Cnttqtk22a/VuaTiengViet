@@ -15,7 +15,8 @@ namespace VuaTiengViet.Views
     {
         private readonly UserMenuViewModel _vm;
         public bool WasLogout { get; private set; } = false;
-    private PlayerDataStore? _playerStore;
+        private PlayerDataStore? _playerStore;
+        private RecoveryPassword? _recoveryWindow;
 
         // Small helper to reduce repetitive casts from FindName
         private T? Find<T>(string name) where T : class => FindName(name) as T;
@@ -329,10 +330,30 @@ namespace VuaTiengViet.Views
         private void OnRecoveryRequested()
         {
             DebugLog.Info("Recovery requested");
+            
+            // Ngăn mở nhiều recovery window
+            if (_recoveryWindow != null && _recoveryWindow.IsLoaded)
+            {
+                _recoveryWindow.Activate();
+                return;
+            }
+
             Hide();
-            var rec = new RecoveryPassword { Owner = this, WindowStartupLocation = WindowStartupLocation.CenterOwner };
-            rec.ShowDialog();
-            if (!WasLogout) { Show(); Activate(); RefreshPlayerFromStoreAsync(); }
+            _recoveryWindow = new RecoveryPassword();
+            
+            // Xử lý khi recovery window đóng
+            _recoveryWindow.Closed += (s, e) =>
+            {
+                _recoveryWindow = null;
+                if (!WasLogout) 
+                { 
+                    Show(); 
+                    Activate(); 
+                    RefreshPlayerFromStoreAsync(); 
+                }
+            };
+            
+            _recoveryWindow.Show();
         }
 
         private void OnLogoutRequested()

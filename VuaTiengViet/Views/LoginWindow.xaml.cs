@@ -8,6 +8,7 @@ namespace VuaTiengViet.Views
     public partial class LoginWindow : Window
     {
         private readonly LoginViewModel _vm;
+        private RecoveryPassword? _recoveryWindow;
 
         public LoginWindow()
         {
@@ -22,24 +23,27 @@ namespace VuaTiengViet.Views
             // Recovery password handling
             _vm.RecoveryRequested += () =>
             {
-                this.Hide();
-                try
+                // Ngăn mở nhiều recovery window
+                if (_recoveryWindow != null && _recoveryWindow.IsLoaded)
                 {
-                    var dlg = new RecoveryPassword
-                    {
-                        Owner = this,
-                        ShowInTaskbar = false,
-                        WindowStartupLocation = WindowStartupLocation.CenterScreen
-                    };
-                    dlg.ShowDialog();
+                    _recoveryWindow.Activate();
+                    return;
                 }
-                finally
+
+                this.Hide();
+                _recoveryWindow = new RecoveryPassword();
+                
+                // Xử lý khi recovery window đóng
+                _recoveryWindow.Closed += (s, e) =>
                 {
+                    _recoveryWindow = null;
                     this.Show();
                     this.Activate();
                     // Reset to Sign In tab
                     ShowSignInForm();
-                }
+                };
+                
+                _recoveryWindow.Show();
             };
 
             _vm.RegistrationSucceeded += msg =>
