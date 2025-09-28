@@ -157,6 +157,36 @@ VuaTiengViet/
 5. **Sử Dụng Gợi Ý**: Dùng coins để mua gợi ý khi cần
 6. **Xem Kết Quả**: Kiểm tra điểm số và thứ hạng
 
+## � Lưu Ý Bảo Mật & Khắc Phục Sự Cố
+
+### False Positive với Windows Defender
+Ứng dụng **VuaTiengViet** có thể bị Windows Defender phát hiện nhầm là phần mềm độc hại (false positive) do các yếu tố sau:
+- **Tính năng gửi email SMTP**: Ứng dụng sử dụng SMTP để gửi OTP đăng ký và khôi phục mật khẩu, có thể được coi là hành vi đáng ngờ.
+- **Truy cập database SQLite**: Ứng dụng lưu trữ dữ liệu cục bộ, có thể bị nhầm lẫn với truy cập file hệ thống.
+- **Các thư viện bên thứ ba**: Như NAudio (xử lý âm thanh) hoặc Microsoft.Data.Sqlite.
+
+**Quan trọng**: Đây là false positive, ứng dụng hoàn toàn an toàn và không chứa mã độc.
+
+### Cách Khắc Phục
+Nếu Windows Defender chặn ứng dụng:
+
+1. **Thêm ngoại lệ (Exclusions)**:
+   - Mở **Windows Security** > **Virus & threat protection** > **Manage settings**.
+   - Cuộn xuống **Exclusions** > **Add or remove exclusions**.
+   - Chọn **Add an exclusion** > **Folder** > Chọn thư mục chứa executable (ví dụ: `bin\Debug\net8.0-windows`).
+
+2. **Tắt tạm thời Real-time protection** (chỉ khi cần test):
+   - Trong **Windows Security** > **Virus & threat protection** > **Manage settings**.
+   - Tắt **Real-time protection**.
+   - Chạy ứng dụng, sau đó bật lại.
+
+3. **Ký số executable** (nâng cao):
+   - Sử dụng certificate để ký số file `.exe` (yêu cầu certificate hợp lệ).
+   - Giảm khả năng false positive từ Defender.
+
+Nếu vấn đề vẫn tiếp diễn, hãy kiểm tra log hệ thống hoặc liên hệ tác giả.
+
+
 ## 👨‍💻 Tác Giả
 
 - **Nguyễn Minh Hiếu 20/9** - *Developer & UI Designer*
