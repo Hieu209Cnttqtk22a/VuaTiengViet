@@ -1359,3 +1359,32 @@
 [2025-09-26T12:25:52.3718082+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
 [2025-09-26T12:25:52.3721430+07:00] INFO: RefreshPlayerFromStoreAsync end
 [2025-09-26T12:26:00.2776135+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-09-28T12:26:35.5894763+07:00] INFO: LoginWindow ctor
+[2025-09-28T12:30:22.8727779+07:00] INFO: LoginWindow ctor
+[2025-09-28T12:31:49.2763135+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-09-28T12:31:49.2772158+07:00] INFO: UserMenuWindow ctor start
+[2025-09-28T12:31:49.3090176+07:00] INFO: InitializeComponent completed
+[2025-09-28T12:31:49.3109492+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-09-28T12:31:49.3113880+07:00] INFO: UserMenuWindow ctor end
+[2025-09-28T12:31:49.3121853+07:00] INFO: PlayerDataStore created (background)
+[2025-09-28T12:31:49.3304454+07:00] INFO: Showing UserMenuWindow
+[2025-09-28T12:31:49.3679489+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T12:31:49.3693317+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T12:31:49.3891896+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T12:31:49.3895237+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T12:31:50.8570053+07:00] INFO: Logout requested
+[2025-09-28T12:31:50.8702747+07:00] INFO: UserMenuWindow closed. WasLogout=True
+[2025-09-28T12:34:35.2705989+07:00] INFO: LoginWindow ctor
+[2025-09-28T12:37:12.7575635+07:00] INFO: LoginWindow ctor
+[2025-09-28T12:41:11.5989167+07:00] INFO: LoginWindow ctor
+[2025-09-28T12:41:54.5453552+07:00] INFO: DoRegister invoked: IsEmailVerified=True, User='hieu123', Email='svqlox1192@gmail.com', PwLen=10.
+[2025-09-28T12:41:54.5703098+07:00] INFO: DoRegister success: created 'svqlox1192@gmail.com'
+[2025-09-28T12:48:22.4390497+07:00] INFO: LoginWindow ctor
+[2025-09-28T12:49:46.8421504+07:00] INFO: DoRegister invoked: IsEmailVerified=True, User='hieuaaaaa', Email='svqlox1192@gmail.com', PwLen=10.
+[2025-09-28T12:49:46.8450445+07:00] INFO: DoRegister failed: Email exists
+[2025-09-28T12:53:52.9184307+07:00] INFO: LoginWindow ctor
+[2025-09-28T12:56:55.2760344+07:00] INFO: LoginWindow ctor
+[2025-09-28T12:57:41.5036911+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:05:17.0252868+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:05:57.7151361+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:11:08.5301476+07:00] INFO: LoginWindow ctor

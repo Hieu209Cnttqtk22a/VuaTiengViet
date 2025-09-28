@@ -55,6 +55,7 @@ namespace VuaTiengViet.ViewModels
 
                 // reset OTP khi đổi email
                 IsEmailVerified = false;
+                HasOtpSent = false;
                 OtpCodeInput = "";
                 OtpStatus = "";
                 _otpSecret = null;
@@ -76,6 +77,9 @@ namespace VuaTiengViet.ViewModels
         private string _registerStatus = "";
         public string RegisterStatus { get => _registerStatus; set { if (_registerStatus == value) return; _registerStatus = value; Raise(); } }
 
+        private bool _acceptTerms;
+        public bool AcceptTerms { get => _acceptTerms; set { if (_acceptTerms == value) return; _acceptTerms = value; Raise(); Raise(nameof(CanRegister)); Requery(); } }
+
         // ===== OTP =====
         private string _otpCodeInput = "";
         public string OtpCodeInput { get => _otpCodeInput; set { if (_otpCodeInput == value) return; _otpCodeInput = value; Raise(); Requery(); } }
@@ -91,13 +95,17 @@ namespace VuaTiengViet.ViewModels
 
         private int _resendSeconds = 0;
         public bool CanSendOtp => _resendSeconds <= 0 && IsValidEmail(RegEmail);
+        
+        private bool _hasOtpSent = false;
+        public bool HasOtpSent { get => _hasOtpSent; private set { if (_hasOtpSent == value) return; _hasOtpSent = value; Raise(); } }
 
         public bool CanRegister => IsEmailVerified
                                    && !string.IsNullOrWhiteSpace(RegUserName)
                                    && IsValidEmail(RegEmail)
                                    && !string.IsNullOrWhiteSpace(RegPassword)
                                    && RegPassword == RegConfirmPassword
-                                   && RegPassword.Length >= 8;
+                                   && RegPassword.Length >= 8
+                                   && AcceptTerms;
 
         private readonly DispatcherTimer _resendTimer;
         private string? _otpSecret;
@@ -278,6 +286,25 @@ namespace VuaTiengViet.ViewModels
             catch { }
         }
 
+        public void ResetRegisterForm()
+        {
+            RegUserName = "";
+            RegEmail = "";
+            RegPassword = "";
+            RegConfirmPassword = "";
+            RegisterStatus = "";
+            OtpCodeInput = "";
+            OtpStatus = "";
+            AcceptTerms = false;
+            IsEmailVerified = false;
+            HasOtpSent = false;
+            _otpSecret = null;
+            _otpExpiresAtUtc = DateTime.MinValue;
+            _resendSeconds = 0;
+            SendOtpButtonText = "Gửi OTP";
+            _resendTimer.Stop();
+        }
+
         // ===== OTP logic =====
         private async System.Threading.Tasks.Task SendOtpAsync()
         {
@@ -301,6 +328,7 @@ namespace VuaTiengViet.ViewModels
             {
                 await EmailOtpSender.SendOtpAsync(RegEmail, code);
                 OtpStatus = $"Đã gửi OTP tới {RegEmail}.\n (Hiệu lực 5 phút)";
+                HasOtpSent = true;
                 _resendSeconds = 60;
                 SendOtpButtonText = $"Gửi lại ({_resendSeconds}s)";
                 _resendTimer.Start();
@@ -308,6 +336,7 @@ namespace VuaTiengViet.ViewModels
             catch (Exception ex)
             {
                 OtpStatus = "Gửi OTP thất bại: " + EmailOtpSender.Flatten(ex);
+                HasOtpSent = false;
             }
             finally
             {

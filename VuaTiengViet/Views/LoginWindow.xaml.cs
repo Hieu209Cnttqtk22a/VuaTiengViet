@@ -1,4 +1,5 @@
 ﻿using System.Windows;
+using System.Windows.Media;
 using VuaTiengViet.DomainModels;
 using VuaTiengViet.ViewModels;
 
@@ -18,10 +19,10 @@ namespace VuaTiengViet.Views
 
             _vm.LoginSucceeded += OnLoginSucceeded;
 
-            // Ẩn "card" login khi mở khôi phục mật khẩu
+            // Recovery password handling
             _vm.RecoveryRequested += () =>
             {
-                this.Hide(); // ẩn hẳn login UI
+                this.Hide();
                 try
                 {
                     var dlg = new RecoveryPassword
@@ -30,54 +31,67 @@ namespace VuaTiengViet.Views
                         ShowInTaskbar = false,
                         WindowStartupLocation = WindowStartupLocation.CenterScreen
                     };
-
-                    // Nếu người dùng bấm "Đăng nhập ngay" ở dialog → DialogResult = true
-                    bool? back = dlg.ShowDialog();
+                    dlg.ShowDialog();
                 }
                 finally
                 {
-                    this.Show();        // mở lại UI đăng nhập
+                    this.Show();
                     this.Activate();
-                    _vm.SelectedTabIndex = 0; // quay về tab "Đăng nhập"
+                    // Reset to Sign In tab
+                    ShowSignInForm();
                 }
             };
 
-
-
             _vm.RegistrationSucceeded += msg =>
             {
-                MessageBox.Show(this, msg, "Đăng ký", MessageBoxButton.OK, MessageBoxImage.Information);
-                _vm.SelectedTabIndex = 0;
+                // Show custom success popup
+                var popup = new SuccessPopup(msg);
+                popup.Owner = this;
+                popup.ShowDialog();
+                
+                // Reset register form
+                _vm.ResetRegisterForm();
+                // Switch to Sign In tab after successful registration
+                ShowSignInForm();
             };
         }
 
-        private void OpenRegister_Click(object sender, System.Windows.RoutedEventArgs e)
+        private void SignInTab_Click(object sender, RoutedEventArgs e)
         {
-            // Mở cửa sổ đăng ký riêng, dùng chung ViewModel để tái sử dụng logic OTP/đăng ký
-            VuaTiengViet.Services.DebugLog.Info("OpenRegister_Click invoked");
-            var reg = new RegisterWindow(_vm);
-            // Để Register có icon trên taskbar khi Login bị ẩn: không gán Owner, hiển thị như top-level window
-            reg.ShowInTaskbar = true;
-            reg.WindowStartupLocation = WindowStartupLocation.CenterScreen;
+            ShowSignInForm();
+        }
 
-            Hide();
-            try
-            {
-                VuaTiengViet.Services.DebugLog.Info("Showing RegisterWindow (dialog)");
-                reg.ShowDialog();
-                VuaTiengViet.Services.DebugLog.Info("RegisterWindow closed");
-            }
-            catch (System.Exception ex)
-            {
-                VuaTiengViet.Services.DebugLog.Error("RegisterWindow.ShowDialog threw", ex);
-                throw;
-            }
-            finally
-            {
-                Show();
-                Activate();
-                _vm.SelectedTabIndex = 0;
-            }
+        private void SignUpTab_Click(object sender, RoutedEventArgs e)
+        {
+            ShowSignUpForm();
+        }
+
+        private void ShowSignInForm()
+        {
+            // Update tab buttons
+            SignInTab.Style = (Style)FindResource("ActiveTabButton");
+            SignUpTab.Style = (Style)FindResource("TabButton");
+
+            // Move tab indicator
+            TabIndicator.SetValue(System.Windows.Controls.Grid.ColumnProperty, 0);
+
+            // Show/hide forms
+            SignInForm.Visibility = Visibility.Visible;
+            SignUpForm.Visibility = Visibility.Collapsed;
+        }
+
+        private void ShowSignUpForm()
+        {
+            // Update tab buttons
+            SignInTab.Style = (Style)FindResource("TabButton");
+            SignUpTab.Style = (Style)FindResource("ActiveTabButton");
+
+            // Move tab indicator
+            TabIndicator.SetValue(System.Windows.Controls.Grid.ColumnProperty, 1);
+
+            // Show/hide forms
+            SignInForm.Visibility = Visibility.Collapsed;
+            SignUpForm.Visibility = Visibility.Visible;
         }
 
         private void OnLoginSucceeded(AuthUser user, PlayerData pdata)
