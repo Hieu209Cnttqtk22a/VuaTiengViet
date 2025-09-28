@@ -1,1 +1,24 @@
 [2025-09-28T13:18:30.9759216+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:21:39.2738471+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:22:06.8731108+07:00] INFO: Login succeeded for svqlox1192@gmail.com
+[2025-09-28T13:22:06.8739784+07:00] INFO: UserMenuWindow ctor start
+[2025-09-28T13:22:06.9038283+07:00] INFO: InitializeComponent completed
+[2025-09-28T13:22:06.9058766+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-09-28T13:22:06.9062900+07:00] INFO: UserMenuWindow ctor end
+[2025-09-28T13:22:06.9070970+07:00] INFO: PlayerDataStore created (background)
+[2025-09-28T13:22:06.9265057+07:00] INFO: Showing UserMenuWindow
+[2025-09-28T13:22:06.9969032+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:22:06.9991437+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:22:07.0328466+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=9 for svqlox1192@gmail.com
+[2025-09-28T13:22:07.0332555+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:22:09.9051594+07:00] INFO: Open LeaderBoard requested
+[2025-09-28T13:22:13.8845118+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:22:13.8851431+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:22:13.8980439+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:22:13.9000322+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=9 for svqlox1192@gmail.com
+[2025-09-28T13:22:13.9009074+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:22:13.9019972+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=9 for svqlox1192@gmail.com
+[2025-09-28T13:22:13.9023360+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:22:17.5880508+07:00] INFO: Logout requested
+[2025-09-28T13:22:17.6081012+07:00] INFO: UserMenuWindow closed. WasLogout=True
+[2025-09-28T13:25:05.6529092+07:00] INFO: LoginWindow ctor
