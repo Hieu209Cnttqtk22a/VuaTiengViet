@@ -59,7 +59,7 @@ namespace VuaTiengViet.Views {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/VuaTiengViet;component/views/successpopup.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/VuaTiengViet;V1.0.0.0;component/views/successpopup.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Views\SuccessPopup.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);
