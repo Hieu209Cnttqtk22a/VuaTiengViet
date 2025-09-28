@@ -157,32 +157,10 @@ VuaTiengViet/
 5. **Sử Dụng Gợi Ý**: Dùng coins để mua gợi ý khi cần
 6. **Xem Kết Quả**: Kiểm tra điểm số và thứ hạng
 
-## 📊 Screenshots
-
-<!-- Thêm screenshots nếu có -->
-*Screenshots sẽ được cập nhật...*
-
-## 🤝 Đóng Góp
-
-Chúng tôi hoan nghênh mọi đóng góp! Để đóng góp:
-
-1. Fork repository
-2. Tạo feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Tạo Pull Request
-
-## 📝 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
 ## 👨‍💻 Tác Giả
 
-- **Hieu209Cnttqtk22a** - *Developer* - [GitHub](https://github.com/Hieu209Cnttqtk22a)
-
-## 📞 Liên Hệ
-
-Project Link: [https://github.com/Hieu209Cnttqtk22a/VuaTiengViet](https://github.com/Hieu209Cnttqtk22a/VuaTiengViet)
+- **Nguyễn Minh Hiếu 20/9** - *Developer & UI Designer*
+- **tạ Việt Quang Khải** - *Developer & UI Designer*
 
 ---
 
