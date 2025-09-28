@@ -55,8 +55,8 @@
 
         <!-- Input Field Styles -->
         <Style x:Key="InputField" TargetType="TextBox">
-            <Setter Property="Height" Value="56"/>
-            <Setter Property="Padding" Value="18,16"/>
+            <Setter Property="Height" Value="58"/>
+            <Setter Property="Padding" Value="18,17"/>
             <Setter Property="FontSize" Value="16"/>
             <Setter Property="Background" Value="White"/>
             <Setter Property="BorderBrush" Value="#E5E7EB"/>
@@ -87,8 +87,8 @@
         </Style>
 
         <Style x:Key="PasswordField" TargetType="PasswordBox">
-            <Setter Property="Height" Value="56"/>
-            <Setter Property="Padding" Value="18,16"/>
+            <Setter Property="Height" Value="58"/>
+            <Setter Property="Padding" Value="18,17"/>
             <Setter Property="FontSize" Value="16"/>
             <Setter Property="Background" Value="White"/>
             <Setter Property="BorderBrush" Value="#E5E7EB"/>
@@ -120,7 +120,7 @@
 
         <!-- Primary Button Style -->
         <Style x:Key="PrimaryButton" TargetType="Button">
-            <Setter Property="Height" Value="56"/>
+            <Setter Property="Height" Value="58"/>
             <Setter Property="Background" Value="#6366F1"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="BorderThickness" Value="0"/>
@@ -330,10 +330,12 @@
                                 <ColumnDefinition Width="Auto"/>
                             </Grid.ColumnDefinitions>
                             <TextBox x:Name="SignUpEmail" Grid.Column="0" Style="{StaticResource InputField}" 
-                                    Text="{Binding RegEmail, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,8,0"/>
+                                    Text="{Binding RegEmail, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,8,0"
+                                    IsEnabled="{Binding IsEmailVerified, Converter={StaticResource BoolInverseConverter}}"/>
                             <Button Grid.Column="1" Content="{Binding SendOtpButtonText}" 
-                                   Style="{StaticResource PrimaryButton}" Width="100" Height="56"
-                                   Command="{Binding SendOtpCommand}" IsEnabled="{Binding CanSendOtp}"/>
+                                   Style="{StaticResource PrimaryButton}" Width="100" Height="58"
+                                   Command="{Binding SendOtpCommand}" 
+                                   IsEnabled="{Binding IsEmailVerified, Converter={StaticResource BoolInverseConverter}}"/>
                         </Grid>
 
                         <!-- OTP Code field with Verify button -->
@@ -346,13 +348,12 @@
                             </Grid.ColumnDefinitions>
                             <TextBox x:Name="OtpCodeInput" Grid.Column="0" Style="{StaticResource InputField}" 
                                     Text="{Binding OtpCodeInput, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,8,0"
-                                    MaxLength="6" IsEnabled="{Binding HasOtpSent}"
-                                    Opacity="{Binding HasOtpSent, Converter={StaticResource BoolToOpacityConverter}}"/>
+                                    MaxLength="6" 
+                                    IsEnabled="{Binding IsEmailVerified, Converter={StaticResource BoolInverseConverter}}"/>
                             <Button Grid.Column="1" Content="Xác minh" 
-                                   Style="{StaticResource PrimaryButton}" Width="100" Height="56"
+                                   Style="{StaticResource PrimaryButton}" Width="100" Height="58"
                                    Command="{Binding VerifyOtpCommand}"
-                                   IsEnabled="{Binding HasOtpSent}"
-                                   Opacity="{Binding HasOtpSent, Converter={StaticResource BoolToOpacityConverter}}"/>
+                                   IsEnabled="{Binding IsEmailVerified, Converter={StaticResource BoolInverseConverter}}"/>
                         </Grid>
 
                         <!-- OTP Status -->

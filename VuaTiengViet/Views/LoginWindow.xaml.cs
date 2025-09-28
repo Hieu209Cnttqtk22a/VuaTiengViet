@@ -72,6 +72,12 @@ namespace VuaTiengViet.Views
 
         private void ShowSignInForm()
         {
+            // Reset register form when switching to login
+            if (_vm != null)
+            {
+                _vm.ResetRegisterForm();
+            }
+            
             // Update tab buttons
             SignInTab.Style = (Style)FindResource("ActiveTabButton");
             SignUpTab.Style = (Style)FindResource("TabButton");
