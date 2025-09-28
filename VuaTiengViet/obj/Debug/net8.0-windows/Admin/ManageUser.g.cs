@@ -99,7 +99,7 @@ namespace VuaTiengViet.Admin {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/VuaTiengViet;V1.0.0.0;component/admin/manageuser.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/VuaTiengViet;component/admin/manageuser.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Admin\ManageUser.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);
