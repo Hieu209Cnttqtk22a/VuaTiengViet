@@ -144,19 +144,7 @@ VuaTiengViet/
 - Visual Studio 2022 (cho development)
 
 ### Cách Chạy
-1. **Clone repository**:
-   ```bash
-   git clone https://github.com/Hieu209Cnttqtk22a/VuaTiengViet.git
-   cd VuaTiengViet
-   ```
-
-2. **Build và chạy**:
-   ```bash
-   dotnet build
-   dotnet run --project VuaTiengViet/VuaTiengViet.csproj
-   ```
-
-3. **Hoặc sử dụng Visual Studio**:
+**Sử dụng Visual Studio**:
    - Mở file `VuaTiengViet.sln`
    - Nhấn F5 để chạy
 
