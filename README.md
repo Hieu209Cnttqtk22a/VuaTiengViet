@@ -1,12 +1,14 @@
 # 🎯 VuaTiengViet - Game Trí Tuệ Tiếng Việt
 
 <div align="center">
-  <img src="VuaTiengViet/Assets/logo.png" alt="VuaTiengViet Logo" width="200"/>
+  <img src="VuaTiengViet/Assets/logo.png" alt="VuaTiengViet Logo" width="300" height="300"/>
   
-  [![.NET](https://img.shields.io/badge/.NET-8.0-blue.svg)](https://dotnet.microsoft.com/)
-  [![WPF](https://img.shields.io/badge/WPF-Windows-blue.svg)](https://docs.microsoft.com/en-us/dotnet/desktop/wpf/)
-  [![Material Design](https://img.shields.io/badge/Material%20Design-UI-green.svg)](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
-  [![SQLite](https://img.shields.io/badge/SQLite-Database-orange.svg)](https://sqlite.org/)
+  [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/)
+  [![WPF](https://img.shields.io/badge/WPF-Windows-0078D4?style=for-the-badge&logo=windows)](https://docs.microsoft.com/en-us/dotnet/desktop/wpf/)
+  [![Material Design](https://img.shields.io/badge/Material%20Design-UI-4285F4?style=for-the-badge&logo=material-design)](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
+  [![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite)](https://sqlite.org/)
+  [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+  [![XAML](https://img.shields.io/badge/XAML-UI-0C54C2?style=for-the-badge)](https://docs.microsoft.com/en-us/dotnet/desktop/wpf/xaml/)
 </div>
 
 ## 📋 Giới Thiệu
@@ -23,14 +25,14 @@
 - **Gợi Ý (Tips)**: Hỗ trợ người chơi khi gặp khó khăn
 
 ### 👤 Quản Lý Người Dùng
-- **Đăng Ký/Đăng Nhập**: Hệ thống xác thực người dùng an toàn
+- **Đăng Ký/Đăng Nhập**: Hệ thống xác thực người dùng an toàn với OTP email
 - **Khôi Phục Mật Khẩu**: Tính năng lấy lại mật khẩu qua email
 - **Hồ Sơ Cá Nhân**: Xem và chỉnh sửa thông tin người dùng
 - **Bảng Xếp Hạng**: Theo dõi thứ hạng và thành tích
 
 ### 🛠️ Quản Trị Hệ Thống
 - **Admin Panel**: Giao diện quản trị dành cho admin
-- **Quản Lý Câu Hỏi**: Thêm, sửa, xóa câu hỏi
+- **Quản Lý Câu Hỏi**: Thêm, sửa, xóa câu hỏi theo từng vòng và độ khó
 - **Quản Lý Người Dùng**: Quản lý tài khoản người chơi
 - **Thống Kê**: Xem báo cáo và thống kê hệ thống
 
@@ -59,38 +61,79 @@
 <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
 ```
 
-## 📁 Cấu Trúc Project
+## 📁 Cấu Trúc Project Chi Tiết
 
 ```
 VuaTiengViet/
-├── 📁 Admin/                    # Giao diện quản trị
-│   ├── AdminPanelWindow.xaml
-│   ├── ManageQuestions.xaml
-│   └── ManageUser.xaml
-├── 📁 Assets/                   # Tài nguyên (logo, hình ảnh)
-├── 📁 Data/                     # Dữ liệu game
-│   ├── player.db               # Database SQLite
-│   ├── playerprefs.json        # Cài đặt người dùng
-│   └── vong*_questions_*.json  # Dữ liệu câu hỏi
-├── 📁 DomainModels/            # Models dữ liệu
-│   ├── AuthUser.cs
-│   ├── PlayerData.cs
-│   ├── Question.cs
-│   └── PlayerStats.cs
-├── 📁 Services/                # Business Logic
-│   ├── AuthStore.cs
-│   ├── PlayerDataStore.cs
-│   ├── SqliteMigration.cs
-│   └── UserPrefsStore.cs
-├── 📁 Utils/                   # Utilities & Converters
-├── 📁 ViewModels/              # MVVM ViewModels
-└── 📁 Views/                   # XAML Views
-    ├── LoginWindow.xaml
-    ├── UserMenuWindow.xaml
-    ├── Vong1.xaml
-    ├── Vong2.xaml
-    ├── LeaderBoard.xaml
-    └── Profile.xaml
+├── 📁 Admin/                           # Giao diện quản trị hệ thống
+│   ├── 🪟 AdminPanelWindow.xaml        # Cửa sổ chính admin panel
+│   ├── 📝 AdminPanelWindow.xaml.cs     # Logic admin panel
+│   ├── 🪟 ManageQuestions.xaml         # Quản lý câu hỏi
+│   ├── 📝 ManageQuestions.xaml.cs      # Logic quản lý câu hỏi
+│   ├── 🪟 ManageUser.xaml              # Quản lý người dùng
+│   └── 📝 ManageUser.xaml.cs           # Logic quản lý người dùng
+├── 📁 Assets/                          # Tài nguyên ứng dụng
+│   ├── 🖼️ logo.png                     # Logo ứng dụng
+│   └── 📄 README.md                    # Hướng dẫn assets
+├── 📁 Data/                            # Dữ liệu ứng dụng
+│   ├── 📊 player.db                    # Database SQLite chính
+│   ├── ⚙️ playerprefs.json             # Cài đặt người dùng
+│   ├── 📋 app.log                      # Log hệ thống
+│   ├── ❓ vong1_questions_easy.json    # Câu hỏi vòng 1 - dễ
+│   ├── ❓ vong1_questions_normal.json  # Câu hỏi vòng 1 - trung bình
+│   ├── ❓ vong1_questions_hard.json    # Câu hỏi vòng 1 - khó
+│   ├── ❓ vong2_question_easy.json     # Câu hỏi vòng 2 - dễ
+│   ├── ❓ vong2_question_normal.json   # Câu hỏi vòng 2 - trung bình
+│   └── ❓ vong2_question_hard.json     # Câu hỏi vòng 2 - khó
+├── 📁 DomainModels/                    # Models dữ liệu
+│   ├── 👤 AuthUser.cs                  # Model người dùng xác thực
+│   ├── 🎮 PlayerData.cs                # Dữ liệu người chơi
+│   ├── 📊 PlayerStats.cs               # Thống kê người chơi
+│   ├── ❓ Question.cs                  # Model câu hỏi
+│   └── 📧 SmtpConfig.cs                # Cấu hình email SMTP
+├── 📁 Services/                        # Business Logic & Services
+│   ├── 🔐 AuthStore.cs                 # Dịch vụ xác thực người dùng
+│   ├── 📋 DebugLog.cs                  # Hệ thống logging
+│   ├── 📂 PathHelpers.cs               # Utility đường dẫn file
+│   ├── 💾 PlayerDataStore.cs           # Lưu trữ dữ liệu người chơi
+│   ├── 🖼️ SafeBitmapExtension.cs       # Extension xử lý ảnh an toàn
+│   ├── 🗃️ SqliteMigration.cs           # Migration database
+│   └── ⚙️ UserPrefsStore.cs            # Lưu trữ cài đặt người dùng
+├── 📁 Utils/                           # Utilities & Converters
+│   ├── 🔄 BoolInverseConverter.cs       # Converter bool đảo ngược
+│   ├── 🔄 BoolToOpacityConverter.cs     # Converter bool sang opacity
+│   ├── 🔄 BoolToVisibilityInverseConverter.cs # Converter bool sang visibility
+│   ├── � FractionToWidthConverter.cs   # Converter phân số sang width
+│   ├── 🔄 HalfWidthConverter.cs         # Converter một nửa width
+│   ├── 🔒 PasswordBoxAssistant.cs       # Helper cho PasswordBox
+│   ├── ⏱️ SecondsToLeftConverter.cs     # Converter thời gian còn lại
+│   └── 🎨 TimeToColorBrushConverter.cs  # Converter thời gian sang màu
+├── �📁 ViewModels/                      # MVVM ViewModels
+│   ├── 🏗️ _base.cs                     # Base ViewModel
+│   ├── 🔐 AuthShellViewModel.cs         # ViewModel shell xác thực
+│   ├── 🏆 LeaderBoardViewModel.cs       # ViewModel bảng xếp hạng
+│   ├── 🚪 LoginViewModel.cs             # ViewModel đăng nhập/đăng ký
+│   ├── 👤 ProfileViewModel.cs           # ViewModel hồ sơ cá nhân
+│   ├── 🏠 UserMenuViewModel.cs          # ViewModel menu chính
+│   ├── 🎯 Vong1Models.cs               # ViewModels vòng 1
+│   └── 🎯 Vong2ViewModel.cs            # ViewModels vòng 2
+└── 📁 Views/                          # XAML Views & UI
+    ├── 🏆 LeaderBoard.xaml             # Giao diện bảng xếp hạng
+    ├── 📝 LeaderBoard.xaml.cs          # Logic bảng xếp hạng
+    ├── 🚪 LoginWindow.xaml             # Giao diện đăng nhập/đăng ký
+    ├── 📝 LoginWindow.xaml.cs          # Logic đăng nhập/đăng ký
+    ├── 👤 Profile.xaml                 # Giao diện hồ sơ cá nhân
+    ├── 📝 Profile.xaml.cs              # Logic hồ sơ cá nhân
+    ├── 🔑 RecoveryPassword.xaml        # Giao diện khôi phục mật khẩu
+    ├── 📝 RecoveryPassword.xaml.cs     # Logic khôi phục mật khẩu
+    ├── ✅ SuccessPopup.xaml            # Popup thông báo thành công
+    ├── 📝 SuccessPopup.xaml.cs         # Logic popup thành công
+    ├── 🏠 UserMenuWindow.xaml          # Giao diện menu chính
+    ├── 📝 UserMenuWindow.xaml.cs       # Logic menu chính
+    ├── 🎯 Vong1.xaml                   # Giao diện trò chơi vòng 1
+    ├── 📝 Vong1.xaml.cs                # Logic trò chơi vòng 1
+    ├── 🎯 Vong2.xaml                   # Giao diện trò chơi vòng 2
+    └── 📝 Vong2.xaml.cs                # Logic trò chơi vòng 2
 ```
 
 ## 🚀 Cài Đặt & Chạy
