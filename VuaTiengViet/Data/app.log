@@ -22,3 +22,94 @@
 [2025-09-28T13:22:17.5880508+07:00] INFO: Logout requested
 [2025-09-28T13:22:17.6081012+07:00] INFO: UserMenuWindow closed. WasLogout=True
 [2025-09-28T13:25:05.6529092+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:29:49.7322994+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:44:32.7666733+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:48:17.6272987+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:48:35.8977705+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-09-28T13:48:35.8985298+07:00] INFO: UserMenuWindow ctor start
+[2025-09-28T13:48:35.9220101+07:00] INFO: InitializeComponent completed
+[2025-09-28T13:48:35.9241769+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-09-28T13:48:35.9246046+07:00] INFO: UserMenuWindow ctor end
+[2025-09-28T13:48:35.9254456+07:00] INFO: PlayerDataStore created (background)
+[2025-09-28T13:48:35.9476603+07:00] INFO: Showing UserMenuWindow
+[2025-09-28T13:48:36.0073647+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:48:36.0098976+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:48:36.0330681+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:48:36.0335201+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:48:41.7645951+07:00] INFO: Admin panel requested
+[2025-09-28T13:48:58.1983603+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:48:58.1990707+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:48:58.2177187+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:48:58.2203331+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:48:58.2207930+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:48:58.2219456+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:48:58.2222797+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:48:59.1763102+07:00] INFO: Logout requested
+[2025-09-28T13:48:59.1899436+07:00] INFO: UserMenuWindow closed. WasLogout=True
+[2025-09-28T13:49:40.4594826+07:00] INFO: DoRegister invoked: IsEmailVerified=True, User='hieu1223333', Email='svqlox1192@gmail.com', PwLen=10.
+[2025-09-28T13:49:40.4706817+07:00] INFO: DoRegister success: created 'svqlox1192@gmail.com'
+[2025-09-28T13:53:54.5881954+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:54:05.0750658+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-09-28T13:54:05.0758271+07:00] INFO: UserMenuWindow ctor start
+[2025-09-28T13:54:05.1122040+07:00] INFO: InitializeComponent completed
+[2025-09-28T13:54:05.1152547+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-09-28T13:54:05.1159353+07:00] INFO: UserMenuWindow ctor end
+[2025-09-28T13:54:05.1169591+07:00] INFO: PlayerDataStore created (background)
+[2025-09-28T13:54:05.1457753+07:00] INFO: Showing UserMenuWindow
+[2025-09-28T13:54:05.1957519+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:54:05.1987927+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:54:05.2265397+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:54:05.2277472+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:54:06.8549529+07:00] INFO: Admin panel requested
+[2025-09-28T13:54:14.6433630+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:54:14.6439074+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:54:14.6524258+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:54:14.6543262+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:54:14.6547390+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:54:14.6554960+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:54:14.6559041+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:54:15.8684222+07:00] INFO: Logout requested
+[2025-09-28T13:54:15.8827240+07:00] INFO: UserMenuWindow closed. WasLogout=True
+[2025-09-28T13:54:25.6653330+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-09-28T13:54:25.6655940+07:00] INFO: UserMenuWindow ctor start
+[2025-09-28T13:54:25.6713472+07:00] INFO: InitializeComponent completed
+[2025-09-28T13:54:25.6719339+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-09-28T13:54:25.6721732+07:00] INFO: UserMenuWindow ctor end
+[2025-09-28T13:54:25.6728183+07:00] INFO: PlayerDataStore created (background)
+[2025-09-28T13:54:25.6883089+07:00] INFO: Showing UserMenuWindow
+[2025-09-28T13:54:25.7440737+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:54:25.7446362+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:54:25.7795655+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:54:25.7803042+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:54:27.2642566+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:54:27.2647007+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:54:27.2722939+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:54:27.2726722+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:54:28.3832266+07:00] INFO: Logout requested
+[2025-09-28T13:54:28.3971490+07:00] INFO: UserMenuWindow closed. WasLogout=True
+[2025-09-28T13:55:39.9864186+07:00] INFO: DoRegister invoked: IsEmailVerified=True, User='hieu1e2e2', Email='svqlox1192@gmail.com', PwLen=10.
+[2025-09-28T13:55:39.9985404+07:00] INFO: DoRegister success: created 'svqlox1192@gmail.com'
+[2025-09-28T13:58:00.3316294+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:58:09.4029879+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-09-28T13:58:09.4037292+07:00] INFO: UserMenuWindow ctor start
+[2025-09-28T13:58:09.4328243+07:00] INFO: InitializeComponent completed
+[2025-09-28T13:58:09.4346204+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-09-28T13:58:09.4349520+07:00] INFO: UserMenuWindow ctor end
+[2025-09-28T13:58:09.4356332+07:00] INFO: PlayerDataStore created (background)
+[2025-09-28T13:58:09.4620173+07:00] INFO: Showing UserMenuWindow
+[2025-09-28T13:58:09.5337860+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:58:09.5392183+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:58:09.5876723+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:58:09.5904253+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:58:11.0779172+07:00] INFO: Admin panel requested
+[2025-09-28T13:58:18.6670493+07:00] INFO: UserMenuWindow Activated
+[2025-09-28T13:58:18.6675150+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:58:18.6761356+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-09-28T13:58:18.6856634+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:58:18.6868520+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:58:18.6885874+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for admin@gmail.com
+[2025-09-28T13:58:18.6891752+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-09-28T13:58:19.3242803+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-09-28T13:58:24.1460509+07:00] INFO: LoginWindow ctor
+[2025-09-28T13:59:11.4790744+07:00] INFO: DoRegister invoked: IsEmailVerified=True, User='hieueueue', Email='svqlox1192@gmail.com', PwLen=10.
+[2025-09-28T13:59:11.4986414+07:00] INFO: DoRegister success: created 'svqlox1192@gmail.com'

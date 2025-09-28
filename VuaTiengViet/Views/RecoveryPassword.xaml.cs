@@ -1,8 +1,4 @@
-﻿using System.Text.Json;
-using System.Text.Json.Nodes;
-using System;
-using System.IO;
-using System.Linq;
+﻿using System;
 using System.Net;
 using System.Net.Mail;
 using System.Security.Cryptography;
@@ -12,7 +8,7 @@ using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Input;
 using VuaTiengViet.Services;
-// using VuaTiengViet.DomainModels;   // Không cần trong file này
+using VuaTiengViet.DomainModels;
 
 namespace VuaTiengViet.Views
 {
@@ -50,19 +46,11 @@ namespace VuaTiengViet.Views
 
             try
             {
-                // 0) Định vị file dữ liệu
-                string dataFolder = PathHelpers.FindDataFolder();
-                string authPath = System.IO.Path.Combine(dataFolder, "playerauth.json");
-
-                if (!File.Exists(authPath))
-                {
-                    MessageBox.Show($"Không tìm thấy file dữ liệu:\n{authPath}",
-                                    "Thiếu file dữ liệu", MessageBoxButton.OK, MessageBoxImage.Warning);
-                    return;
-                }
+                // Sử dụng AuthStore thay vì JSON
+                var authStore = new AuthStore();
 
                 // 1) Kiểm tra email đã đăng ký chưa
-                if (!EmailExistsInAuth(authPath, email, out string _))
+                if (!authStore.EmailExists(email))
                 {
                     MessageBox.Show($"Email {email} chưa được đăng ký trong hệ thống.",
                                     "Không tìm thấy email", MessageBoxButton.OK, MessageBoxImage.Information);
@@ -73,20 +61,23 @@ namespace VuaTiengViet.Views
                 string newPassword = GenerateStrongPassword(12);
                 await SendPasswordEmailAsync(email, newPassword);
 
-                // 3) Cập nhật JSON sau khi gửi thành công
-                int updated = UpdatePasswordInAuth(authPath, email, newPassword, out string _);
+                // 3) Cập nhật database sau khi gửi thành công
+                bool updated = authStore.UpdatePassword(email, newPassword);
 
-                if (updated > 0)
+                if (updated)
                 {
                     MessageBox.Show(
-                        $"Đã gửi mật khẩu mới tới {email}.",
+                        $"Đã gửi mật khẩu mới tới {email}.\nVui lòng kiểm tra email và đăng nhập bằng mật khẩu mới.",
                         "Thành công", MessageBoxButton.OK, MessageBoxImage.Information);
+                    
+                    // Đóng cửa sổ sau khi thành công
+                    this.Close();
                 }
                 else
                 {
                     MessageBox.Show(
-                        $"Đã gửi mật khẩu mới tới {email}, nhưng KHÔNG cập nhật được trong file dữ liệu.\n" +
-                        $"Vui lòng kiểm tra lại cấu trúc JSON.",
+                        $"Đã gửi mật khẩu mới tới {email}, nhưng không thể cập nhật trong cơ sở dữ liệu.\n" +
+                        $"Vui lòng liên hệ quản trị viên.",
                         "Cảnh báo", MessageBoxButton.OK, MessageBoxImage.Warning);
                 }
             }
@@ -101,165 +92,8 @@ namespace VuaTiengViet.Views
             }
         }
 
-        // =====================  EMAIL TỒN TẠI?  =====================
-        private static bool EmailExistsInAuth(string filePath, string email, out string hint)
-        {
-            hint = "";
-            if (!File.Exists(filePath)) return false;
-
-            try
-            {
-                string json = File.ReadAllText(filePath, Encoding.UTF8);
-                JsonNode? root = JsonNode.Parse(json);
-                if (root is null) return false;
-
-                string targetEmail = email.Trim();
-                string? matched = null;
-                bool found = false;
-
-                static bool HasPropCI(JsonObject obj, string name, out JsonNode? node)
-                {
-                    foreach (var kv in obj)
-                        if (string.Equals(kv.Key, name, StringComparison.OrdinalIgnoreCase))
-                        { node = kv.Value; return true; }
-                    node = null; return false;
-                }
-                static bool TryGetString(JsonNode? n, out string? s)
-                { try { s = n?.GetValue<string>(); return s != null; } catch { s = null; return false; } }
-
-                if (root is JsonObject dictRoot)
-                {
-                    var keyMatch = dictRoot.FirstOrDefault(kv =>
-                        kv.Key.Equals(targetEmail, StringComparison.OrdinalIgnoreCase));
-                    if (!string.IsNullOrEmpty(keyMatch.Key)) { hint = "match at root key"; return true; }
-                }
-
-                void Walk(JsonNode? n)
-                {
-                    if (found || n is null) return;
-
-                    if (n is JsonObject obj)
-                    {
-                        if (HasPropCI(obj, "email", out var e1) ||
-                            HasPropCI(obj, "emailAddress", out e1) ||
-                            HasPropCI(obj, "mail", out e1))
-                        {
-                            if (TryGetString(e1, out var ev) && ev != null &&
-                                ev.Equals(targetEmail, StringComparison.OrdinalIgnoreCase))
-                            { matched = "match at object.email"; found = true; return; }
-                        }
-                        foreach (var kv in obj) { Walk(kv.Value); if (found) return; }
-                    }
-                    else if (n is JsonArray arr)
-                    {
-                        foreach (var item in arr) { Walk(item); if (found) return; }
-                    }
-                }
-
-                Walk(root);
-                if (found) { hint = matched ?? ""; return true; }
-                return false;
-            }
-            catch { hint = ""; return false; }
-        }
-
-        // =====================  JSON UPDATE  =====================
-        private static int UpdatePasswordInAuth(string filePath, string email, string newPlainPassword, out string detail)
-        {
-            detail = "không tìm thấy email khớp";
-            string json = File.ReadAllText(filePath, Encoding.UTF8);
-            var root = JsonNode.Parse(json);
-            if (root is null) return 0;
-
-            string targetEmail = email.Trim();
-            string sha256 = Sha256(newPlainPassword);
-            int updatedCount = 0;
-            var touched = new System.Collections.Generic.List<string>();
-
-            static bool HasPropCI(JsonObject obj, string name, out JsonNode? node)
-            {
-                foreach (var kv in obj)
-                    if (string.Equals(kv.Key, name, StringComparison.OrdinalIgnoreCase))
-                    { node = kv.Value; return true; }
-                node = null; return false;
-            }
-            static bool TryGetString(JsonNode? n, out string? s)
-            { try { s = n?.GetValue<string>(); return s != null; } catch { s = null; return false; } }
-
-            if (root is JsonObject dictRoot)
-            {
-                var keyMatch = dictRoot.FirstOrDefault(kv =>
-                    kv.Key.Equals(targetEmail, StringComparison.OrdinalIgnoreCase));
-
-                if (!string.IsNullOrEmpty(keyMatch.Key) && keyMatch.Value is JsonObject userObjC)
-                {
-                    if (ApplyUpdate(userObjC, sha256, newPlainPassword, touched)) updatedCount++;
-                }
-            }
-
-            void Walk(JsonNode? n)
-            {
-                if (n is JsonObject obj)
-                {
-                    if (HasPropCI(obj, "email", out var e1) || HasPropCI(obj, "emailAddress", out e1) || HasPropCI(obj, "mail", out e1))
-                    {
-                        if (TryGetString(e1, out var ev) && ev != null &&
-                            ev.Equals(targetEmail, StringComparison.OrdinalIgnoreCase))
-                        {
-                            if (ApplyUpdate(obj, sha256, newPlainPassword, touched)) updatedCount++;
-                        }
-                    }
-                    foreach (var kv in obj) Walk(kv.Value);
-                }
-                else if (n is JsonArray arr)
-                {
-                    foreach (var item in arr) Walk(item);
-                }
-            }
-            Walk(root);
-
-            if (updatedCount > 0)
-            {
-                var opt = new JsonSerializerOptions
-                {
-                    WriteIndented = true,
-                    Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping
-                };
-                string tmp = filePath + ".tmp";
-                File.WriteAllText(tmp, root.ToJsonString(opt), Encoding.UTF8);
-                File.Copy(tmp, filePath, overwrite: true);
-                File.Delete(tmp);
-
-                detail = string.Join(", ", touched.Distinct());
-            }
-
-            return updatedCount;
-
-            static bool ApplyUpdate(JsonObject userObj, string sha256, string plain, System.Collections.Generic.List<string> touched)
-            {
-                bool changed = false;
-
-                foreach (var key in new[] { "passwordHash", "PasswordHash", "hash", "Hash" })
-                {
-                    if (userObj.ContainsKey(key))
-                    {
-                        userObj[key] = sha256;
-                        touched.Add($"{key}(SHA-256)");
-                        changed = true;
-                    }
-                }
-                foreach (var key in new[] { "password", "Password" })
-                {
-                    if (userObj.ContainsKey(key))
-                    {
-                        userObj[key] = plain;
-                        touched.Add($"{key}(plain)");
-                        changed = true;
-                    }
-                }
-                return changed;
-            }
-        }
+        // =====================  HELPERS REMOVED  =====================
+        // Old JSON-based methods removed - now using AuthStore with SQLite database
 
         // =====================  SMTP SENDER  =====================
         private static async Task SendPasswordEmailAsync(string toEmail, string newPassword)
@@ -414,8 +248,7 @@ namespace VuaTiengViet.Views
 
         private void OnBackToLoginClick(object sender, RoutedEventArgs e)
         {
-            try { this.DialogResult = true; }
-            catch { this.Close(); }
+            this.Close();
         }
     }
 }

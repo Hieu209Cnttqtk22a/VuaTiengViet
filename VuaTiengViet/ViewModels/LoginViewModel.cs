@@ -350,32 +350,32 @@ namespace VuaTiengViet.ViewModels
             if (string.IsNullOrWhiteSpace(_otpSecret))
             {
                 IsEmailVerified = false;
-                OtpStatus = "Bạn chưa gửi/nhận mã OTP.";
+                OtpStatus = "⚠️ Bạn chưa gửi/nhận mã OTP.";
                 return;
             }
             if (DateTime.UtcNow > _otpExpiresAtUtc)
             {
                 IsEmailVerified = false;
-                OtpStatus = "Mã OTP đã hết hạn. Vui lòng gửi lại.";
+                OtpStatus = "⏰ Mã OTP đã hết hạn. Vui lòng gửi lại.";
                 return;
             }
             if (!Regex.IsMatch(OtpCodeInput ?? "", @"^\d{6}$"))
             {
                 IsEmailVerified = false;
-                OtpStatus = "Mã OTP phải gồm 6 chữ số.";
+                OtpStatus = "❌ Mã OTP phải gồm 6 chữ số.";
                 return;
             }
 
             if (string.Equals((OtpCodeInput ?? string.Empty).Trim(), _otpSecret ?? string.Empty, StringComparison.Ordinal))
             {
-                // THÀNH CÔNG: chỉ bật cờ, KHÔNG set OtpStatus trùng với label xanh
+                // THÀNH CÔNG: hiển thị thông báo thành công
                 IsEmailVerified = true;
-                OtpStatus = ""; // để ẩn dòng trạng thái xám
+                OtpStatus = "✓ Email đã được xác minh thành công!";
             }
             else
             {
                 IsEmailVerified = false;
-                OtpStatus = "Mã OTP không đúng.";
+                OtpStatus = "❌ Mã OTP không đúng.";
             }
         }
 

@@ -178,6 +178,18 @@ namespace VuaTiengViet.Services
                 (!requireAdmin || u.IsAdmin));
         }
 
+        // 4) Update Password
+        public bool UpdatePassword(string email, string newPassword)
+        {
+            var all = LoadAll();
+            var user = all.FirstOrDefault(u => u.Email.Equals(email ?? "", OrdIgnore));
+            if (user == null) return false;
+
+            user.Password = newPassword;
+            SaveAll(all);
+            return true;
+        }
+
         // --- (tuỳ chọn) Bản Async: nếu ViewModel của bạn dùng await ---
         public Task<bool> ExistsEmailAsync(string email) => Task.FromResult(ExistsEmail(email));
         public Task<bool> ExistsUserNameAsync(string username) => Task.FromResult(ExistsUserName(username));
@@ -188,5 +200,6 @@ namespace VuaTiengViet.Services
             var ok = Register(username, email, password, out var err, isAdmin);
             return Task.FromResult((ok, err));
         }
+        public Task<bool> UpdatePasswordAsync(string email, string newPassword) => Task.FromResult(UpdatePassword(email, newPassword));
     }
 }

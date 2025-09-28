@@ -9,9 +9,9 @@ namespace VuaTiengViet.Views
             InitializeComponent();
             MessageText.Text = message;
             
-            // Auto close after 3 seconds
+            // Auto close after 5 seconds
             var timer = new System.Windows.Threading.DispatcherTimer();
-            timer.Interval = System.TimeSpan.FromSeconds(3);
+            timer.Interval = System.TimeSpan.FromSeconds(5);
             timer.Tick += (s, e) =>
             {
                 timer.Stop();
