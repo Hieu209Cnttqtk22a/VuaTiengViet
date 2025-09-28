@@ -186,7 +186,12 @@ Nếu Windows Defender chặn ứng dụng:
 
 Nếu vấn đề vẫn tiếp diễn, hãy kiểm tra log hệ thống hoặc liên hệ tác giả.
 
+<<<<<<< HEAD
 ## �👨‍💻 Tác Giả
+=======
+
+## 👨‍💻 Tác Giả
+>>>>>>> 2e0c39765a5539eb3ebdfc3eb4a17d3d019bdc29
 
 - **Nguyễn Minh Hiếu 20/9** - *Developer & UI Designer*
 - **Tạ Việt Quang Khải** - *Developer & UI Designer*
