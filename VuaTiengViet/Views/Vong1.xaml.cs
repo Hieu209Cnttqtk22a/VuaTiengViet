@@ -1115,20 +1115,20 @@ namespace VuaTiengViet.Views
 
             var xKeys = new DoubleAnimationUsingKeyFrames { Duration = TimeSpan.FromMilliseconds(220) };
             xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(0, KeyTime.FromPercent(0)));
-            xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(-3, KeyTime.FromPercent(0.15)) { EasingFunction = new QuarticEase { EasingMode = EasingMode.EaseOut } });
-            xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(3, KeyTime.FromPercent(0.35)) { EasingFunction = new QuarticEase { EasingMode = EasingMode.EaseIn } });
-            xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(-2, KeyTime.FromPercent(0.55)));
-            xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(2, KeyTime.FromPercent(0.75)));
+            xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(-8, KeyTime.FromPercent(0.15)) { EasingFunction = new QuarticEase { EasingMode = EasingMode.EaseOut } });
+            xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(8, KeyTime.FromPercent(0.35)) { EasingFunction = new QuarticEase { EasingMode = EasingMode.EaseIn } });
+            xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(-6, KeyTime.FromPercent(0.55)));
+            xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(6, KeyTime.FromPercent(0.75)));
             xKeys.KeyFrames.Add(new EasingDoubleKeyFrame(0, KeyTime.FromPercent(1.0)));
 
             Storyboard.SetTarget(xKeys, TimerTrack);
             Storyboard.SetTargetProperty(xKeys, new PropertyPath("(UIElement.RenderTransform).(TranslateTransform.X)"));
             sb.Children.Add(xKeys);
 
-            var yKeys = new DoubleAnimationUsingKeyFrames { Duration = TimeSpan.FromMilliseconds(220) };
+            var yKeys = new DoubleAnimationUsingKeyFrames { Duration = TimeSpan.FromMilliseconds(300) };
             yKeys.KeyFrames.Add(new DiscreteDoubleKeyFrame(0, KeyTime.FromPercent(0)));
-            yKeys.KeyFrames.Add(new DiscreteDoubleKeyFrame(-1, KeyTime.FromPercent(0.25)));
-            yKeys.KeyFrames.Add(new DiscreteDoubleKeyFrame(1, KeyTime.FromPercent(0.5)));
+            yKeys.KeyFrames.Add(new DiscreteDoubleKeyFrame(-3, KeyTime.FromPercent(0.25)));
+            yKeys.KeyFrames.Add(new DiscreteDoubleKeyFrame(3, KeyTime.FromPercent(0.5)));
             yKeys.KeyFrames.Add(new DiscreteDoubleKeyFrame(0, KeyTime.FromPercent(1.0)));
             Storyboard.SetTarget(yKeys, TimerTrack);
             Storyboard.SetTargetProperty(yKeys, new PropertyPath("(UIElement.RenderTransform).(TranslateTransform.Y)"));
