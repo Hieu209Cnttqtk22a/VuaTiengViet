@@ -1,67 +1,86 @@
 [
   {
-    "Q": "Loài cá thân to, thường gặp trong món canh.",
-    "Tips": "Ố/Ả/C/Á/P/B",
-    "Answer": "CÁBỐP"
+    "Q": "Lo\u00E0i c\u00E1 th\u00E2n to, th\u01B0\u1EDDng g\u1EB7p trong m\u00F3n canh.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "\u1ED0/\u1EA2/C/\u00C1/P/B",
+    "Answer": "C\u00C1B\u1ED0P"
   },
   {
-    "Q": "Bạn cùng bàn của bút chì.",
-    "Tips": "Ó/H/C/T/Ớ/Ư",
-    "Answer": "THƯỚC"
+    "Q": "B\u1EA1n c\u00F9ng b\u00E0n c\u1EE7a b\u00FAt ch\u00EC.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "\u00D3/H/C/T/\u1EDA/\u01AF",
+    "Answer": "TH\u01AF\u1EDAC"
   },
   {
-    "Q": "Loài cá nước ngọt, thịt ngọt, hay nướng trui.",
-    "Tips": "C/Á/C/Ó/Ã/L",
-    "Answer": "CÁLÓC"
+    "Q": "Lo\u00E0i c\u00E1 n\u01B0\u1EDBc ng\u1ECDt, th\u1ECBt ng\u1ECDt, hay n\u01B0\u1EDBng trui.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "C/\u00C1/C/\u00D3/\u00C3/L",
+    "Answer": "C\u00C1L\u00D3C"
   },
   {
-    "Q": "Tính chất/đồ vật 5 ký tự – hiểu qua cảm giác hoặc công dụng.",
-    "Tips": "I/G/Ỵ/M/A/Ư",
-    "Answer": "MƯAGI"
+    "Q": "T\u00EDnh ch\u1EA5t/\u0111\u1ED3 v\u1EADt 5 k\u00FD t\u1EF1 \u2013 hi\u1EC3u qua c\u1EA3m gi\u00E1c ho\u1EB7c c\u00F4ng d\u1EE5ng.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "I/G/\u1EF4/M/A/\u01AF",
+    "Answer": "M\u01AFAGI"
   },
   {
-    "Q": "Sắc đối lập với đen.",
-    "Tips": "T/N/Ắ/È/G/R",
-    "Answer": "TRẮNG"
+    "Q": "S\u1EAFc \u0111\u1ED1i l\u1EADp v\u1EDBi \u0111en.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "T/N/\u1EAE/\u00C8/G/R",
+    "Answer": "TR\u1EAENG"
   },
   {
-    "Q": "Cá biển thân nhỏ, thường nấu canh.",
-    "Tips": "É/H/F/C/C/Á",
-    "Answer": "CÁCHÉ"
+    "Q": "C\u00E1 bi\u1EC3n th\u00E2n nh\u1ECF, th\u01B0\u1EDDng n\u1EA5u canh.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "\u00C9/H/F/C/C/\u00C1",
+    "Answer": "C\u00C1CH\u00C9"
   },
   {
-    "Q": "Loài cá dân dã, thường kho quẹt.",
-    "Tips": "Ủ/C/R/Ô/I/Á",
-    "Answer": "CÁRÔI"
+    "Q": "Lo\u00E0i c\u00E1 d\u00E2n d\u00E3, th\u01B0\u1EDDng kho qu\u1EB9t.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "\u1EE6/C/R/\u00D4/I/\u00C1",
+    "Answer": "C\u00C1R\u00D4I"
   },
   {
-    "Q": "Vỏ chứa tinh dầu, thêm giọng chua cho món.",
+    "Q": "V\u1ECF ch\u1EE9a tinh d\u1EA7u, th\u00EAm gi\u1ECDng chua cho m\u00F3n.",
+    "Options": null,
+    "AnswerIndex": 0,
     "Tips": "P/H/H/A/C/N",
     "Answer": "CHANH"
   },
   {
-    "Q": "Vị chua ngọt từ trái cây phơi nắng.",
-    "Tips": "M/E/P/Ứ/M/T",
-    "Answer": "MỨTME"
+    "Q": "V\u1ECB chua ng\u1ECDt t\u1EEB tr\u00E1i c\u00E2y ph\u01A1i n\u1EAFng.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "M/E/P/\u1EE8/M/T",
+    "Answer": "M\u1EE8TME"
   },
   {
-    "Q": "Cá da trơn sống sông rạch, râu dài.",
-    "Tips": "Ỹ/R/Á/C/Ê/T",
-    "Answer": "CÁTRÊ"
+    "Q": "C\u00E1 da tr\u01A1n s\u1ED1ng s\u00F4ng r\u1EA1ch, r\u00E2u d\u00E0i.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "\u1EF8/R/\u00C1/C/\u00CA/T",
+    "Answer": "C\u00C1TR\u00CA"
   },
   {
-    "Q": "Chiếc bóng mát hình tam giác tròn.",
-    "Tips": "K/Á/N/L/N/Ó",
-    "Answer": "NÓNLÁ"
+    "Q": "Chi\u1EBFc b\u00F3ng m\u00E1t h\u00ECnh tam gi\u00E1c tr\u00F2n.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "K/\u00C1/N/L/N/\u00D3",
+    "Answer": "N\u00D3NL\u00C1"
   },
   {
-    "Q": "Chiếc thuyền nhỏ chở canh qua miệng bát.",
-    "Tips": "U/N/Q/G/M/Ỗ",
-    "Answer": "MUỖNG"
-  },
-  {
-    "Q": "Vỏ cong, áo vàng khi chín.",
-    "Tips": "I/U/U/H/Ố/C",
-    "Answer": "CHUỐI"
+    "Q": "Chi\u1EBFc thuy\u1EC1n nh\u1ECF ch\u1EDF canh qua mi\u1EC7ng b\u00E1t.",
+    "Options": null,
+    "AnswerIndex": 0,
+    "Tips": "U/N/Q/G/M/\u1ED6",
+    "Answer": "MU\u1ED6NG"
   }
 ]

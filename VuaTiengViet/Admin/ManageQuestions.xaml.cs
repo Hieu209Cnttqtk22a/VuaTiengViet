@@ -262,9 +262,10 @@ namespace VuaTiengViet.Admin
 
             // Validate rows
             bool hasError = false;
+            bool isVong2 = _selectedFile?.FullPath.Contains("vong2", StringComparison.OrdinalIgnoreCase) ?? false;
             foreach (var row in Rows)
             {
-                row.Validate();
+                row.Validate(isVong2);
                 if (row.HasError) hasError = true;
             }
 
@@ -277,13 +278,14 @@ namespace VuaTiengViet.Admin
             try
             {
                 var questions = Rows
-                    .Select(r => r.ToQuestion())
+                    .Select(r => r.ToQuestion(isVong2))
                     .Where(q => q != null && !string.IsNullOrWhiteSpace(q.Q))
                     .Select(q => q!)
                     .ToList();
 
                 var json = JsonSerializer.Serialize(questions, _serializerOptions);
-                File.WriteAllText(_selectedFile.FullPath, json);
+                if (_selectedFile != null)
+                    File.WriteAllText(_selectedFile.FullPath, json);
 
                 _newRows.Clear();
                 RefreshActionStates();
@@ -361,31 +363,42 @@ namespace VuaTiengViet.Admin
             }
         }
 
-        public void Validate()
+        public void Validate(bool isVong2 = false)
         {
             var errors = new List<string>();
 
             if (string.IsNullOrWhiteSpace(QuestionText))
                 errors.Add("Câu hỏi không được bỏ trống");
 
-            var options = new[] { Option1, Option2, Option3, Option4 };
-            if (options.Any(string.IsNullOrWhiteSpace))
-                errors.Add("Cần nhập đủ 4 lựa chọn");
-
-            if (AnswerIndex < 0 || AnswerIndex > 3)
-                errors.Add("Đáp án đúng phải nằm trong khoảng 0-3");
-
-            if (!string.IsNullOrWhiteSpace(AnswerText) && options.All(o => !string.Equals(o?.Trim(), AnswerText.Trim(), StringComparison.OrdinalIgnoreCase)))
+            if (!isVong2)
             {
-                // không bắt buộc nhưng cảnh báo nếu AnswerText không trùng lựa chọn nào
-                errors.Add("Đáp án (Answer) nên trùng với một lựa chọn");
+                var options = new[] { Option1, Option2, Option3, Option4 };
+                if (options.Any(string.IsNullOrWhiteSpace))
+                    errors.Add("Cần nhập đủ 4 lựa chọn");
+
+                if (AnswerIndex < 0 || AnswerIndex > 3)
+                    errors.Add("Đáp án đúng phải nằm trong khoảng 0-3");
+
+                if (!string.IsNullOrWhiteSpace(AnswerText) && options.All(o => !string.Equals(o?.Trim(), AnswerText.Trim(), StringComparison.OrdinalIgnoreCase)))
+                {
+                    // không bắt buộc nhưng cảnh báo nếu AnswerText không trùng lựa chọn nào
+                    errors.Add("Đáp án (Answer) nên trùng với một lựa chọn");
+                }
+            }
+            else
+            {
+                if (string.IsNullOrWhiteSpace(AnswerText))
+                    errors.Add("Đáp án không được bỏ trống");
+
+                if (string.IsNullOrWhiteSpace(Tips))
+                    errors.Add("Gợi ý không được bỏ trống");
             }
 
             HasError = errors.Count > 0;
             ErrorDetail = errors.Count > 0 ? string.Join("; ", errors) : null;
         }
 
-        public Question? ToQuestion()
+        public Question? ToQuestion(bool isVong2 = false)
         {
             if (string.IsNullOrWhiteSpace(QuestionText))
                 return null;
@@ -393,14 +406,14 @@ namespace VuaTiengViet.Admin
             var q = new Question
             {
                 Q = QuestionText?.Trim(),
-                Options = new[]
+                Options = isVong2 ? null : new[]
                 {
                     Option1?.Trim() ?? string.Empty,
                     Option2?.Trim() ?? string.Empty,
                     Option3?.Trim() ?? string.Empty,
                     Option4?.Trim() ?? string.Empty
                 },
-                AnswerIndex = Math.Max(0, Math.Min(3, AnswerIndex)),
+                AnswerIndex = isVong2 ? 0 : Math.Max(0, Math.Min(3, AnswerIndex)),
                 Answer = string.IsNullOrWhiteSpace(AnswerText) ? null : AnswerText.Trim(),
                 Tips = string.IsNullOrWhiteSpace(Tips) ? null : Tips.Trim()
             };
@@ -439,7 +452,7 @@ namespace VuaTiengViet.Admin
 
         public event PropertyChangedEventHandler? PropertyChanged;
         private void OnPropertyChanged(string propertyName) => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
-    }
+        }
 
     public record QuestionFileEntry(string FullPath)
     {

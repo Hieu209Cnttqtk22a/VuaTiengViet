@@ -1,1002 +1,1190 @@
 [
   {
-    "Q": "Tháng nào trong năm có ít nhất 28 ngày?",
+    "Q": "Th\u00E1ng n\u00E0o trong n\u0103m c\u00F3 \u00EDt nh\u1EA5t 28 ng\u00E0y?",
     "Options": [
-      "Tất cả các tháng",
-      "Chỉ tháng Hai năm nhuận",
-      "Không tháng nào",
-      "Chỉ tháng Hai"
+      "T\u1EA5t c\u1EA3 c\u00E1c th\u00E1ng",
+      "Ch\u1EC9 th\u00E1ng Hai n\u0103m nhu\u1EADn",
+      "Kh\u00F4ng th\u00E1ng n\u00E0o",
+      "Ch\u1EC9 th\u00E1ng Hai"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì càng lau càng ướt?",
+    "Q": "C\u00E1i g\u00EC c\u00E0ng lau c\u00E0ng \u01B0\u1EDBt?",
     "Options": [
-      "Mặt bàn",
-      "Khăn tắm",
-      "Quần áo",
-      "Thảm"
+      "M\u1EB7t b\u00E0n",
+      "Kh\u0103n t\u1EAFm",
+      "Qu\u1EA7n \u00E1o",
+      "Th\u1EA3m"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có nhiều phím nhưng không mở được ổ khóa?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 nhi\u1EC1u ph\u00EDm nh\u01B0ng kh\u00F4ng m\u1EDF \u0111\u01B0\u1EE3c \u1ED5 kh\u00F3a?",
     "Options": [
       "Piano",
-      "Cửa",
-      "Bàn phím",
-      "Điện thoại phím cứng"
+      "C\u1EEDa",
+      "B\u00E0n ph\u00EDm",
+      "\u0110i\u1EC7n tho\u1EA1i ph\u00EDm c\u1EE9ng"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì càng dùng càng sắc?",
+    "Q": "C\u00E1i g\u00EC c\u00E0ng d\u00F9ng c\u00E0ng s\u1EAFc?",
     "Options": [
       "Dao",
-      "Bút chì",
-      "Trí tuệ",
-      "Kéo"
+      "B\u00FAt ch\u00EC",
+      "Tr\u00ED tu\u1EC7",
+      "K\u00E9o"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Bạn mở cửa thấy trời mưa, không ô, không mũ mà tóc không ướt. Vì sao?",
+    "Q": "B\u1EA1n m\u1EDF c\u1EEDa th\u1EA5y tr\u1EDDi m\u01B0a, kh\u00F4ng \u00F4, kh\u00F4ng m\u0169 m\u00E0 t\u00F3c kh\u00F4ng \u01B0\u1EDBt. V\u00EC sao?",
     "Options": [
-      "Do mưa nhẹ",
-      "Do gió",
-      "Bạn hói",
-      "Do phép thuật"
+      "Do m\u01B0a nh\u1EB9",
+      "Do gi\u00F3",
+      "B\u1EA1n h\u00F3i",
+      "Do ph\u00E9p thu\u1EADt"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có cổ mà không có miệng?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 c\u1ED5 m\u00E0 kh\u00F4ng c\u00F3 mi\u1EC7ng?",
     "Options": [
-      "Bình trà",
+      "B\u00ECnh tr\u00E0",
       "Chai",
-      "Áo",
-      "Vòi nước"
+      "\u00C1o",
+      "V\u00F2i n\u01B0\u1EDBc"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có tai nhưng không nghe được?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 tai nh\u01B0ng kh\u00F4ng nghe \u0111\u01B0\u1EE3c?",
     "Options": [
-      "Cái ghế",
-      "Mèo",
-      "Cái ấm nước",
+      "C\u00E1i gh\u1EBF",
+      "M\u00E8o",
+      "C\u00E1i \u1EA5m n\u01B0\u1EDBc",
       "Tai nghe"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì thuộc về bạn nhưng người khác dùng nhiều hơn?",
+    "Q": "Th\u1EE9 g\u00EC thu\u1ED9c v\u1EC1 b\u1EA1n nh\u01B0ng ng\u01B0\u1EDDi kh\u00E1c d\u00F9ng nhi\u1EC1u h\u01A1n?",
     "Options": [
-      "Tên của bạn",
-      "Áo của bạn",
-      "Tiền của bạn",
-      "Giày của bạn"
+      "T\u00EAn c\u1EE7a b\u1EA1n",
+      "\u00C1o c\u1EE7a b\u1EA1n",
+      "Ti\u1EC1n c\u1EE7a b\u1EA1n",
+      "Gi\u00E0y c\u1EE7a b\u1EA1n"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì bạn có thể giữ mà không chạm vào?",
+    "Q": "C\u00E1i g\u00EC b\u1EA1n c\u00F3 th\u1EC3 gi\u1EEF m\u00E0 kh\u00F4ng ch\u1EA1m v\u00E0o?",
     "Options": [
-      "Bí mật",
-      "Cảm xúc",
-      "Hơi thở",
-      "Lời hứa"
+      "B\u00ED m\u1EADt",
+      "C\u1EA3m x\u00FAc",
+      "H\u01A1i th\u1EDF",
+      "L\u1EDDi h\u1EE9a"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì luôn đến nhưng không bao giờ tới?",
+    "Q": "Th\u1EE9 g\u00EC lu\u00F4n \u0111\u1EBFn nh\u01B0ng kh\u00F4ng bao gi\u1EDD t\u1EDBi?",
     "Options": [
-      "Ngày mai",
-      "Giáng sinh",
-      "Tết",
-      "Mùa hè"
+      "Ng\u00E0y mai",
+      "Gi\u00E1ng sinh",
+      "T\u1EBFt",
+      "M\u00F9a h\u00E8"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì có thể bị vỡ mà không chạm vào?",
+    "Q": "Th\u1EE9 g\u00EC c\u00F3 th\u1EC3 b\u1ECB v\u1EE1 m\u00E0 kh\u00F4ng ch\u1EA1m v\u00E0o?",
     "Options": [
-      "Bóng bay",
-      "Kính",
-      "Vỏ trứng",
-      "Im lặng"
+      "B\u00F3ng bay",
+      "K\u00EDnh",
+      "V\u1ECF tr\u1EE9ng",
+      "Im l\u1EB7ng"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì luôn trước mặt bạn nhưng bạn không nhìn thấy?",
+    "Q": "Th\u1EE9 g\u00EC lu\u00F4n tr\u01B0\u1EDBc m\u1EB7t b\u1EA1n nh\u01B0ng b\u1EA1n kh\u00F4ng nh\u00ECn th\u1EA5y?",
     "Options": [
-      "Tương lai",
-      "Âm thanh",
-      "Bóng tối",
-      "Không khí"
+      "T\u01B0\u01A1ng lai",
+      "\u00C2m thanh",
+      "B\u00F3ng t\u1ED1i",
+      "Kh\u00F4ng kh\u00ED"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì đi khắp thế giới nhưng vẫn ở một chỗ?",
+    "Q": "Th\u1EE9 g\u00EC \u0111i kh\u1EAFp th\u1EBF gi\u1EDBi nh\u01B0ng v\u1EABn \u1EDF m\u1ED9t ch\u1ED7?",
     "Options": [
-      "Mạng Internet",
-      "Ánh sáng",
-      "Gió",
-      "Tem thư"
+      "M\u1EA1ng Internet",
+      "\u00C1nh s\u00E1ng",
+      "Gi\u00F3",
+      "Tem th\u01B0"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Bạn càng lấy đi càng để lại nhiều. Là gì?",
+    "Q": "B\u1EA1n c\u00E0ng l\u1EA5y \u0111i c\u00E0ng \u0111\u1EC3 l\u1EA1i nhi\u1EC1u. L\u00E0 g\u00EC?",
     "Options": [
-      "Dấu chân",
-      "Cát",
-      "Tiền lẻ",
-      "Kỷ niệm"
+      "D\u1EA5u ch\u00E2n",
+      "C\u00E1t",
+      "Ti\u1EC1n l\u1EBB",
+      "K\u1EF7 ni\u1EC7m"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có đầu và đuôi nhưng không có thân?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 \u0111\u1EA7u v\u00E0 \u0111u\u00F4i nh\u01B0ng kh\u00F4ng c\u00F3 th\u00E2n?",
     "Options": [
-      "Con rắn",
-      "Đồng xu",
-      "Sợi dây",
-      "Cá"
+      "Con r\u1EAFn",
+      "\u0110\u1ED3ng xu",
+      "S\u1EE3i d\u00E2y",
+      "C\u00E1"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có tay nhưng không vỗ?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 tay nh\u01B0ng kh\u00F4ng v\u1ED7?",
     "Options": [
       "Robot",
-      "Đồng hồ",
-      "Búp bê",
-      "Cối xay"
+      "\u0110\u1ED3ng h\u1ED3",
+      "B\u00FAp b\u00EA",
+      "C\u1ED1i xay"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có miệng nhưng không nói?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 mi\u1EC7ng nh\u01B0ng kh\u00F4ng n\u00F3i?",
     "Options": [
-      "Cái chum",
-      "Cái loa",
-      "Sông",
-      "Bình hoa"
+      "C\u00E1i chum",
+      "C\u00E1i loa",
+      "S\u00F4ng",
+      "B\u00ECnh hoa"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có thể lấp đầy căn phòng mà không chiếm chỗ?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 th\u1EC3 l\u1EA5p \u0111\u1EA7y c\u0103n ph\u00F2ng m\u00E0 kh\u00F4ng chi\u1EBFm ch\u1ED7?",
     "Options": [
-      "Âm nhạc",
-      "Không khí",
-      "Mùi hương",
-      "Ánh sáng"
+      "\u00C2m nh\u1EA1c",
+      "Kh\u00F4ng kh\u00ED",
+      "M\u00F9i h\u01B0\u01A1ng",
+      "\u00C1nh s\u00E1ng"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì chỉ được dùng khi bị vỡ?",
+    "Q": "Th\u1EE9 g\u00EC ch\u1EC9 \u0111\u01B0\u1EE3c d\u00F9ng khi b\u1ECB v\u1EE1?",
     "Options": [
-      "Bóng đèn",
-      "Quả trứng",
-      "Cốc thủy tinh",
-      "Cửa kính"
+      "B\u00F3ng \u0111\u00E8n",
+      "Qu\u1EA3 tr\u1EE9ng",
+      "C\u1ED1c th\u1EE7y tinh",
+      "C\u1EEDa k\u00EDnh"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì có răng nhưng không cắn?",
+    "Q": "Th\u1EE9 g\u00EC c\u00F3 r\u0103ng nh\u01B0ng kh\u00F4ng c\u1EAFn?",
     "Options": [
-      "Lược",
-      "Cá sấu",
-      "Kìm",
-      "Kẹp giấy"
+      "L\u01B0\u1EE3c",
+      "C\u00E1 s\u1EA5u",
+      "K\u00ECm",
+      "K\u1EB9p gi\u1EA5y"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có tim nhưng không đập?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 tim nh\u01B0ng kh\u00F4ng \u0111\u1EADp?",
     "Options": [
-      "Đồng hồ",
-      "Cá",
-      "Máy bơm",
-      "Lá bài"
+      "\u0110\u1ED3ng h\u1ED3",
+      "C\u00E1",
+      "M\u00E1y b\u01A1m",
+      "L\u00E1 b\u00E0i"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì luôn chạy mà không biết đi?",
+    "Q": "C\u00E1i g\u00EC lu\u00F4n ch\u1EA1y m\u00E0 kh\u00F4ng bi\u1EBFt \u0111i?",
     "Options": [
-      "Thời gian",
-      "Tin tức",
-      "Nước",
-      "Gió"
+      "Th\u1EDDi gian",
+      "Tin t\u1EE9c",
+      "N\u01B0\u1EDBc",
+      "Gi\u00F3"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì càng lấy đi càng lớn?",
+    "Q": "C\u00E1i g\u00EC c\u00E0ng l\u1EA5y \u0111i c\u00E0ng l\u1EDBn?",
     "Options": [
-      "Cái hố",
-      "Bức tường",
-      "Bánh",
-      "Đá"
+      "C\u00E1i h\u1ED1",
+      "B\u1EE9c t\u01B0\u1EDDng",
+      "B\u00E1nh",
+      "\u0110\u00E1"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Chọn câu dùng 'vì vậy' đúng:",
+    "Q": "Ch\u1ECDn c\u00E2u d\u00F9ng \u0027v\u00EC v\u1EADy\u0027 \u0111\u00FAng:",
     "Options": [
-      "Trời mưa vì vậy, chúng em mang áo mưa.",
-      "Trời mưa vì vậy chúng em, mang áo mưa.",
-      "Trời mưa, vì vậy chúng em mang áo mưa.",
-      "Vì vậy trời mưa chúng em mang áo mưa."
+      "Tr\u1EDDi m\u01B0a v\u00EC v\u1EADy, ch\u00FAng em mang \u00E1o m\u01B0a.",
+      "Tr\u1EDDi m\u01B0a v\u00EC v\u1EADy ch\u00FAng em, mang \u00E1o m\u01B0a.",
+      "Tr\u1EDDi m\u01B0a, v\u00EC v\u1EADy ch\u00FAng em mang \u00E1o m\u01B0a.",
+      "V\u00EC v\u1EADy tr\u1EDDi m\u01B0a ch\u00FAng em mang \u00E1o m\u01B0a."
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Câu nào thể hiện sự lịch sự khi nhờ vả?",
+    "Q": "C\u00E2u n\u00E0o th\u1EC3 hi\u1EC7n s\u1EF1 l\u1ECBch s\u1EF1 khi nh\u1EDD v\u1EA3?",
     "Options": [
-      "Làm ngay đi!",
-      "Bạn giúp mình với nhé?",
-      "Phải làm chứ!",
-      "Sao lâu vậy?"
+      "L\u00E0m ngay \u0111i!",
+      "B\u1EA1n gi\u00FAp m\u00ECnh v\u1EDBi nh\u00E9?",
+      "Ph\u1EA3i l\u00E0m ch\u1EE9!",
+      "Sao l\u00E2u v\u1EADy?"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Khi nhận quà, nên nói:",
+    "Q": "Khi nh\u1EADn qu\u00E0, n\u00EAn n\u00F3i:",
     "Options": [
-      "Đổi món khác được không?",
-      "Cảm ơn bạn nhiều!",
-      "Có mỗi vậy thôi à?",
-      "Đắt không?"
+      "\u0110\u1ED5i m\u00F3n kh\u00E1c \u0111\u01B0\u1EE3c kh\u00F4ng?",
+      "C\u1EA3m \u01A1n b\u1EA1n nhi\u1EC1u!",
+      "C\u00F3 m\u1ED7i v\u1EADy th\u00F4i \u00E0?",
+      "\u0110\u1EAFt kh\u00F4ng?"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Khi nhận tin chưa rõ nguồn, nên:",
+    "Q": "Khi nh\u1EADn tin ch\u01B0a r\u00F5 ngu\u1ED3n, n\u00EAn:",
     "Options": [
-      "Bỏ qua mãi mãi",
-      "Kiểm chứng trước khi chia sẻ",
-      "Chia sẻ ngay",
-      "Thêm thắt cho hấp dẫn"
+      "B\u1ECF qua m\u00E3i m\u00E3i",
+      "Ki\u1EC3m ch\u1EE9ng tr\u01B0\u1EDBc khi chia s\u1EBB",
+      "Chia s\u1EBB ngay",
+      "Th\u00EAm th\u1EAFt cho h\u1EA5p d\u1EABn"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Trong bữa ăn gia đình, hành vi nào phù hợp?",
+    "Q": "Trong b\u1EEFa \u0103n gia \u0111\u00ECnh, h\u00E0nh vi n\u00E0o ph\u00F9 h\u1EE3p?",
     "Options": [
-      "Chờ mọi người rồi mới ăn",
-      "Vừa ăn vừa nói to",
-      "Đặt khuỷu tay lên bàn",
-      "Bấm điện thoại"
+      "Ch\u1EDD m\u1ECDi ng\u01B0\u1EDDi r\u1ED3i m\u1EDBi \u0103n",
+      "V\u1EEBa \u0103n v\u1EEBa n\u00F3i to",
+      "\u0110\u1EB7t khu\u1EF7u tay l\u00EAn b\u00E0n",
+      "B\u1EA5m \u0111i\u1EC7n tho\u1EA1i"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Ghế",
-      "Đèn",
-      "Tủ",
-      "Cá"
+      "Gh\u1EBF",
+      "\u0110\u00E8n",
+      "T\u1EE7",
+      "C\u00E1"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Đèn",
-      "Ghế",
-      "Tủ",
-      "Giày"
+      "\u0110\u00E8n",
+      "Gh\u1EBF",
+      "T\u1EE7",
+      "Gi\u00E0y"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Xe đạp",
-      "Bàn",
-      "Đèn",
-      "Tủ"
+      "Xe \u0111\u1EA1p",
+      "B\u00E0n",
+      "\u0110\u00E8n",
+      "T\u1EE7"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Giày",
-      "Đèn",
-      "Bàn",
-      "Ghế"
+      "Gi\u00E0y",
+      "\u0110\u00E8n",
+      "B\u00E0n",
+      "Gh\u1EBF"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
       "Nho",
-      "Cà rốt",
-      "Chuối",
-      "Táo"
+      "C\u00E0 r\u1ED1t",
+      "Chu\u1ED1i",
+      "T\u00E1o"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Táo",
-      "Hành",
+      "T\u00E1o",
+      "H\u00E0nh",
       "Nho",
       "Cam"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Táo",
-      "Khoai tây",
+      "T\u00E1o",
+      "Khoai t\u00E2y",
       "Cam",
-      "Chuối"
+      "Chu\u1ED1i"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Táo",
-      "Chuối",
+      "T\u00E1o",
+      "Chu\u1ED1i",
       "Cam",
-      "Hành"
+      "H\u00E0nh"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Cá heo",
-      "Chó",
-      "Tủ",
+      "C\u00E1 heo",
+      "Ch\u00F3",
+      "T\u1EE7",
       "Voi"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Chó",
-      "Cá heo",
-      "Mèo",
-      "Tủ"
+      "Ch\u00F3",
+      "C\u00E1 heo",
+      "M\u00E8o",
+      "T\u1EE7"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Chó",
+      "Ch\u00F3",
       "Voi",
-      "Bàn",
-      "Cá heo"
+      "B\u00E0n",
+      "C\u00E1 heo"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Mèo",
-      "Bàn",
-      "Cá heo",
-      "Chó"
+      "M\u00E8o",
+      "B\u00E0n",
+      "C\u00E1 heo",
+      "Ch\u00F3"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Bút bi",
-      "Thước",
-      "Chảo",
-      "Tẩy"
+      "B\u00FAt bi",
+      "Th\u01B0\u1EDBc",
+      "Ch\u1EA3o",
+      "T\u1EA9y"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Bàn ủi",
-      "Thước",
-      "Tẩy",
-      "Bút bi"
+      "B\u00E0n \u1EE7i",
+      "Th\u01B0\u1EDBc",
+      "T\u1EA9y",
+      "B\u00FAt bi"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Bút chì",
-      "Nồi",
-      "Thước",
-      "Bút bi"
+      "B\u00FAt ch\u00EC",
+      "N\u1ED3i",
+      "Th\u01B0\u1EDBc",
+      "B\u00FAt bi"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Bút chì",
-      "Chảo",
-      "Bút bi",
-      "Tẩy"
+      "B\u00FAt ch\u00EC",
+      "Ch\u1EA3o",
+      "B\u00FAt bi",
+      "T\u1EA9y"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Xe máy",
-      "Ô tô",
-      "Xe đạp",
-      "Bút"
+      "Xe m\u00E1y",
+      "\u00D4 t\u00F4",
+      "Xe \u0111\u1EA1p",
+      "B\u00FAt"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Bút",
-      "Ô tô",
-      "Tàu hỏa",
-      "Xe đạp"
+      "B\u00FAt",
+      "\u00D4 t\u00F4",
+      "T\u00E0u h\u1ECFa",
+      "Xe \u0111\u1EA1p"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Xe máy",
-      "Xe đạp",
-      "Kéo",
-      "Ô tô"
+      "Xe m\u00E1y",
+      "Xe \u0111\u1EA1p",
+      "K\u00E9o",
+      "\u00D4 t\u00F4"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Tàu hỏa",
-      "Bút",
-      "Ô tô",
-      "Xe máy"
+      "T\u00E0u h\u1ECFa",
+      "B\u00FAt",
+      "\u00D4 t\u00F4",
+      "Xe m\u00E1y"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Tháng nào trong năm có ít nhất 28 ngày?",
+    "Q": "Th\u00E1ng n\u00E0o trong n\u0103m c\u00F3 \u00EDt nh\u1EA5t 28 ng\u00E0y?",
     "Options": [
-      "Chỉ tháng Hai",
-      "Tất cả các tháng",
-      "Chỉ tháng Hai năm nhuận",
-      "Không tháng nào"
+      "Ch\u1EC9 th\u00E1ng Hai",
+      "T\u1EA5t c\u1EA3 c\u00E1c th\u00E1ng",
+      "Ch\u1EC9 th\u00E1ng Hai n\u0103m nhu\u1EADn",
+      "Kh\u00F4ng th\u00E1ng n\u00E0o"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì càng lau càng ướt?",
+    "Q": "C\u00E1i g\u00EC c\u00E0ng lau c\u00E0ng \u01B0\u1EDBt?",
     "Options": [
-      "Mặt bàn",
-      "Khăn tắm",
-      "Quần áo",
-      "Thảm"
+      "M\u1EB7t b\u00E0n",
+      "Kh\u0103n t\u1EAFm",
+      "Qu\u1EA7n \u00E1o",
+      "Th\u1EA3m"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có nhiều phím nhưng không mở được ổ khóa?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 nhi\u1EC1u ph\u00EDm nh\u01B0ng kh\u00F4ng m\u1EDF \u0111\u01B0\u1EE3c \u1ED5 kh\u00F3a?",
     "Options": [
-      "Điện thoại phím cứng",
-      "Cửa",
+      "\u0110i\u1EC7n tho\u1EA1i ph\u00EDm c\u1EE9ng",
+      "C\u1EEDa",
       "Piano",
-      "Bàn phím"
+      "B\u00E0n ph\u00EDm"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì càng dùng càng sắc?",
+    "Q": "C\u00E1i g\u00EC c\u00E0ng d\u00F9ng c\u00E0ng s\u1EAFc?",
     "Options": [
-      "Kéo",
-      "Bút chì",
+      "K\u00E9o",
+      "B\u00FAt ch\u00EC",
       "Dao",
-      "Trí tuệ"
+      "Tr\u00ED tu\u1EC7"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Bạn mở cửa thấy trời mưa, không ô, không mũ mà tóc không ướt. Vì sao?",
+    "Q": "B\u1EA1n m\u1EDF c\u1EEDa th\u1EA5y tr\u1EDDi m\u01B0a, kh\u00F4ng \u00F4, kh\u00F4ng m\u0169 m\u00E0 t\u00F3c kh\u00F4ng \u01B0\u1EDBt. V\u00EC sao?",
     "Options": [
-      "Do mưa nhẹ",
-      "Bạn hói",
-      "Do phép thuật",
-      "Do gió"
+      "Do m\u01B0a nh\u1EB9",
+      "B\u1EA1n h\u00F3i",
+      "Do ph\u00E9p thu\u1EADt",
+      "Do gi\u00F3"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có cổ mà không có miệng?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 c\u1ED5 m\u00E0 kh\u00F4ng c\u00F3 mi\u1EC7ng?",
     "Options": [
-      "Bình trà",
-      "Vòi nước",
+      "B\u00ECnh tr\u00E0",
+      "V\u00F2i n\u01B0\u1EDBc",
       "Chai",
-      "Áo"
+      "\u00C1o"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có tai nhưng không nghe được?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 tai nh\u01B0ng kh\u00F4ng nghe \u0111\u01B0\u1EE3c?",
     "Options": [
-      "Mèo",
+      "M\u00E8o",
       "Tai nghe",
-      "Cái ấm nước",
-      "Cái ghế"
+      "C\u00E1i \u1EA5m n\u01B0\u1EDBc",
+      "C\u00E1i gh\u1EBF"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì thuộc về bạn nhưng người khác dùng nhiều hơn?",
+    "Q": "Th\u1EE9 g\u00EC thu\u1ED9c v\u1EC1 b\u1EA1n nh\u01B0ng ng\u01B0\u1EDDi kh\u00E1c d\u00F9ng nhi\u1EC1u h\u01A1n?",
     "Options": [
-      "Tiền của bạn",
-      "Áo của bạn",
-      "Giày của bạn",
-      "Tên của bạn"
+      "Ti\u1EC1n c\u1EE7a b\u1EA1n",
+      "\u00C1o c\u1EE7a b\u1EA1n",
+      "Gi\u00E0y c\u1EE7a b\u1EA1n",
+      "T\u00EAn c\u1EE7a b\u1EA1n"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì bạn có thể giữ mà không chạm vào?",
+    "Q": "C\u00E1i g\u00EC b\u1EA1n c\u00F3 th\u1EC3 gi\u1EEF m\u00E0 kh\u00F4ng ch\u1EA1m v\u00E0o?",
     "Options": [
-      "Cảm xúc",
-      "Bí mật",
-      "Hơi thở",
-      "Lời hứa"
+      "C\u1EA3m x\u00FAc",
+      "B\u00ED m\u1EADt",
+      "H\u01A1i th\u1EDF",
+      "L\u1EDDi h\u1EE9a"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì luôn đến nhưng không bao giờ tới?",
+    "Q": "Th\u1EE9 g\u00EC lu\u00F4n \u0111\u1EBFn nh\u01B0ng kh\u00F4ng bao gi\u1EDD t\u1EDBi?",
     "Options": [
-      "Ngày mai",
-      "Giáng sinh",
-      "Tết",
-      "Mùa hè"
+      "Ng\u00E0y mai",
+      "Gi\u00E1ng sinh",
+      "T\u1EBFt",
+      "M\u00F9a h\u00E8"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì có thể bị vỡ mà không chạm vào?",
+    "Q": "Th\u1EE9 g\u00EC c\u00F3 th\u1EC3 b\u1ECB v\u1EE1 m\u00E0 kh\u00F4ng ch\u1EA1m v\u00E0o?",
     "Options": [
-      "Kính",
-      "Vỏ trứng",
-      "Bóng bay",
-      "Im lặng"
+      "K\u00EDnh",
+      "V\u1ECF tr\u1EE9ng",
+      "B\u00F3ng bay",
+      "Im l\u1EB7ng"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì luôn trước mặt bạn nhưng bạn không nhìn thấy?",
+    "Q": "Th\u1EE9 g\u00EC lu\u00F4n tr\u01B0\u1EDBc m\u1EB7t b\u1EA1n nh\u01B0ng b\u1EA1n kh\u00F4ng nh\u00ECn th\u1EA5y?",
     "Options": [
-      "Không khí",
-      "Âm thanh",
-      "Tương lai",
-      "Bóng tối"
+      "Kh\u00F4ng kh\u00ED",
+      "\u00C2m thanh",
+      "T\u01B0\u01A1ng lai",
+      "B\u00F3ng t\u1ED1i"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì đi khắp thế giới nhưng vẫn ở một chỗ?",
+    "Q": "Th\u1EE9 g\u00EC \u0111i kh\u1EAFp th\u1EBF gi\u1EDBi nh\u01B0ng v\u1EABn \u1EDF m\u1ED9t ch\u1ED7?",
     "Options": [
-      "Mạng Internet",
-      "Gió",
-      "Tem thư",
-      "Ánh sáng"
+      "M\u1EA1ng Internet",
+      "Gi\u00F3",
+      "Tem th\u01B0",
+      "\u00C1nh s\u00E1ng"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Bạn càng lấy đi càng để lại nhiều. Là gì?",
+    "Q": "B\u1EA1n c\u00E0ng l\u1EA5y \u0111i c\u00E0ng \u0111\u1EC3 l\u1EA1i nhi\u1EC1u. L\u00E0 g\u00EC?",
     "Options": [
-      "Dấu chân",
-      "Cát",
-      "Tiền lẻ",
-      "Kỷ niệm"
+      "D\u1EA5u ch\u00E2n",
+      "C\u00E1t",
+      "Ti\u1EC1n l\u1EBB",
+      "K\u1EF7 ni\u1EC7m"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có đầu và đuôi nhưng không có thân?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 \u0111\u1EA7u v\u00E0 \u0111u\u00F4i nh\u01B0ng kh\u00F4ng c\u00F3 th\u00E2n?",
     "Options": [
-      "Con rắn",
-      "Đồng xu",
-      "Sợi dây",
-      "Cá"
+      "Con r\u1EAFn",
+      "\u0110\u1ED3ng xu",
+      "S\u1EE3i d\u00E2y",
+      "C\u00E1"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có tay nhưng không vỗ?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 tay nh\u01B0ng kh\u00F4ng v\u1ED7?",
     "Options": [
       "Robot",
-      "Đồng hồ",
-      "Cối xay",
-      "Búp bê"
+      "\u0110\u1ED3ng h\u1ED3",
+      "C\u1ED1i xay",
+      "B\u00FAp b\u00EA"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có miệng nhưng không nói?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 mi\u1EC7ng nh\u01B0ng kh\u00F4ng n\u00F3i?",
     "Options": [
-      "Cái chum",
-      "Bình hoa",
-      "Cái loa",
-      "Sông"
+      "C\u00E1i chum",
+      "B\u00ECnh hoa",
+      "C\u00E1i loa",
+      "S\u00F4ng"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có thể lấp đầy căn phòng mà không chiếm chỗ?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 th\u1EC3 l\u1EA5p \u0111\u1EA7y c\u0103n ph\u00F2ng m\u00E0 kh\u00F4ng chi\u1EBFm ch\u1ED7?",
     "Options": [
-      "Ánh sáng",
-      "Mùi hương",
-      "Âm nhạc",
-      "Không khí"
+      "\u00C1nh s\u00E1ng",
+      "M\u00F9i h\u01B0\u01A1ng",
+      "\u00C2m nh\u1EA1c",
+      "Kh\u00F4ng kh\u00ED"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì chỉ được dùng khi bị vỡ?",
+    "Q": "Th\u1EE9 g\u00EC ch\u1EC9 \u0111\u01B0\u1EE3c d\u00F9ng khi b\u1ECB v\u1EE1?",
     "Options": [
-      "Quả trứng",
-      "Cửa kính",
-      "Bóng đèn",
-      "Cốc thủy tinh"
+      "Qu\u1EA3 tr\u1EE9ng",
+      "C\u1EEDa k\u00EDnh",
+      "B\u00F3ng \u0111\u00E8n",
+      "C\u1ED1c th\u1EE7y tinh"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Thứ gì có răng nhưng không cắn?",
+    "Q": "Th\u1EE9 g\u00EC c\u00F3 r\u0103ng nh\u01B0ng kh\u00F4ng c\u1EAFn?",
     "Options": [
-      "Kìm",
-      "Kẹp giấy",
-      "Lược",
-      "Cá sấu"
+      "K\u00ECm",
+      "K\u1EB9p gi\u1EA5y",
+      "L\u01B0\u1EE3c",
+      "C\u00E1 s\u1EA5u"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có tim nhưng không đập?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 tim nh\u01B0ng kh\u00F4ng \u0111\u1EADp?",
     "Options": [
-      "Đồng hồ",
-      "Cá",
-      "Lá bài",
-      "Máy bơm"
+      "\u0110\u1ED3ng h\u1ED3",
+      "C\u00E1",
+      "L\u00E1 b\u00E0i",
+      "M\u00E1y b\u01A1m"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì luôn chạy mà không biết đi?",
+    "Q": "C\u00E1i g\u00EC lu\u00F4n ch\u1EA1y m\u00E0 kh\u00F4ng bi\u1EBFt \u0111i?",
     "Options": [
-      "Nước",
-      "Tin tức",
-      "Gió",
-      "Thời gian"
+      "N\u01B0\u1EDBc",
+      "Tin t\u1EE9c",
+      "Gi\u00F3",
+      "Th\u1EDDi gian"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì càng lấy đi càng lớn?",
+    "Q": "C\u00E1i g\u00EC c\u00E0ng l\u1EA5y \u0111i c\u00E0ng l\u1EDBn?",
     "Options": [
-      "Bánh",
-      "Cái hố",
-      "Đá",
-      "Bức tường"
+      "B\u00E1nh",
+      "C\u00E1i h\u1ED1",
+      "\u0110\u00E1",
+      "B\u1EE9c t\u01B0\u1EDDng"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Chọn câu dùng 'vì vậy' đúng:",
+    "Q": "Ch\u1ECDn c\u00E2u d\u00F9ng \u0027v\u00EC v\u1EADy\u0027 \u0111\u00FAng:",
     "Options": [
-      "Trời mưa vì vậy chúng em, mang áo mưa.",
-      "Vì vậy trời mưa chúng em mang áo mưa.",
-      "Trời mưa vì vậy, chúng em mang áo mưa.",
-      "Trời mưa, vì vậy chúng em mang áo mưa."
+      "Tr\u1EDDi m\u01B0a v\u00EC v\u1EADy ch\u00FAng em, mang \u00E1o m\u01B0a.",
+      "V\u00EC v\u1EADy tr\u1EDDi m\u01B0a ch\u00FAng em mang \u00E1o m\u01B0a.",
+      "Tr\u1EDDi m\u01B0a v\u00EC v\u1EADy, ch\u00FAng em mang \u00E1o m\u01B0a.",
+      "Tr\u1EDDi m\u01B0a, v\u00EC v\u1EADy ch\u00FAng em mang \u00E1o m\u01B0a."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Câu nào thể hiện sự lịch sự khi nhờ vả?",
+    "Q": "C\u00E2u n\u00E0o th\u1EC3 hi\u1EC7n s\u1EF1 l\u1ECBch s\u1EF1 khi nh\u1EDD v\u1EA3?",
     "Options": [
-      "Bạn giúp mình với nhé?",
-      "Sao lâu vậy?",
-      "Làm ngay đi!",
-      "Phải làm chứ!"
+      "B\u1EA1n gi\u00FAp m\u00ECnh v\u1EDBi nh\u00E9?",
+      "Sao l\u00E2u v\u1EADy?",
+      "L\u00E0m ngay \u0111i!",
+      "Ph\u1EA3i l\u00E0m ch\u1EE9!"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Khi nhận quà, nên nói:",
+    "Q": "Khi nh\u1EADn qu\u00E0, n\u00EAn n\u00F3i:",
     "Options": [
-      "Cảm ơn bạn nhiều!",
-      "Đổi món khác được không?",
-      "Đắt không?",
-      "Có mỗi vậy thôi à?"
+      "C\u1EA3m \u01A1n b\u1EA1n nhi\u1EC1u!",
+      "\u0110\u1ED5i m\u00F3n kh\u00E1c \u0111\u01B0\u1EE3c kh\u00F4ng?",
+      "\u0110\u1EAFt kh\u00F4ng?",
+      "C\u00F3 m\u1ED7i v\u1EADy th\u00F4i \u00E0?"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Khi nhận tin chưa rõ nguồn, nên:",
+    "Q": "Khi nh\u1EADn tin ch\u01B0a r\u00F5 ngu\u1ED3n, n\u00EAn:",
     "Options": [
-      "Kiểm chứng trước khi chia sẻ",
-      "Chia sẻ ngay",
-      "Bỏ qua mãi mãi",
-      "Thêm thắt cho hấp dẫn"
+      "Ki\u1EC3m ch\u1EE9ng tr\u01B0\u1EDBc khi chia s\u1EBB",
+      "Chia s\u1EBB ngay",
+      "B\u1ECF qua m\u00E3i m\u00E3i",
+      "Th\u00EAm th\u1EAFt cho h\u1EA5p d\u1EABn"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Trong bữa ăn gia đình, hành vi nào phù hợp?",
+    "Q": "Trong b\u1EEFa \u0103n gia \u0111\u00ECnh, h\u00E0nh vi n\u00E0o ph\u00F9 h\u1EE3p?",
     "Options": [
-      "Chờ mọi người rồi mới ăn",
-      "Bấm điện thoại",
-      "Vừa ăn vừa nói to",
-      "Đặt khuỷu tay lên bàn"
+      "Ch\u1EDD m\u1ECDi ng\u01B0\u1EDDi r\u1ED3i m\u1EDBi \u0103n",
+      "B\u1EA5m \u0111i\u1EC7n tho\u1EA1i",
+      "V\u1EEBa \u0103n v\u1EEBa n\u00F3i to",
+      "\u0110\u1EB7t khu\u1EF7u tay l\u00EAn b\u00E0n"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Tủ",
-      "Ghế",
-      "Đèn",
-      "Cá"
+      "T\u1EE7",
+      "Gh\u1EBF",
+      "\u0110\u00E8n",
+      "C\u00E1"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Giày",
-      "Tủ",
-      "Ghế",
-      "Đèn"
+      "Gi\u00E0y",
+      "T\u1EE7",
+      "Gh\u1EBF",
+      "\u0110\u00E8n"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Đèn",
-      "Bàn",
-      "Tủ",
-      "Xe đạp"
+      "\u0110\u00E8n",
+      "B\u00E0n",
+      "T\u1EE7",
+      "Xe \u0111\u1EA1p"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Đèn",
-      "Bàn",
-      "Giày",
-      "Ghế"
+      "\u0110\u00E8n",
+      "B\u00E0n",
+      "Gi\u00E0y",
+      "Gh\u1EBF"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Chuối",
-      "Táo",
+      "Chu\u1ED1i",
+      "T\u00E1o",
       "Nho",
-      "Cà rốt"
+      "C\u00E0 r\u1ED1t"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Hành",
+      "H\u00E0nh",
       "Nho",
       "Cam",
-      "Táo"
+      "T\u00E1o"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Khoai tây",
-      "Táo",
+      "Khoai t\u00E2y",
+      "T\u00E1o",
       "Cam",
-      "Chuối"
+      "Chu\u1ED1i"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Táo",
+      "T\u00E1o",
       "Cam",
-      "Chuối",
-      "Hành"
+      "Chu\u1ED1i",
+      "H\u00E0nh"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Cá heo",
-      "Chó",
+      "C\u00E1 heo",
+      "Ch\u00F3",
       "Voi",
-      "Tủ"
+      "T\u1EE7"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Cá heo",
-      "Chó",
-      "Tủ",
-      "Mèo"
+      "C\u00E1 heo",
+      "Ch\u00F3",
+      "T\u1EE7",
+      "M\u00E8o"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
       "Voi",
-      "Bàn",
-      "Cá heo",
-      "Chó"
+      "B\u00E0n",
+      "C\u00E1 heo",
+      "Ch\u00F3"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Bàn",
-      "Mèo",
-      "Chó",
-      "Cá heo"
+      "B\u00E0n",
+      "M\u00E8o",
+      "Ch\u00F3",
+      "C\u00E1 heo"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Tẩy",
-      "Chảo",
-      "Bút bi",
-      "Thước"
+      "T\u1EA9y",
+      "Ch\u1EA3o",
+      "B\u00FAt bi",
+      "Th\u01B0\u1EDBc"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Thước",
-      "Tẩy",
-      "Bút bi",
-      "Bàn ủi"
+      "Th\u01B0\u1EDBc",
+      "T\u1EA9y",
+      "B\u00FAt bi",
+      "B\u00E0n \u1EE7i"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Bút chì",
-      "Thước",
-      "Nồi",
-      "Bút bi"
+      "B\u00FAt ch\u00EC",
+      "Th\u01B0\u1EDBc",
+      "N\u1ED3i",
+      "B\u00FAt bi"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Chảo",
-      "Tẩy",
-      "Bút chì",
-      "Bút bi"
+      "Ch\u1EA3o",
+      "T\u1EA9y",
+      "B\u00FAt ch\u00EC",
+      "B\u00FAt bi"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Xe máy",
-      "Ô tô",
-      "Bút",
-      "Xe đạp"
+      "Xe m\u00E1y",
+      "\u00D4 t\u00F4",
+      "B\u00FAt",
+      "Xe \u0111\u1EA1p"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Ô tô",
-      "Tàu hỏa",
-      "Bút",
-      "Xe đạp"
+      "\u00D4 t\u00F4",
+      "T\u00E0u h\u1ECFa",
+      "B\u00FAt",
+      "Xe \u0111\u1EA1p"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 2,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Xe đạp",
-      "Xe máy",
-      "Ô tô",
-      "Kéo"
+      "Xe \u0111\u1EA1p",
+      "Xe m\u00E1y",
+      "\u00D4 t\u00F4",
+      "K\u00E9o"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Từ nào khác nhóm?",
+    "Q": "T\u1EEB n\u00E0o kh\u00E1c nh\u00F3m?",
     "Options": [
-      "Bút",
-      "Ô tô",
-      "Tàu hỏa",
-      "Xe máy"
+      "B\u00FAt",
+      "\u00D4 t\u00F4",
+      "T\u00E0u h\u1ECFa",
+      "Xe m\u00E1y"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Tháng nào trong năm có ít nhất 28 ngày?",
+    "Q": "Th\u00E1ng n\u00E0o trong n\u0103m c\u00F3 \u00EDt nh\u1EA5t 28 ng\u00E0y?",
     "Options": [
-      "Không tháng nào",
-      "Tất cả các tháng",
-      "Chỉ tháng Hai",
-      "Chỉ tháng Hai năm nhuận"
+      "Kh\u00F4ng th\u00E1ng n\u00E0o",
+      "T\u1EA5t c\u1EA3 c\u00E1c th\u00E1ng",
+      "Ch\u1EC9 th\u00E1ng Hai",
+      "Ch\u1EC9 th\u00E1ng Hai n\u0103m nhu\u1EADn"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 1,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì càng lau càng ướt?",
+    "Q": "C\u00E1i g\u00EC c\u00E0ng lau c\u00E0ng \u01B0\u1EDBt?",
     "Options": [
-      "Khăn tắm",
-      "Quần áo",
-      "Thảm",
-      "Mặt bàn"
+      "Kh\u0103n t\u1EAFm",
+      "Qu\u1EA7n \u00E1o",
+      "Th\u1EA3m",
+      "M\u1EB7t b\u00E0n"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 0,
+    "Tips": null,
+    "Answer": null
   },
   {
-    "Q": "Cái gì có nhiều phím nhưng không mở được ổ khóa?",
+    "Q": "C\u00E1i g\u00EC c\u00F3 nhi\u1EC1u ph\u00EDm nh\u01B0ng kh\u00F4ng m\u1EDF \u0111\u01B0\u1EE3c \u1ED5 kh\u00F3a?",
     "Options": [
       "Piano",
-      "Cửa",
-      "Điện thoại phím cứng",
-      "Bàn phím"
+      "C\u1EEDa",
+      "\u0110i\u1EC7n tho\u1EA1i ph\u00EDm c\u1EE9ng",
+      "B\u00E0n ph\u00EDm"
     ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Cái gì càng dùng càng sắc?",
-    "Options": [
-      "Trí tuệ",
-      "Bút chì",
-      "Dao",
-      "Kéo"
-    ],
-    "AnswerIndex": 0
+    "AnswerIndex": 3,
+    "Tips": null,
+    "Answer": null
   }
 ]
