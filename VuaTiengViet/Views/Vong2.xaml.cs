@@ -12,6 +12,7 @@ using System.Windows.Shapes;
 using System.Windows.Threading;
 using VuaTiengViet.DomainModels;
 using VuaTiengViet.ViewModels;
+using VuaTiengViet.Services;
 
 namespace VuaTiengViet.Views
 {
@@ -86,6 +87,9 @@ namespace VuaTiengViet.Views
             BtnConfirm.Click += (_, __) => OnConfirm();
             BtnUndo.Click += (_, __) => OnUndo();
             BtnSkip.Click += (_, __) => OnSkip();
+            BtnSkipTo.Click += (_, __) => OnSkipToShow();
+            BtnSkipToConfirm.Click += (_, __) => OnSkipToConfirm();
+            BtnSkipToCancel.Click += (_, __) => OnSkipToCancel();
             BtnPause.Click += (_, __) => OnPause();
             BtnResume.Click += (_, __) => OnResume();
             BtnReplay.Click += (_, __) => OnReplay();
@@ -129,6 +133,43 @@ namespace VuaTiengViet.Views
         private void Window_Closing(object? sender, CancelEventArgs e)
         {
             // Cleanup
+            try { _vm?.PauseTimer(); } catch { }
+            
+            // When closing, return to menu
+            if (ReturnToMenu)
+            {
+                try
+                {
+                    // Find and show the UserMenuWindow
+                    var menuWindow = Application.Current.Windows.OfType<UserMenuWindow>().FirstOrDefault();
+                    if (menuWindow != null)
+                    {
+                        menuWindow.Show();
+                        menuWindow.Activate();
+                    }
+                    else
+                    {
+                        // If menu doesn't exist, create a new one
+                        DebugLog.Info("Vong2: UserMenuWindow not found, creating new one");
+                        var appPlayer = Application.Current.Properties["PlayerProfile"] as PlayerData;
+                        var appUser = Application.Current.Properties["AuthUser"] as AuthUser;
+                        
+                        if (appPlayer != null && appUser != null)
+                        {
+                            var newMenu = new UserMenuWindow(appUser, appPlayer);
+                            newMenu.Show();
+                        }
+                        else
+                        {
+                            DebugLog.Info("Vong2: Cannot create menu, missing player/user data");
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    DebugLog.Error("Vong2: Failed to return to menu", ex);
+                }
+            }
         }
 
         // ===== Actions =====
@@ -339,6 +380,93 @@ namespace VuaTiengViet.Views
             try { _vm.PauseTimer(); } catch { }
             ReturnToMenu = true;
             Close();
+        }
+
+        private void OnSkipToShow()
+        {
+            if (_isPaused || _popupActive) return;
+            if (!_vm.IsAdmin) return;
+
+            try { _vm.PauseTimer(); } catch { }
+
+            // Show skip to overlay
+            SkipToOverlay.Visibility = Visibility.Visible;
+            TxtSkipToQuestion.Text = "";
+            TxtSkipToQuestion.Focus();
+
+            // Animate in
+            var cardInOpacity = new DoubleAnimation(0, 1, TimeSpan.FromMilliseconds(160))
+            { EasingFunction = new CubicEase { EasingMode = EasingMode.EaseOut } };
+            var cardInSx = new DoubleAnimation(0.98, 1.0, TimeSpan.FromMilliseconds(160))
+            { EasingFunction = new CubicEase { EasingMode = EasingMode.EaseOut } };
+            var cardInSy = new DoubleAnimation(0.98, 1.0, TimeSpan.FromMilliseconds(160))
+            { EasingFunction = new CubicEase { EasingMode = EasingMode.EaseOut } };
+            SkipToCard.BeginAnimation(UIElement.OpacityProperty, cardInOpacity);
+            SkipToCard.RenderTransform.BeginAnimation(ScaleTransform.ScaleXProperty, cardInSx);
+            SkipToCard.RenderTransform.BeginAnimation(ScaleTransform.ScaleYProperty, cardInSy);
+        }
+
+        private void OnSkipToConfirm()
+        {
+            try
+            {
+                string input = TxtSkipToQuestion.Text.Trim();
+                if (string.IsNullOrEmpty(input))
+                {
+                    MessageBox.Show(this, "Vui lòng nhập số câu hỏi!", "Thông báo", MessageBoxButton.OK, MessageBoxImage.Warning);
+                    return;
+                }
+
+                if (!int.TryParse(input, out int questionNumber))
+                {
+                    MessageBox.Show(this, "Vui lòng nhập một số hợp lệ!", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return;
+                }
+
+                // Convert from 1-based to 0-based index
+                int targetIndex = questionNumber - 1;
+
+                if (targetIndex < 0 || targetIndex >= _vm.TotalQuestions)
+                {
+                    MessageBox.Show(this, $"Số câu hỏi phải từ 1 đến {_vm.TotalQuestions}!", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return;
+                }
+
+                if (targetIndex == _vm.QuestionIndex)
+                {
+                    MessageBox.Show(this, "Đây là câu hỏi hiện tại!", "Thông báo", MessageBoxButton.OK, MessageBoxImage.Information);
+                    OnSkipToCancel();
+                    return;
+                }
+
+                // Perform the skip
+                bool success = _vm.SkipToQuestion(targetIndex);
+                if (success)
+                {
+                    OnSkipToCancel();
+                }
+                else
+                {
+                    MessageBox.Show(this, "Không thể skip đến câu hỏi này!", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error);
+                }
+            }
+            catch (Exception ex)
+            {
+                DebugLog.Error("OnSkipToConfirm failed", ex);
+                MessageBox.Show(this, $"Lỗi: {ex.Message}", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private void OnSkipToCancel()
+        {
+            try { _vm.ResumeTimer(); } catch { }
+
+            var cardOut = new DoubleAnimation(1, 0, TimeSpan.FromMilliseconds(110));
+            cardOut.Completed += (_, __) =>
+            {
+                SkipToOverlay.Visibility = Visibility.Collapsed;
+            };
+            SkipToCard.BeginAnimation(UIElement.OpacityProperty, cardOut);
         }
 
         // ===== Popup core (mirrors V1) =====

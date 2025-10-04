@@ -300,6 +300,20 @@ namespace VuaTiengViet.ViewModels
             OnPropertyChanged(nameof(CanUseAI));
         }
 
+        // Admin-only: Skip to specific question
+        public bool SkipToQuestion(int targetIndex)
+        {
+            if (!IsAdmin) return false;
+            if (targetIndex < 0 || targetIndex >= TotalQuestions) return false;
+            if (targetIndex == QuestionIndex) return false;
+
+            // Jump directly to the target question
+            QuestionIndex = targetIndex;
+            LoadQuestion();
+            
+            return true;
+        }
+
         // ===== AI Assist (replaces 50:50): costs 30 coins, pushes 1 correct char; if >60% filled then auto-skip (no points)
         public AiUseResult UseAI()
         {

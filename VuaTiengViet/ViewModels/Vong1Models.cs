@@ -610,6 +610,36 @@ namespace VuaTiengViet.ViewModels
             RaiseAll();
         }
 
+        // Admin-only: Skip to specific question
+        public bool SkipToQuestion(int targetIndex)
+        {
+            if (!IsAdmin) return false;
+            if (targetIndex < 0 || targetIndex >= _questions.Count) return false;
+            if (targetIndex == CurrentIndex) return false;
+
+            // Stop timer
+            _timer.Stop();
+
+            // Reset current question state
+            Array.Fill(OptionStates, OptionVisualState.Normal);
+            Answered = false;
+            CanNext = false;
+            Can5050 = _fiftyFiftyUses < MaxFiftyFiftyUsesPerRound;
+            CanSkip = true;
+
+            // Jump directly to the target question
+            CurrentIndex = targetIndex;
+            PrepareDisplayForCurrentQuestion();
+
+            // Restart timer
+            RemainingSeconds = TotalSeconds;
+            _lastTick = DateTime.Now;
+            _timer.Start();
+
+            RaiseAll();
+            return true;
+        }
+
         // ===== Timer (high-FPS) =====
         private void TickHighFps()
         {

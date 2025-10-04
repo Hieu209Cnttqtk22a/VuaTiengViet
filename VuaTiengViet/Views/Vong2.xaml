@@ -349,8 +349,8 @@
 
                         <!-- Bottom: Actions (uniform sizing) pinned -->
                         <Border Grid.Row="1" Background="#00000000" Padding="2" CornerRadius="12">
-                            <UniformGrid Rows="3" Columns="1" Margin="0,0,0,0">
-                                <Button x:Name="BtnPause" Style="{StaticResource SecondaryButton}">
+                            <StackPanel>
+                                <Button x:Name="BtnPause" Style="{StaticResource SecondaryButton}" Height="50" Margin="0,0,0,8">
                                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
                                         <!-- Pause icon: two bars (white) -->
                                         <Grid Width="18" Height="14" Margin="0,0,8,0" VerticalAlignment="Center">
@@ -360,7 +360,7 @@
                                         <TextBlock Text="Tạm dừng" FontSize="18" VerticalAlignment="Center" Foreground="White"/>
                                     </StackPanel>
                                 </Button>
-                                <Button x:Name="Btn5050" Style="{StaticResource SecondaryButton}" IsEnabled="{Binding CanUseAI}" ToolTip="{Binding AiTooltip}">
+                                <Button x:Name="Btn5050" Style="{StaticResource SecondaryButton}" IsEnabled="{Binding CanUseAI}" ToolTip="{Binding AiTooltip}" Height="50" Margin="0,0,0,8">
                                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
                                         <!-- Lightbulb icon (white) -->
                                         <Grid Width="18" Height="18" Margin="0,0,8,0" VerticalAlignment="Center">
@@ -369,7 +369,7 @@
                                         <TextBlock Text="AI" FontSize="18" VerticalAlignment="Center" Foreground="White"/>
                                     </StackPanel>
                                 </Button>
-                                <Button x:Name="BtnSkip" Style="{StaticResource SecondaryButton}" IsEnabled="{Binding CanSkip}" Visibility="{Binding IsAdmin, Converter={StaticResource BoolToVis}}">
+                                <Button x:Name="BtnSkip" Style="{StaticResource SecondaryButton}" IsEnabled="{Binding CanSkip}" Visibility="{Binding IsAdmin, Converter={StaticResource BoolToVis}}" Height="50" Margin="0,0,0,8">
                                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
                                         <!-- Skip icon: play + vertical bar (white) -->
                                         <Grid Width="18" Height="14" Margin="0,0,8,0" VerticalAlignment="Center">
@@ -379,7 +379,17 @@
                                         <TextBlock Text="Skip" FontSize="18" VerticalAlignment="Center" Foreground="White"/>
                                     </StackPanel>
                                 </Button>
-                            </UniformGrid>
+                                <Button x:Name="BtnSkipTo" Style="{StaticResource SecondaryButton}" Visibility="{Binding IsAdmin, Converter={StaticResource BoolToVis}}" Height="50" Margin="0,0,0,0">
+                                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                        <!-- Jump icon (white) -->
+                                        <Grid Width="18" Height="14" Margin="0,0,8,0" VerticalAlignment="Center">
+                                            <Path Data="M0,0 L8,7 L0,14 Z" Fill="#FFFFFF" Stretch="Fill" HorizontalAlignment="Left"/>
+                                            <Path Data="M8,0 L16,7 L8,14 Z" Fill="#FFFFFF" Stretch="Fill" HorizontalAlignment="Right"/>
+                                        </Grid>
+                                        <TextBlock Text="Skip To..." FontSize="18" VerticalAlignment="Center" Foreground="White"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
                         </Border>
                     </Grid>
 
@@ -624,6 +634,47 @@
                     <Button x:Name="BtnExit" Content="Thoát" Style="{StaticResource SecondaryButton}"
                         HorizontalAlignment="Stretch" Margin="8,0"/>
                 </UniformGrid>
+                            </StackPanel>
+                        </Border>
+                    </Grid>
+
+                    <!-- Admin: Skip To Question Overlay -->
+                    <Grid x:Name="SkipToOverlay" Grid.ColumnSpan="3" Visibility="Collapsed" Panel.ZIndex="500">
+                        <Rectangle Fill="#B3000000"/>
+                        <Border x:Name="SkipToCard"
+                                Width="500"
+                                Background="{StaticResource SurfaceBrush}"
+                                CornerRadius="20"
+                                Padding="32"
+                                Opacity="0"
+                                RenderTransformOrigin="0.5,0.5"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center">
+                            <Border.RenderTransform>
+                                <ScaleTransform ScaleX="0.98" ScaleY="0.98"/>
+                            </Border.RenderTransform>
+                            <StackPanel>
+                                <TextBlock Text="Skip đến câu hỏi" FontSize="28" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                                <TextBlock Text="Nhập số thứ tự câu hỏi (Admin only)" FontSize="14" Foreground="#475569" TextAlignment="Center" Margin="0,0,0,24"/>
+                                
+                                <TextBlock Text="Số câu hỏi:" FontSize="16" Margin="0,0,0,8"/>
+                                <TextBox x:Name="TxtSkipToQuestion" 
+                                         FontSize="20" 
+                                         Padding="12,10" 
+                                         Height="50"
+                                         Background="#F1F5F9" 
+                                         BorderBrush="#CBD5E1" 
+                                         BorderThickness="2"
+                                         Margin="0,0,0,24"
+                                         TextAlignment="Center"
+                                         VerticalContentAlignment="Center"/>
+                                
+                                <UniformGrid Columns="2" HorizontalAlignment="Stretch" Margin="0,4,0,0">
+                                    <Button x:Name="BtnSkipToConfirm" Content="OK" Style="{StaticResource ActionButton}"
+                                        HorizontalAlignment="Stretch" Margin="0,0,8,0"/>
+                                    <Button x:Name="BtnSkipToCancel" Content="Hủy" Style="{StaticResource SecondaryButton}"
+                                        HorizontalAlignment="Stretch" Margin="8,0,0,0"/>
+                                </UniformGrid>
                             </StackPanel>
                         </Border>
                     </Grid>
