@@ -159,12 +159,41 @@ namespace VuaTiengViet.ViewModels
 
         public ObservableCollection<CharSlot> Characters { get; } = new ObservableCollection<CharSlot>();
         public ObservableCollection<CharSlot> CurrentAnswerChars { get; } = new ObservableCollection<CharSlot>();
+        public ObservableCollection<AnswerSlot> AnswerSlots { get; } = new ObservableCollection<AnswerSlot>();
 
         public string CurrentAnswer => new string(CurrentAnswerChars.Select(s => s.Value).ToArray());
+        
+        // Placeholder for answer slots
+        public class AnswerSlot : INotifyPropertyChanged
+        {
+            public int Index { get; set; }
+            
+            private CharSlot? _charSlot;
+            public CharSlot? CharSlot
+            {
+                get => _charSlot;
+                set
+                {
+                    if (_charSlot != value)
+                    {
+                        _charSlot = value;
+                        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(CharSlot)));
+                        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(IsEmpty)));
+                        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(DisplayValue)));
+                    }
+                }
+            }
+            
+            public bool IsEmpty => CharSlot == null;
+            public string DisplayValue => CharSlot?.Value.ToString() ?? "";
+            
+            public event PropertyChangedEventHandler? PropertyChanged;
+        }
 
         // Commands
         public ICommand AddCharacterCommand { get; }
         public ICommand RemoveCharacterCommand { get; }
+        public ICommand RemoveLastCharacterCommand { get; }
         public ICommand ConfirmCommand { get; }
         public ICommand UndoCommand { get; }
         public ICommand SkipCommand { get; }
@@ -191,6 +220,7 @@ namespace VuaTiengViet.ViewModels
         {
             AddCharacterCommand = new RelayCommand(p => AddCharacter((CharSlot)p!));
             RemoveCharacterCommand = new RelayCommand(p => RemoveCharacter((CharSlot)p!));
+            RemoveLastCharacterCommand = new RelayCommand(p => RemoveLastCharacter((AnswerSlot)p!));
             ConfirmCommand = new RelayCommand(_ => ConfirmAnswer());
             UndoCommand = new RelayCommand(_ => UndoLast());
             SkipCommand = new RelayCommand(_ => Skip(), _ => CanSkip);
@@ -277,6 +307,15 @@ namespace VuaTiengViet.ViewModels
                 Characters.Add(new CharSlot(chars[i], i));
             }
             CurrentAnswerChars.Clear();
+            
+            // Initialize answer slots based on correct answer length
+            AnswerSlots.Clear();
+            var correctAnswer = _currentQuestion.Answer ?? "";
+            for (int i = 0; i < correctAnswer.Length; i++)
+            {
+                AnswerSlots.Add(new AnswerSlot { Index = i });
+            }
+            
             OnPropertyChanged(nameof(QuestionText));
             OnPropertyChanged(nameof(TipsText));
             OnPropertyChanged(nameof(CurrentAnswer));
@@ -290,6 +329,12 @@ namespace VuaTiengViet.ViewModels
             // Reset the current answer for the sorting task and mark skip used
             foreach (var c in Characters) c.IsTaken = false;
             CurrentAnswerChars.Clear();
+            
+            // Clear answer slots
+            foreach (var answerSlot in AnswerSlots)
+            {
+                answerSlot.CharSlot = null;
+            }
 
             CanSkip = false;
             OnPropertyChanged(nameof(CanSkip));
@@ -366,9 +411,17 @@ namespace VuaTiengViet.ViewModels
             OnPropertyChanged(nameof(CanUseAI));
             OnPropertyChanged(nameof(AiTooltip));
 
-            // Push character
+            // Push character and update answer slot
             slot.IsTaken = true;
             CurrentAnswerChars.Add(slot);
+            
+            // Update corresponding answer slot
+            var emptySlot = AnswerSlots.FirstOrDefault(s => s.IsEmpty);
+            if (emptySlot != null)
+            {
+                emptySlot.CharSlot = slot;
+            }
+            
             OnPropertyChanged(nameof(CurrentAnswer));
 
             // Check fill ratio after push
@@ -391,9 +444,16 @@ namespace VuaTiengViet.ViewModels
         {
             if (slot == null) return;
             if (slot.IsTaken) return;
-            // mark taken and add to answer (preserve original slot order in Characters)
+            
+            // Find next empty answer slot
+            var emptySlot = AnswerSlots.FirstOrDefault(s => s.IsEmpty);
+            if (emptySlot == null) return; // No more space
+            
+            // mark taken and add to answer
             slot.IsTaken = true;
             CurrentAnswerChars.Add(slot);
+            emptySlot.CharSlot = slot;
+            
             OnPropertyChanged(nameof(CurrentAnswer));
         }
 
@@ -401,10 +461,36 @@ namespace VuaTiengViet.ViewModels
         {
             if (slot == null) return;
             if (!slot.IsTaken) return;
+            
             slot.IsTaken = false;
             CurrentAnswerChars.Remove(slot);
-            // preserve Characters collection ordering; slot remains in Characters as placeholder
+            
+            // Find and clear the corresponding answer slot
+            var answerSlot = AnswerSlots.FirstOrDefault(s => s.CharSlot == slot);
+            if (answerSlot != null)
+            {
+                answerSlot.CharSlot = null;
+            }
+            
             OnPropertyChanged(nameof(CurrentAnswer));
+        }
+
+        private void RemoveLastCharacter(AnswerSlot clickedSlot)
+        {
+            // When clicking on an answer slot, remove the character from this specific slot
+            if (clickedSlot == null) return;
+            
+            // Only remove if this slot is filled
+            if (clickedSlot.IsEmpty) return;
+            
+            var charSlot = clickedSlot.CharSlot;
+            if (charSlot != null)
+            {
+                charSlot.IsTaken = false;
+                CurrentAnswerChars.Remove(charSlot);
+                clickedSlot.CharSlot = null;
+                OnPropertyChanged(nameof(CurrentAnswer));
+            }
         }
 
         public bool ConfirmAnswer()
@@ -480,6 +566,13 @@ namespace VuaTiengViet.ViewModels
                 slot.IsTaken = false;
             }
             CurrentAnswerChars.Clear();
+            
+            // Clear all answer slots
+            foreach (var answerSlot in AnswerSlots)
+            {
+                answerSlot.CharSlot = null;
+            }
+            
             OnPropertyChanged(nameof(CurrentAnswer));
         }
 

@@ -486,8 +486,8 @@
                             <Border Grid.Row="0" Style="{StaticResource Card}" Margin="0,0,0,16" Padding="20" MinHeight="110">
                                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
                                     <TextBlock Text="Đáp án:" FontSize="20" FontWeight="SemiBold" Margin="0,0,12,0" VerticalAlignment="Center"/>
-                                    <!-- Larger answer area by default; wrap to next line if needed -->
-                                    <ItemsControl ItemsSource="{Binding CurrentAnswerChars}" HorizontalAlignment="Left">
+                                    <!-- Display answer slots as placeholders with click to remove last character -->
+                                    <ItemsControl ItemsSource="{Binding AnswerSlots}" HorizontalAlignment="Left">
                                         <ItemsControl.ItemsPanel>
                                             <ItemsPanelTemplate>
                                                 <WrapPanel Orientation="Horizontal"/>
@@ -495,7 +495,28 @@
                                         </ItemsControl.ItemsPanel>
                                         <ItemsControl.ItemTemplate>
                                             <DataTemplate>
-                                                <Button Content="{Binding Value}" Style="{StaticResource CharCell}" Command="{Binding DataContext.RemoveCharacterCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}" CommandParameter="{Binding}"/>
+                                                <Button Width="50" Height="60" Margin="4" 
+                                                        Command="{Binding DataContext.RemoveLastCharacterCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}" 
+                                                        CommandParameter="{Binding}">
+                                                    <Button.Template>
+                                                        <ControlTemplate TargetType="Button">
+                                                            <Border Background="White" BorderBrush="#8B5CF6" BorderThickness="3" CornerRadius="8" Cursor="Hand">
+                                                                <Border.Style>
+                                                                    <Style TargetType="Border">
+                                                                        <Style.Triggers>
+                                                                            <Trigger Property="IsMouseOver" Value="True">
+                                                                                <Setter Property="Background" Value="#F3F4F6"/>
+                                                                                <Setter Property="BorderBrush" Value="#7C3AED"/>
+                                                                            </Trigger>
+                                                                        </Style.Triggers>
+                                                                    </Style>
+                                                                </Border.Style>
+                                                                <TextBlock Text="{Binding DisplayValue}" FontSize="28" FontWeight="Bold" Foreground="#1F2937" 
+                                                                          HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                                            </Border>
+                                                        </ControlTemplate>
+                                                    </Button.Template>
+                                                </Button>
                                             </DataTemplate>
                                         </ItemsControl.ItemTemplate>
                                     </ItemsControl>
