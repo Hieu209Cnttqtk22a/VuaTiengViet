@@ -55,13 +55,10 @@
             <GradientStop Color="#60A5FA" Offset="1"/>
         </LinearGradientBrush>
 
-        <!-- Sort: điểm cao ↓ rồi tên ↑ (tự động, user KHÔNG đổi được) -->
+        <!-- Sort: đã sort trong ViewModel dựa vào mức độ được chọn -->
         <CollectionViewSource x:Key="LeaderBoardView"
                               Source="{Binding LeaderBoardItems}">
-            <CollectionViewSource.SortDescriptions>
-                <scm:SortDescription PropertyName="HighestScore" Direction="Descending"/>
-                <scm:SortDescription PropertyName="Username"     Direction="Ascending"/>
-            </CollectionViewSource.SortDescriptions>
+            <!-- Không cần SortDescriptions vì ViewModel đã sort -->
         </CollectionViewSource>
 
         <!-- No special row style: keep default alternating rows -->
@@ -132,7 +129,43 @@
             </Grid>
             <TextBlock Text="BẢNG XẾP HẠNG" FontSize="60" FontWeight="Bold" Foreground="White" TextAlignment="Center"/>
             <TextBlock Text="VUA TIẾNG VIỆT" FontSize="36" FontWeight="SemiBold" Foreground="#A3E635" TextAlignment="Center"/>
-            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4,0,0">
+            
+            <!-- Difficulty selector -->
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+                <TextBlock Text="Mức độ:" 
+                           Foreground="White" 
+                           FontSize="22" 
+                           FontWeight="SemiBold" 
+                           VerticalAlignment="Center" 
+                           Margin="0,0,16,0"/>
+                <ComboBox x:Name="CbDifficulty" 
+                          SelectedItem="{Binding SelectedDifficulty, Mode=TwoWay}"
+                          FontSize="20"
+                          MinWidth="180"
+                          Height="48"
+                          Padding="16,10"
+                          Background="White"
+                          Foreground="Black"
+                          BorderBrush="#8B5CF6"
+                          BorderThickness="2"
+                          FontWeight="SemiBold"
+                          VerticalContentAlignment="Center">
+                    <ComboBox.ItemContainerStyle>
+                        <Style TargetType="ComboBoxItem">
+                            <Setter Property="Foreground" Value="Black"/>
+                            <Setter Property="FontSize" Value="18"/>
+                            <Setter Property="Padding" Value="12,8"/>
+                            <Setter Property="FontWeight" Value="Medium"/>
+                        </Style>
+                    </ComboBox.ItemContainerStyle>
+                    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib">Tất cả</sys:String>
+                    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib">Dễ</sys:String>
+                    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib">Trung Bình</sys:String>
+                    <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib">Khó</sys:String>
+                </ComboBox>
+            </StackPanel>
+            
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,8,0,0">
                 <TextBlock Text="👥" Margin="0,0,8,0" Foreground="#FFFFFF" FontSize="22"/>
                 <TextBlock Text="{Binding PlayerCount, StringFormat={}{0} người chơi}" Foreground="#FFFFFF" FontSize="22"/>
             </StackPanel>
@@ -299,7 +332,7 @@
 
                     <!-- Số điểm (chỉ hiển thị) -->
                     <DataGridTextColumn Header="Số điểm" Width="140"
-                                        Binding="{Binding HighestScore}"
+                                        Binding="{Binding DisplayScore}"
                                         ElementStyle="{StaticResource CellCenter}"
                                         HeaderStyle="{StaticResource HeaderCenter}"/>
                 </DataGrid.Columns>

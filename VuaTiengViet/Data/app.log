@@ -570,3 +570,263 @@
 [2025-10-04T19:58:10.6764168+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
 [2025-10-04T19:58:10.6769454+07:00] INFO: RefreshPlayerFromStoreAsync end
 [2025-10-04T19:58:11.9649759+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-10-04T20:04:08.2698605+07:00] INFO: LoginWindow ctor
+[2025-10-04T20:04:11.5322168+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-10-04T20:04:11.5333352+07:00] INFO: UserMenuWindow ctor start
+[2025-10-04T20:04:11.5611484+07:00] INFO: InitializeComponent completed
+[2025-10-04T20:04:11.5635915+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-10-04T20:04:11.5640872+07:00] INFO: UserMenuWindow ctor end
+[2025-10-04T20:04:11.5646895+07:00] INFO: PlayerDataStore created (background)
+[2025-10-04T20:04:11.5883956+07:00] INFO: Showing UserMenuWindow
+[2025-10-04T20:04:11.6287264+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:04:11.6309995+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:04:11.6524231+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:04:11.6528826+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:04:13.0900674+07:00] INFO: Play requested
+[2025-10-04T20:04:13.1015316+07:00] INFO: Creating Vong1 window...
+[2025-10-04T20:04:13.1043533+07:00] INFO: Vong1ViewModel ctor start
+[2025-10-04T20:04:13.1062525+07:00] INFO: V1 difficulty selected: Trung Bình
+[2025-10-04T20:04:13.1259883+07:00] INFO: V1 data loaded: easy=99 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_easy.json), normal=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_normal.json), hard=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_hard.json)
+[2025-10-04T20:04:13.1281025+07:00] INFO: V1 merged pool: 290 unique
+[2025-10-04T20:04:13.1315831+07:00] INFO: V1 round built: 25 questions (dist total=25, e=15, n=8, h=2)
+[2025-10-04T20:04:13.1328432+07:00] INFO: V1 StartGame(resample=False)
+[2025-10-04T20:04:13.1349616+07:00] INFO: V1 NextQuestion called from StartGame
+[2025-10-04T20:04:13.1353227+07:00] INFO: V1 StartGame invoked
+[2025-10-04T20:04:13.1364196+07:00] INFO: Vong1 InitializeComponent start
+[2025-10-04T20:04:13.1538365+07:00] INFO: Vong1 InitializeComponent done
+[2025-10-04T20:04:13.1545425+07:00] INFO: Vong1 DataContext set
+[2025-10-04T20:04:13.1551171+07:00] INFO: Vong1 window created. Showing dialog...
+[2025-10-04T20:04:24.7264244+07:00] INFO: V1: launching Vong2 after end-round popup
+[2025-10-04T20:04:24.7424660+07:00] INFO: V1: showing Vong2 non-modally and waiting for it to render before closing V1
+[2025-10-04T20:04:24.8215290+07:00] INFO: Vong1 closed. ReturnToMenu=False, LaunchedVong2=True
+[2025-10-04T20:28:41.9096934+07:00] INFO: LoginWindow ctor
+[2025-10-04T20:28:50.0417653+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-10-04T20:28:50.0426100+07:00] INFO: UserMenuWindow ctor start
+[2025-10-04T20:28:50.0738021+07:00] INFO: InitializeComponent completed
+[2025-10-04T20:28:50.0760244+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-10-04T20:28:50.0763906+07:00] INFO: UserMenuWindow ctor end
+[2025-10-04T20:28:50.0771206+07:00] INFO: PlayerDataStore created (background)
+[2025-10-04T20:28:50.0944115+07:00] INFO: Showing UserMenuWindow
+[2025-10-04T20:28:50.1514886+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:28:50.1532971+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:28:50.1737256+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:28:50.1741208+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:28:51.1283365+07:00] INFO: Open LeaderBoard requested
+[2025-10-04T20:28:59.1929143+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:28:59.1936454+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:28:59.2435837+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:28:59.2455428+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:28:59.2459536+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:28:59.2464325+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:28:59.2466981+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:29:00.0786865+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-10-04T20:30:31.1625920+07:00] INFO: LoginWindow ctor
+[2025-10-04T20:30:39.1025206+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-10-04T20:30:39.1035059+07:00] INFO: UserMenuWindow ctor start
+[2025-10-04T20:30:39.1445836+07:00] INFO: InitializeComponent completed
+[2025-10-04T20:30:39.1484057+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-10-04T20:30:39.1492119+07:00] INFO: UserMenuWindow ctor end
+[2025-10-04T20:30:39.1501485+07:00] INFO: PlayerDataStore created (background)
+[2025-10-04T20:30:39.1825883+07:00] INFO: Showing UserMenuWindow
+[2025-10-04T20:30:39.2663755+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:30:39.2684348+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:30:39.2930673+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:30:39.2941407+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:30:40.2955808+07:00] INFO: Open LeaderBoard requested
+[2025-10-04T20:31:24.6178280+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:31:24.6204331+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:31:24.6364463+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:31:24.6426861+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:31:24.6434550+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:31:24.6440410+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:31:24.6443663+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:31:25.5904679+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-10-04T20:32:35.9362852+07:00] INFO: LoginWindow ctor
+[2025-10-04T20:32:41.4632975+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-10-04T20:32:41.4642556+07:00] INFO: UserMenuWindow ctor start
+[2025-10-04T20:32:41.5008388+07:00] INFO: InitializeComponent completed
+[2025-10-04T20:32:41.5037668+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-10-04T20:32:41.5043539+07:00] INFO: UserMenuWindow ctor end
+[2025-10-04T20:32:41.5057754+07:00] INFO: PlayerDataStore created (background)
+[2025-10-04T20:32:41.5240917+07:00] INFO: Showing UserMenuWindow
+[2025-10-04T20:32:41.5871972+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:32:41.5898421+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:32:41.6435419+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:32:41.6441596+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:32:42.3846552+07:00] INFO: Open LeaderBoard requested
+[2025-10-04T20:32:47.7382067+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:32:47.7393456+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:32:47.8050622+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:32:47.8118022+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:32:47.8124508+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:32:47.8147535+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:32:47.8157330+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:32:48.5620832+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-10-04T20:33:46.6761327+07:00] INFO: LoginWindow ctor
+[2025-10-04T20:34:55.2058132+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-10-04T20:34:55.2067274+07:00] INFO: UserMenuWindow ctor start
+[2025-10-04T20:34:55.2312869+07:00] INFO: InitializeComponent completed
+[2025-10-04T20:34:55.2331032+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-10-04T20:34:55.2336048+07:00] INFO: UserMenuWindow ctor end
+[2025-10-04T20:34:55.2342491+07:00] INFO: PlayerDataStore created (background)
+[2025-10-04T20:34:55.2516302+07:00] INFO: Showing UserMenuWindow
+[2025-10-04T20:34:55.3077197+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:34:55.3102670+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:34:55.3442478+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:34:55.3448650+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:34:55.8679078+07:00] INFO: Open LeaderBoard requested
+[2025-10-04T20:34:59.9790448+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:34:59.9795667+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:35:00.0244755+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:35:00.0270080+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:35:00.0279539+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:35:00.0285489+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:35:00.0291503+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:35:00.7541063+07:00] INFO: Play requested
+[2025-10-04T20:35:00.7768816+07:00] INFO: Creating Vong1 window...
+[2025-10-04T20:35:00.7798922+07:00] INFO: Vong1ViewModel ctor start
+[2025-10-04T20:35:00.7811811+07:00] INFO: V1 difficulty selected: Trung Bình
+[2025-10-04T20:35:00.8015441+07:00] INFO: V1 data loaded: easy=99 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_easy.json), normal=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_normal.json), hard=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_hard.json)
+[2025-10-04T20:35:00.8038486+07:00] INFO: V1 merged pool: 290 unique
+[2025-10-04T20:35:00.8059719+07:00] INFO: V1 round built: 25 questions (dist total=25, e=15, n=8, h=2)
+[2025-10-04T20:35:00.8069251+07:00] INFO: V1 StartGame(resample=False)
+[2025-10-04T20:35:00.8085710+07:00] INFO: V1 NextQuestion called from StartGame
+[2025-10-04T20:35:00.8089383+07:00] INFO: V1 StartGame invoked
+[2025-10-04T20:35:00.8099664+07:00] INFO: Vong1 InitializeComponent start
+[2025-10-04T20:35:00.8237696+07:00] INFO: Vong1 InitializeComponent done
+[2025-10-04T20:35:00.8243063+07:00] INFO: Vong1 DataContext set
+[2025-10-04T20:35:00.8248414+07:00] INFO: Vong1 window created. Showing dialog...
+[2025-10-04T20:35:19.8946083+07:00] INFO: V1: launching Vong2 after end-round popup
+[2025-10-04T20:35:19.9101925+07:00] INFO: V1: showing Vong2 non-modally and waiting for it to render before closing V1
+[2025-10-04T20:35:19.9923186+07:00] INFO: Vong1 closed. ReturnToMenu=False, LaunchedVong2=True
+[2025-10-04T20:36:01.6913779+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:36:01.6919497+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:36:01.7049856+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:36:01.7057989+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:36:03.5905553+07:00] INFO: Open LeaderBoard requested
+[2025-10-04T20:36:11.5192207+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:36:11.5199869+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:36:11.5492770+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:36:11.5523772+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:36:11.5528565+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:36:11.5535957+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:36:11.5540640+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:36:12.5060163+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-10-04T20:40:04.6178275+07:00] INFO: LoginWindow ctor
+[2025-10-04T20:40:16.8916491+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-10-04T20:40:16.8923930+07:00] INFO: UserMenuWindow ctor start
+[2025-10-04T20:40:16.9177163+07:00] INFO: InitializeComponent completed
+[2025-10-04T20:40:16.9196408+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-10-04T20:40:16.9200825+07:00] INFO: UserMenuWindow ctor end
+[2025-10-04T20:40:16.9209551+07:00] INFO: PlayerDataStore created (background)
+[2025-10-04T20:40:16.9372548+07:00] INFO: Showing UserMenuWindow
+[2025-10-04T20:40:16.9725643+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:40:16.9741403+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:40:17.0012341+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:40:17.0016177+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:40:19.7215707+07:00] INFO: Play requested
+[2025-10-04T20:40:19.7364428+07:00] INFO: Creating Vong1 window...
+[2025-10-04T20:40:19.7391911+07:00] INFO: Vong1ViewModel ctor start
+[2025-10-04T20:40:19.7408869+07:00] INFO: V1 difficulty selected: Trung Bình
+[2025-10-04T20:40:19.7587914+07:00] INFO: V1 data loaded: easy=99 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_easy.json), normal=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_normal.json), hard=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_hard.json)
+[2025-10-04T20:40:19.7615255+07:00] INFO: V1 merged pool: 290 unique
+[2025-10-04T20:40:19.7640548+07:00] INFO: V1 round built: 25 questions (dist total=25, e=15, n=8, h=2)
+[2025-10-04T20:40:19.7646291+07:00] INFO: V1 StartGame(resample=False)
+[2025-10-04T20:40:19.7661633+07:00] INFO: V1 NextQuestion called from StartGame
+[2025-10-04T20:40:19.7664481+07:00] INFO: V1 StartGame invoked
+[2025-10-04T20:40:19.7672937+07:00] INFO: Vong1 InitializeComponent start
+[2025-10-04T20:40:19.7758513+07:00] INFO: Vong1 InitializeComponent done
+[2025-10-04T20:40:19.7764501+07:00] INFO: Vong1 DataContext set
+[2025-10-04T20:40:19.7770179+07:00] INFO: Vong1 window created. Showing dialog...
+[2025-10-04T20:40:24.5165548+07:00] INFO: Vong1 closed. ReturnToMenu=True, LaunchedVong2=False
+[2025-10-04T20:40:24.5243616+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:40:24.5247605+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:40:24.5363830+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:40:24.5384091+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:40:24.5387780+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:40:24.5391315+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:40:24.5393617+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:40:25.9561983+07:00] INFO: Logout requested
+[2025-10-04T20:40:25.9665385+07:00] INFO: UserMenuWindow closed. WasLogout=True
+[2025-10-04T20:40:35.7791772+07:00] INFO: Login succeeded for svqlox1192@gmail.com
+[2025-10-04T20:40:35.7795488+07:00] INFO: UserMenuWindow ctor start
+[2025-10-04T20:40:35.7877291+07:00] INFO: InitializeComponent completed
+[2025-10-04T20:40:35.7885871+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-10-04T20:40:35.7888939+07:00] INFO: UserMenuWindow ctor end
+[2025-10-04T20:40:35.7895898+07:00] INFO: PlayerDataStore created (background)
+[2025-10-04T20:40:35.8012676+07:00] INFO: Showing UserMenuWindow
+[2025-10-04T20:40:35.8343381+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:40:35.8347192+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:40:35.8454914+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for svqlox1192@gmail.com
+[2025-10-04T20:40:35.8458660+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:40:37.3520192+07:00] INFO: Open LeaderBoard requested
+[2025-10-04T20:40:42.5514247+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:40:42.5519343+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:40:42.5782191+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:40:42.5804312+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for svqlox1192@gmail.com
+[2025-10-04T20:40:42.5810349+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:40:42.5820484+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for svqlox1192@gmail.com
+[2025-10-04T20:40:42.5826782+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:40:43.0978972+07:00] INFO: Play requested
+[2025-10-04T20:40:43.1200660+07:00] INFO: Creating Vong1 window...
+[2025-10-04T20:40:43.1218923+07:00] INFO: Vong1ViewModel ctor start
+[2025-10-04T20:40:43.1226084+07:00] INFO: V1 difficulty selected: Trung Bình
+[2025-10-04T20:40:43.1300039+07:00] INFO: V1 data loaded: easy=99 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_easy.json), normal=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_normal.json), hard=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_hard.json)
+[2025-10-04T20:40:43.1308170+07:00] INFO: V1 merged pool: 290 unique
+[2025-10-04T20:40:43.1316861+07:00] INFO: V1 round built: 25 questions (dist total=25, e=15, n=8, h=2)
+[2025-10-04T20:40:43.1324101+07:00] INFO: V1 StartGame(resample=False)
+[2025-10-04T20:40:43.1331067+07:00] INFO: V1 NextQuestion called from StartGame
+[2025-10-04T20:40:43.1335210+07:00] INFO: V1 StartGame invoked
+[2025-10-04T20:40:43.1338960+07:00] INFO: Vong1 InitializeComponent start
+[2025-10-04T20:40:43.1464045+07:00] INFO: Vong1 InitializeComponent done
+[2025-10-04T20:40:43.1470843+07:00] INFO: Vong1 DataContext set
+[2025-10-04T20:40:43.1475378+07:00] INFO: Vong1 window created. Showing dialog...
+[2025-10-04T20:44:13.3414403+07:00] INFO: V1: launching Vong2 after end-round popup
+[2025-10-04T20:44:13.3575358+07:00] INFO: V1: showing Vong2 non-modally and waiting for it to render before closing V1
+[2025-10-04T20:44:13.4770286+07:00] INFO: Vong1 closed. ReturnToMenu=False, LaunchedVong2=True
+[2025-10-04T20:46:28.0365386+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:46:28.0370034+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:46:28.0489669+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for svqlox1192@gmail.com
+[2025-10-04T20:46:28.0497290+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:46:29.0160809+07:00] INFO: Open LeaderBoard requested
+[2025-10-04T20:47:47.1898232+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:47:47.1904200+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:47:47.2225533+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:47:47.2249163+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for svqlox1192@gmail.com
+[2025-10-04T20:47:47.2256901+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:47:47.2264897+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=1 for svqlox1192@gmail.com
+[2025-10-04T20:47:47.2269275+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:47:47.5827005+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-10-04T20:50:28.9117589+07:00] INFO: LoginWindow ctor
+[2025-10-04T20:50:57.6202133+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-10-04T20:50:57.6209677+07:00] INFO: UserMenuWindow ctor start
+[2025-10-04T20:50:57.6482353+07:00] INFO: InitializeComponent completed
+[2025-10-04T20:50:57.6504292+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-10-04T20:50:57.6508328+07:00] INFO: UserMenuWindow ctor end
+[2025-10-04T20:50:57.6516664+07:00] INFO: PlayerDataStore created (background)
+[2025-10-04T20:50:57.6724185+07:00] INFO: Showing UserMenuWindow
+[2025-10-04T20:50:57.7087989+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:50:57.7107984+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:50:57.7274928+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:50:57.7280479+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:50:59.1965316+07:00] INFO: UserMenuWindow Activated
+[2025-10-04T20:50:59.1970322+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-04T20:50:59.2017386+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-04T20:50:59.2023042+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-04T20:50:59.8680708+07:00] INFO: Play requested
+[2025-10-04T20:50:59.8893042+07:00] INFO: Creating Vong1 window...
+[2025-10-04T20:50:59.8928928+07:00] INFO: Vong1ViewModel ctor start
+[2025-10-04T20:50:59.8942070+07:00] INFO: V1 difficulty selected: Trung Bình
+[2025-10-04T20:50:59.9080975+07:00] INFO: V1 data loaded: easy=99 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_easy.json), normal=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_normal.json), hard=100 (C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_hard.json)
+[2025-10-04T20:50:59.9101815+07:00] INFO: V1 merged pool: 290 unique
+[2025-10-04T20:50:59.9121428+07:00] INFO: V1 round built: 25 questions (dist total=25, e=15, n=8, h=2)
+[2025-10-04T20:50:59.9127054+07:00] INFO: V1 StartGame(resample=False)
+[2025-10-04T20:50:59.9144005+07:00] INFO: V1 NextQuestion called from StartGame
+[2025-10-04T20:50:59.9149458+07:00] INFO: V1 StartGame invoked
+[2025-10-04T20:50:59.9161156+07:00] INFO: Vong1 InitializeComponent start
+[2025-10-04T20:50:59.9286103+07:00] INFO: Vong1 InitializeComponent done
+[2025-10-04T20:50:59.9292437+07:00] INFO: Vong1 DataContext set
+[2025-10-04T20:50:59.9299600+07:00] INFO: Vong1 window created. Showing dialog...
+[2025-10-04T20:51:12.0592577+07:00] INFO: V1: launching Vong2 after end-round popup
+[2025-10-04T20:51:12.0769070+07:00] INFO: V1: showing Vong2 non-modally and waiting for it to render before closing V1
+[2025-10-04T20:51:12.1469649+07:00] INFO: Vong1 closed. ReturnToMenu=False, LaunchedVong2=True

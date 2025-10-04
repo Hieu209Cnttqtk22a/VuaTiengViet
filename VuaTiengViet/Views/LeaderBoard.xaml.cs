@@ -15,6 +15,9 @@ namespace VuaTiengViet.Views
             {
                 InitializeComponent();
                 DataContext = new LeaderBoardViewModel();
+                
+                // Set default selection
+                CbDifficulty.SelectedIndex = 0; // Select "Tất cả" by default
             }
             catch (Exception ex)
             {

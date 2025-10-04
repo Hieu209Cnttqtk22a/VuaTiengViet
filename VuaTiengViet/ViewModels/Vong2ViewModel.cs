@@ -409,6 +409,9 @@ namespace VuaTiengViet.ViewModels
 
         public bool ConfirmAnswer()
         {
+            // Dừng timer ngay khi trả lời
+            _timer.Stop();
+            
             // Check if correct
             var answer = new string(CurrentAnswerChars.Select(s => s.Value).ToArray());
             var correct = _currentQuestion?.Answer ?? "";
@@ -430,8 +433,26 @@ namespace VuaTiengViet.ViewModels
                 if (_player != null && Score > _player.HighestScore)
                 {
                     _player.HighestScore = Score;
+                }
+                
+                // Cập nhật điểm theo mức độ
+                if (_player != null)
+                {
+                    if (SelectedDifficulty == "Dễ" && Score > _player.HighestScoreEasy)
+                    {
+                        _player.HighestScoreEasy = Score;
+                    }
+                    else if (SelectedDifficulty == "Trung Bình" && Score > _player.HighestScoreNormal)
+                    {
+                        _player.HighestScoreNormal = Score;
+                    }
+                    else if (SelectedDifficulty == "Khó" && Score > _player.HighestScoreHard)
+                    {
+                        _player.HighestScoreHard = Score;
+                    }
                     SavePlayer();
                 }
+                
                 OnPropertyChanged(nameof(Score));
                 OnPropertyChanged(nameof(ScoreText));
             }
@@ -653,8 +674,26 @@ namespace VuaTiengViet.ViewModels
             if (_player != null && Score > _player.HighestScore)
             {
                 _player.HighestScore = Score;
+            }
+            
+            // Cập nhật điểm theo mức độ
+            if (_player != null)
+            {
+                if (SelectedDifficulty == "Dễ" && Score > _player.HighestScoreEasy)
+                {
+                    _player.HighestScoreEasy = Score;
+                }
+                else if (SelectedDifficulty == "Trung Bình" && Score > _player.HighestScoreNormal)
+                {
+                    _player.HighestScoreNormal = Score;
+                }
+                else if (SelectedDifficulty == "Khó" && Score > _player.HighestScoreHard)
+                {
+                    _player.HighestScoreHard = Score;
+                }
                 SavePlayer();
             }
+            
             OnGameEnded?.Invoke();
         }
 

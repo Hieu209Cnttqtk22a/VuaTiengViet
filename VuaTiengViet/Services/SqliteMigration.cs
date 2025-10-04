@@ -55,11 +55,36 @@ CREATE TABLE IF NOT EXISTS PlayerData (
     Username TEXT,
     Coins INTEGER,
     HighestScore INTEGER,
+    HighestScoreEasy INTEGER DEFAULT 0,
+    HighestScoreNormal INTEGER DEFAULT 0,
+    HighestScoreHard INTEGER DEFAULT 0,
     CreatedUtc TEXT,
     UpdatedUtc TEXT
 );
 ";
             cmd.ExecuteNonQuery();
+
+            // Add new columns if they don't exist (for existing databases)
+            try
+            {
+                cmd.CommandText = "ALTER TABLE PlayerData ADD COLUMN HighestScoreEasy INTEGER DEFAULT 0";
+                cmd.ExecuteNonQuery();
+            }
+            catch { /* Column already exists */ }
+
+            try
+            {
+                cmd.CommandText = "ALTER TABLE PlayerData ADD COLUMN HighestScoreNormal INTEGER DEFAULT 0";
+                cmd.ExecuteNonQuery();
+            }
+            catch { /* Column already exists */ }
+
+            try
+            {
+                cmd.CommandText = "ALTER TABLE PlayerData ADD COLUMN HighestScoreHard INTEGER DEFAULT 0";
+                cmd.ExecuteNonQuery();
+            }
+            catch { /* Column already exists */ }
 
             // Initialize default admin account only if database is newly created
             // This is for first-time setup, not unauthorized access

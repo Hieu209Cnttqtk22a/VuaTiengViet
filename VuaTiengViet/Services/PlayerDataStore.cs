@@ -47,7 +47,7 @@ namespace VuaTiengViet.Services
                 using var conn = new SqliteConnection($"Data Source={db}");
                 conn.Open();
                 using var cmd = conn.CreateCommand();
-                cmd.CommandText = "SELECT Email,Username,Coins,HighestScore,CreatedUtc,UpdatedUtc FROM PlayerData";
+                cmd.CommandText = "SELECT Email,Username,Coins,HighestScore,HighestScoreEasy,HighestScoreNormal,HighestScoreHard,CreatedUtc,UpdatedUtc FROM PlayerData";
                 using var rdr = cmd.ExecuteReader();
                 while (rdr.Read())
                 {
@@ -57,8 +57,11 @@ namespace VuaTiengViet.Services
                         Username = rdr.IsDBNull(1) ? "" : rdr.GetString(1),
                         Coins = rdr.IsDBNull(2) ? 0 : rdr.GetInt32(2),
                         HighestScore = rdr.IsDBNull(3) ? 0 : rdr.GetInt32(3),
-                        CreatedUtc = rdr.IsDBNull(4) ? DateTime.MinValue : DateTime.Parse(rdr.GetString(4)),
-                        UpdatedUtc = rdr.IsDBNull(5) ? DateTime.MinValue : DateTime.Parse(rdr.GetString(5))
+                        HighestScoreEasy = rdr.IsDBNull(4) ? 0 : rdr.GetInt32(4),
+                        HighestScoreNormal = rdr.IsDBNull(5) ? 0 : rdr.GetInt32(5),
+                        HighestScoreHard = rdr.IsDBNull(6) ? 0 : rdr.GetInt32(6),
+                        CreatedUtc = rdr.IsDBNull(7) ? DateTime.MinValue : DateTime.Parse(rdr.GetString(7)),
+                        UpdatedUtc = rdr.IsDBNull(8) ? DateTime.MinValue : DateTime.Parse(rdr.GetString(8))
                     });
                 }
                 return outList;
@@ -78,11 +81,14 @@ namespace VuaTiengViet.Services
             cmd.CommandText = "DELETE FROM PlayerData";
             cmd.ExecuteNonQuery();
 
-            cmd.CommandText = "INSERT INTO PlayerData (Email,Username,Coins,HighestScore,CreatedUtc,UpdatedUtc) VALUES ($e,$u,$c,$h,$cu,$uu)";
+            cmd.CommandText = "INSERT INTO PlayerData (Email,Username,Coins,HighestScore,HighestScoreEasy,HighestScoreNormal,HighestScoreHard,CreatedUtc,UpdatedUtc) VALUES ($e,$u,$c,$h,$he,$hn,$hh,$cu,$uu)";
             var pe = cmd.CreateParameter(); pe.ParameterName = "$e"; cmd.Parameters.Add(pe);
             var pu = cmd.CreateParameter(); pu.ParameterName = "$u"; cmd.Parameters.Add(pu);
             var pc = cmd.CreateParameter(); pc.ParameterName = "$c"; cmd.Parameters.Add(pc);
             var ph = cmd.CreateParameter(); ph.ParameterName = "$h"; cmd.Parameters.Add(ph);
+            var phe = cmd.CreateParameter(); phe.ParameterName = "$he"; cmd.Parameters.Add(phe);
+            var phn = cmd.CreateParameter(); phn.ParameterName = "$hn"; cmd.Parameters.Add(phn);
+            var phh = cmd.CreateParameter(); phh.ParameterName = "$hh"; cmd.Parameters.Add(phh);
             var pcu = cmd.CreateParameter(); pcu.ParameterName = "$cu"; cmd.Parameters.Add(pcu);
             var puu = cmd.CreateParameter(); puu.ParameterName = "$uu"; cmd.Parameters.Add(puu);
 
@@ -92,6 +98,9 @@ namespace VuaTiengViet.Services
                 pu.Value = p.Username ?? "";
                 pc.Value = p.Coins;
                 ph.Value = p.HighestScore;
+                phe.Value = p.HighestScoreEasy;
+                phn.Value = p.HighestScoreNormal;
+                phh.Value = p.HighestScoreHard;
                 pcu.Value = p.CreatedUtc.ToString("o");
                 puu.Value = p.UpdatedUtc.ToString("o");
                 cmd.ExecuteNonQuery();
@@ -128,6 +137,9 @@ namespace VuaTiengViet.Services
                 Username = (username ?? "").Trim(),
                 Coins = 0,
                 HighestScore = 0,
+                HighestScoreEasy = 0,
+                HighestScoreNormal = 0,
+                HighestScoreHard = 0,
                 CreatedUtc = DateTime.UtcNow,
                 UpdatedUtc = DateTime.UtcNow
             };

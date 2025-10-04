@@ -537,8 +537,23 @@ namespace VuaTiengViet.ViewModels
             if (Score > _player.HighestScore)
             {
                 _player.HighestScore = Score;
-                SavePlayer();
             }
+            
+            // Cập nhật điểm theo mức độ
+            if (SelectedDifficulty == "Dễ" && Score > _player.HighestScoreEasy)
+            {
+                _player.HighestScoreEasy = Score;
+            }
+            else if (SelectedDifficulty == "Trung Bình" && Score > _player.HighestScoreNormal)
+            {
+                _player.HighestScoreNormal = Score;
+            }
+            else if (SelectedDifficulty == "Khó" && Score > _player.HighestScoreHard)
+            {
+                _player.HighestScoreHard = Score;
+            }
+            
+            SavePlayer();
 
             Answered = true;
             CanNext = true;
@@ -856,8 +871,23 @@ namespace VuaTiengViet.ViewModels
             if (Score > _player.HighestScore)
             {
                 _player.HighestScore = Score;
-                SavePlayer();
             }
+            
+            // Cập nhật điểm theo mức độ
+            if (SelectedDifficulty == "Dễ" && Score > _player.HighestScoreEasy)
+            {
+                _player.HighestScoreEasy = Score;
+            }
+            else if (SelectedDifficulty == "Trung Bình" && Score > _player.HighestScoreNormal)
+            {
+                _player.HighestScoreNormal = Score;
+            }
+            else if (SelectedDifficulty == "Khó" && Score > _player.HighestScoreHard)
+            {
+                _player.HighestScoreHard = Score;
+            }
+            
+            SavePlayer();
             OnGameEnded?.Invoke();
         }
 

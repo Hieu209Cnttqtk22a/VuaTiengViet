@@ -1,26 +1,94 @@
 ﻿using System;
 using System.Collections.ObjectModel;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.IO;
 using System.Linq;
+using System.Runtime.CompilerServices;
 using System.Text.Json;
 using VuaTiengViet.DomainModels; // nơi chứa PlayerData
 using VuaTiengViet.Services;
 
 namespace VuaTiengViet.ViewModels
 {
-    public class LeaderBoardViewModel
+    public class LeaderBoardPlayerDisplay
     {
-        public ObservableCollection<PlayerData> LeaderBoardItems { get; }
+        public string Username { get; set; } = "";
+        public string Email { get; set; } = "";
+        public int DisplayScore { get; set; }
+        public int HighestScore { get; set; }
+        public int HighestScoreEasy { get; set; }
+        public int HighestScoreNormal { get; set; }
+        public int HighestScoreHard { get; set; }
+    }
+
+    public class LeaderBoardViewModel : INotifyPropertyChanged
+    {
+        private string _selectedDifficulty = "Tất cả";
+        private List<PlayerData> _allPlayers;
+
+        public ObservableCollection<LeaderBoardPlayerDisplay> LeaderBoardItems { get; }
 
         public int PlayerCount => LeaderBoardItems?.Count ?? 0;
-        public int MaxScore => LeaderBoardItems?.Count > 0 ? LeaderBoardItems.Max(p => p.HighestScore) : 0;
+        public int MaxScore => LeaderBoardItems?.Count > 0 ? LeaderBoardItems.Max(p => p.DisplayScore) : 0;
+
+        public string SelectedDifficulty
+        {
+            get => _selectedDifficulty;
+            set
+            {
+                if (_selectedDifficulty != value)
+                {
+                    _selectedDifficulty = value;
+                    OnPropertyChanged();
+                    RefreshLeaderBoard();
+                    OnPropertyChanged(nameof(MaxScore));
+                    OnPropertyChanged(nameof(PlayerCount));
+                }
+            }
+        }
 
         public LeaderBoardViewModel()
         {
-            var items = LoadPlayerData();
-            // CollectionViewSource in XAML will apply sorting; here keep insertion order
-            LeaderBoardItems = new ObservableCollection<PlayerData>(items);
+            _allPlayers = LoadPlayerData().ToList();
+            LeaderBoardItems = new ObservableCollection<LeaderBoardPlayerDisplay>();
+            RefreshLeaderBoard();
+        }
+
+        private void RefreshLeaderBoard()
+        {
+            LeaderBoardItems.Clear();
+            var sorted = _allPlayers
+                .Select(p => new { Player = p, Score = GetScoreForDifficulty(p, _selectedDifficulty) })
+                .OrderByDescending(x => x.Score)
+                .ThenBy(x => x.Player.Username, StringComparer.OrdinalIgnoreCase)
+                .Select(x => new LeaderBoardPlayerDisplay
+                {
+                    Username = x.Player.Username,
+                    Email = x.Player.Email,
+                    DisplayScore = x.Score,
+                    HighestScore = x.Player.HighestScore,
+                    HighestScoreEasy = x.Player.HighestScoreEasy,
+                    HighestScoreNormal = x.Player.HighestScoreNormal,
+                    HighestScoreHard = x.Player.HighestScoreHard
+                })
+                .ToList();
+
+            foreach (var player in sorted)
+            {
+                LeaderBoardItems.Add(player);
+            }
+        }
+
+        private int GetScoreForDifficulty(PlayerData player, string difficulty)
+        {
+            return difficulty switch
+            {
+                "Dễ" => player.HighestScoreEasy,
+                "Trung Bình" => player.HighestScoreNormal,
+                "Khó" => player.HighestScoreHard,
+                _ => player.HighestScore // Tất cả
+            };
         }
 
         private static IEnumerable<PlayerData> LoadPlayerData()
@@ -96,6 +164,12 @@ namespace VuaTiengViet.ViewModels
                 dir = Directory.GetParent(dir)?.FullName;
             }
             return null;
+        }
+
+        public event PropertyChangedEventHandler? PropertyChanged;
+        protected void OnPropertyChanged([CallerMemberName] string? propertyName = null)
+        {
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
         }
     }
 }

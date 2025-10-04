@@ -323,7 +323,7 @@
                                         <TextBlock Text="Skip" FontSize="18" VerticalAlignment="Center" Foreground="White"/>
                                     </StackPanel>
                                 </Button>
-                                <Button x:Name="BtnSkipTo" Style="{StaticResource SecondaryButton}" Visibility="{Binding IsAdmin, Converter={StaticResource BoolToVis}}" Height="50" Margin="0,0,0,0">
+                                <Button x:Name="BtnSkipTo" Style="{StaticResource SecondaryButton}" IsEnabled="{Binding CanSkip}" Visibility="{Binding IsAdmin, Converter={StaticResource BoolToVis}}" Height="50" Margin="0,0,0,0">
                                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
                                         <!-- Jump icon (white) -->
                                         <Grid Width="18" Height="14" Margin="0,0,8,0" VerticalAlignment="Center">
