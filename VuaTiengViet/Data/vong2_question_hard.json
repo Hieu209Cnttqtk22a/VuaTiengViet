@@ -1,695 +1,502 @@
 [
   {
-    "Q": "G\u1EE3i \u00FD: M\u1EA5t h\u1EBFt ti\u1EC1n c\u1EE7a, kh\u00F4ng c\u00F2n g\u00EC.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/\u1EAE/A/R/Y/\u00C0/G/T/\u1EE6",
-    "Answer": "TR\u1EAENGTAY"
+    "Q": "Gợi ý: Mất hết tiền của, không còn gì.",
+    "Tips": "N/Ắ/A/R/Y/À/G/T/Ủ",
+    "Answer": "TRẮNGTAY"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u0110\u1EBFn th\u1EDDi \u0111i\u1EC3m ch\u00EDn ch\u1EAFn, th\u00EDch h\u1EE3p \u0111\u1EC3 l\u00E0m vi\u1EC7c g\u00EC \u0111\u00F3.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EE6/M/\u00CD/C/\u1ED2/H/U/I/N/\u1EDC",
-    "Answer": "CH\u00CDNMU\u1ED2I"
+    "Q": "Gợi ý: Đến thời điểm chín chắn, thích hợp để làm việc gì đó.",
+    "Tips": "Ủ/M/Í/C/Ồ/H/U/I/N/Ờ",
+    "Answer": "CHÍNMUỒI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: T\u00EDnh to\u00E1n g\u1EA7n \u0111\u00FAng, kh\u00F4ng ch\u00EDnh x\u00E1c tuy\u1EC7t \u0111\u1ED1i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00DA/N/\u01AF/C/H/\u00CD/\u1EDA/\u1EBC/T",
-    "Answer": "\u01AF\u1EDACT\u00CDNH"
+    "Q": "Gợi ý: Tính toán gần đúng, không chính xác tuyệt đối.",
+    "Tips": "Ú/N/Ư/C/H/Í/Ớ/Ẽ/T",
+    "Answer": "ƯỚCTÍNH"
   },
   {
-    "Q": "G\u1EE3i \u00FD: T\u0103ng th\u00EAm s\u1ED1 l\u01B0\u1EE3ng ho\u1EB7c quy m\u00F4 (s\u1EA3n xu\u1EA5t, ch\u0103n nu\u00F4i\u2026).",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "T/\u0110/\u0102/G/I/Y/A/N",
-    "Answer": "T\u0102NGGIA"
+    "Q": "Gợi ý: Tăng thêm số lượng hoặc quy mô (sản xuất, chăn nuôi…).",
+    "Tips": "T/Đ/Ă/G/I/Y/A/N",
+    "Answer": "TĂNGGIA"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Tr\u00F2n m\u1ED9t th\u00E1ng tu\u1ED5i (th\u01B0\u1EDDng n\u00F3i v\u1EC1 tr\u1EBB s\u01A1 sinh).",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "T/N/\u1EA6/Y/G/\u00C1/H/\u0110/I/\u1EF2",
-    "Answer": "\u0110\u1EA6YTH\u00C1NG"
+    "Q": "Gợi ý: Tròn một tháng tuổi (thường nói về trẻ sơ sinh).",
+    "Tips": "T/N/Ầ/Y/G/Á/H/Đ/I/Ỳ",
+    "Answer": "ĐẦYTHÁNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u0102n qu\u00E1 no; d\u00F9ng qu\u00E1 nhi\u1EC1u n\u00EAn ch\u00E1n.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/B/V/T/\u1ED8/H/I/\u1EF0/\u1EE0",
-    "Answer": "B\u1ED8ITH\u1EF0C"
+    "Q": "Gợi ý: Ăn quá no; dùng quá nhiều nên chán.",
+    "Tips": "C/B/V/T/Ộ/H/I/Ự/Ỡ",
+    "Answer": "BỘITHỰC"
   },
   {
-    "Q": "G\u1EE3i \u00FD: C\u00F3 nhi\u1EC1u l\u1EAFm, kh\u00F4ng h\u1EC1 hi\u1EBFm.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "G/H/\u00CC/I/\u1EBE/T/\u1EC0/\u1EF2/U",
-    "Answer": "THI\u1EBEUG\u00CC"
+    "Q": "Gợi ý: Có nhiều lắm, không hề hiếm.",
+    "Tips": "G/H/Ì/I/Ế/T/Ề/Ỳ/U",
+    "Answer": "THIẾUGÌ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Ch\u1EC9 ng\u01B0\u1EDDi th\u00E2n h\u00ECnh m\u1EADp m\u1EA1p, \u0111\u1EA7y \u0111\u1EB7n.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u0168/O/Y/\u00C9/U/A/B/Q/T",
-    "Answer": "B\u00C9OQUAY"
+    "Q": "Gợi ý: Chỉ người thân hình mập mạp, đầy đặn.",
+    "Tips": "Ũ/O/Y/É/U/A/B/Q/T",
+    "Answer": "BÉOQUAY"
   },
   {
-    "Q": "G\u1EE3i \u00FD: M\u1EA5t b\u00ECnh t\u0129nh, lung lay \u00FD ch\u00ED.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/A/\u1ED2/O/G/\u00DA/\u00C9",
-    "Answer": "NAON\u00DANG"
+    "Q": "Gợi ý: Mất bình tĩnh, lung lay ý chí.",
+    "Tips": "N/A/Ồ/O/G/Ú/É",
+    "Answer": "NAONÚNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: S\u1ED1ng sa \u0111\u1ECDa, h\u01B0\u1EDFng l\u1EA1c qu\u00E1 \u0111\u1ED9.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "T/G/N/C/\u1EEE/\u00C1/Y/R",
-    "Answer": "TR\u00C1CT\u00C1NG"
+    "Q": "Gợi ý: Sống sa đọa, hưởng lạc quá độ.",
+    "Tips": "T/G/N/C/Ữ/Á/Y/R",
+    "Answer": "TRÁCTÁNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: B\u01B0\u1EDBng b\u1EC9nh, kh\u00F3 b\u1EA3o.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/G/D/\u1EE8/U/\u1ED8/\u1EA6/\u0110/N",
-    "Answer": "C\u1EE8NG\u0110\u1EA6U"
+    "Q": "Gợi ý: Bướng bỉnh, khó bảo.",
+    "Tips": "C/G/D/Ứ/U/Ộ/Ầ/Đ/N",
+    "Answer": "CỨNGĐẦU"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u0110\u1EE7 \u0111\u1EA7y, kh\u00F4ng thi\u1EBFu th\u1ED1n v\u1EC1 v\u1EADt ch\u1EA5t.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1ECC/T/C/\u00DA/N/S/\u1ECE/G/U",
-    "Answer": "SUNGT\u00DAC"
+    "Q": "Gợi ý: Đủ đầy, không thiếu thốn về vật chất.",
+    "Tips": "Ọ/T/C/Ú/N/S/Ỏ/G/U",
+    "Answer": "SUNGTÚC"
   },
   {
-    "Q": "G\u1EE3i \u00FD: M\u1ED9c m\u1EA1c, th\u1EADt th\u00E0, kh\u00F4ng ki\u1EC3u c\u00E1ch.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/H/T/\u00D4/C/\u1EA4/\u1ED8/\u00C2",
-    "Answer": "CH\u00C2NCH\u1EA4T"
+    "Q": "Gợi ý: Mộc mạc, thật thà, không kiểu cách.",
+    "Tips": "N/H/T/Ô/C/Ấ/Ộ/Â",
+    "Answer": "CHÂNCHẤT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: H\u1EADu du\u1EC7 c\u1EE7a con ch\u00E1u (\u0111\u1EDDi sau).",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "H/U/T/P/\u00C1/C/\u0128/\u1EAE",
-    "Answer": "CH\u00C1UCH\u1EAET"
+    "Q": "Gợi ý: Hậu duệ của con cháu (đời sau).",
+    "Tips": "H/U/T/P/Á/C/Ĩ/Ắ",
+    "Answer": "CHÁUCHẮT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: So b\u00EC, t\u00EDnh to\u00E1n h\u01A1n thua v\u1EE5n v\u1EB7t.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EA0/H/\u1EAA/N/T/\u1ECA/\u1EB0",
-    "Answer": "T\u1ECAN\u1EA0NH"
+    "Q": "Gợi ý: So bì, tính toán hơn thua vụn vặt.",
+    "Tips": "Ạ/H/Ẫ/N/T/Ị/Ằ",
+    "Answer": "TỊNẠNH"
   },
   {
-    "Q": "G\u1EE3i \u00FD: M\u1EDDi m\u1ECDc, n\u00EDu k\u00E9o kh\u00E1ch mua h\u00E0ng m\u1ED9t c\u00E1ch dai d\u1EB3ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "H/\u00C9/\u1ED2/C/O/K/\u1EA2/\u00C8",
-    "Answer": "CH\u00C8OK\u00C9O"
+    "Q": "Gợi ý: Mời mọc, níu kéo khách mua hàng một cách dai dẳng.",
+    "Tips": "H/É/Ồ/C/O/K/Ả/È",
+    "Answer": "CHÈOKÉO"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Gi\u1EEF tr\u1EA1ng th\u00E1i kh\u00F4ng ho\u1EA3ng h\u1ED1t, kh\u00F4ng v\u1ED9i v\u00E0ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "H/\u00CC/M/\u0128/\u1EF8/T/B/N",
-    "Answer": "B\u00CCNHT\u0128NH"
+    "Q": "Gợi ý: Giữ trạng thái không hoảng hốt, không vội vàng.",
+    "Tips": "H/Ì/M/Ĩ/Ỹ/T/B/N",
+    "Answer": "BÌNHTĨNH"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Tho\u1EA3i m\u00E1i, kh\u00F4ng lo l\u1EAFng; kh\u00F4ng v\u1EE5 l\u1EE3i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00D4/T/V/\u1EC8/\u00C2/\u01AF",
-    "Answer": "V\u00D4T\u01AF"
+    "Q": "Gợi ý: Thoải mái, không lo lắng; không vụ lợi.",
+    "Tips": "Ô/T/V/Ỉ/Â/Ư",
+    "Answer": "VÔTƯ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Kh\u00F4ng si\u00EAng n\u0103ng, ng\u1EA1i lao \u0111\u1ED9ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/I/S/\u01AF/\u1EE0/B/\u1EDC/\u1EBE/L/G",
-    "Answer": "L\u01AF\u1EDCIBI\u1EBENG"
+    "Q": "Gợi ý: Không siêng năng, ngại lao động.",
+    "Tips": "N/I/S/Ư/Ỡ/B/Ờ/Ế/L/G",
+    "Answer": "LƯỜIBIẾNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Mu\u1ED1n m\u1ECDi th\u1EE9 ho\u00E0n h\u1EA3o, kh\u00F4ng sai s\u00F3t.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00C0/\u1EA6/C/\u1EAA/N/U/\u1EAE/T/O",
-    "Answer": "C\u1EA6UTO\u00C0N"
+    "Q": "Gợi ý: Muốn mọi thứ hoàn hảo, không sai sót.",
+    "Tips": "À/Ầ/C/Ẫ/N/U/Ắ/T/O",
+    "Answer": "CẦUTOÀN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Kh\u00F3 kh\u0103n, kh\u1EAFt khe \u0111\u1EBFn m\u1EE9c kh\u1ED5 s\u1EDF.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u0110/H/K/\u1EAE/G/T/C/I/\u1EF4/\u1EC6/N",
-    "Answer": "KH\u1EAECNGHI\u1EC6T"
+    "Q": "Gợi ý: Khó khăn, khắt khe đến mức khổ sở.",
+    "Tips": "Đ/H/K/Ắ/G/T/C/I/Ỵ/Ệ/N",
+    "Answer": "KHẮCNGHIỆT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: K\u00EDn, ch\u1EB7t, kh\u00F4ng c\u00F3 khe h\u1EDF; g\u1EAFn b\u00F3.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/H/\u00CD/T/K/\u00C8/\u1EAE/\u01AF",
-    "Answer": "KH\u1EAENKH\u00CDT"
+    "Q": "Gợi ý: Kín, chặt, không có khe hở; gắn bó.",
+    "Tips": "N/H/Í/T/K/È/Ắ/Ư",
+    "Answer": "KHẮNKHÍT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Ng\u01B0\u1EDDi th\u01B0\u1EDDng xuy\u00EAn mua h\u00E0ng ho\u1EB7c lui t\u1EDBi.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "Q/U/N/E/C/\u1EBE/H/\u00C1/K/\u1EB4",
-    "Answer": "KH\u00C1CHQUEN"
+    "Q": "Gợi ý: Người thường xuyên mua hàng hoặc lui tới.",
+    "Tips": "Q/U/N/E/C/Ế/H/Á/K/Ẵ",
+    "Answer": "KHÁCHQUEN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Ng\u01B0\u1EDDi l\u1EA7n \u0111\u1EA7u ho\u1EB7c kh\u00F4ng quen bi\u1EBFt.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "L/\u1EBA/\u00C1/\u1EB8/C/\u1EA0/K/H",
-    "Answer": "KH\u00C1CHL\u1EA0"
+    "Q": "Gợi ý: Người lần đầu hoặc không quen biết.",
+    "Tips": "L/Ẻ/Á/Ẹ/C/Ạ/K/H",
+    "Answer": "KHÁCHLẠ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: N\u00F3i \u0111i\u1EC1u kh\u00F4ng \u0111\u00FAng s\u1EF1 th\u1EADt.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00CD/\u00D3/\u1ED0/\u1EBE/D/I/N",
-    "Answer": "N\u00D3ID\u1ED0I"
+    "Q": "Gợi ý: Nói điều không đúng sự thật.",
+    "Tips": "Í/Ó/Ố/Ế/D/I/N",
+    "Answer": "NÓIDỐI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: N\u00F3i kho\u00E1c, ph\u00F3ng \u0111\u1EA1i s\u1EF1 th\u1EADt.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "I/\u00C9/P/N/H/O/\u00D3/T/\u1EA8",
-    "Answer": "N\u00D3IPH\u00C9T"
+    "Q": "Gợi ý: Nói khoác, phóng đại sự thật.",
+    "Tips": "I/É/P/N/H/O/Ó/T/Ẩ",
+    "Answer": "NÓIPHÉT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Th\u1ED5 l\u1ED9 h\u1EBFt t\u00E2m t\u01B0, t\u00ECnh c\u1EA3m.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00D4/C/G/\u1ED0/N/\u00D2/\u1EA4/D/L",
-    "Answer": "D\u1ED0CL\u00D2NG"
+    "Q": "Gợi ý: Thổ lộ hết tâm tư, tình cảm.",
+    "Tips": "Ô/C/G/Ố/N/Ò/Ấ/D/L",
+    "Answer": "DỐCLÒNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Huy \u0111\u1ED9ng to\u00E0n b\u1ED9 n\u0103ng l\u1EF1c \u0111\u1EC3 l\u00E0m vi\u1EC7c g\u00EC.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EB8/\u1ED0/D/C/X/S/\u1EE8",
-    "Answer": "D\u1ED0CS\u1EE8C"
+    "Q": "Gợi ý: Huy động toàn bộ năng lực để làm việc gì.",
+    "Tips": "Ẹ/Ố/D/C/X/S/Ứ",
+    "Answer": "DỐCSỨC"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Th\u00E1i \u0111\u1ED9 l\u1EA1nh nh\u1EA1t, kh\u00F4ng quan t\u00E2m.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EEE/N/H/\u1EDC/\u1EF0/G/\u1ED8",
-    "Answer": "H\u1EDCH\u1EEENG"
+    "Q": "Gợi ý: Thái độ lạnh nhạt, không quan tâm.",
+    "Tips": "Ữ/N/H/Ờ/Ự/G/Ộ",
+    "Answer": "HỜHỮNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Thi\u1EBFu chi\u1EC1u s\u00E2u, qua loa \u0111\u1EA1i kh\u00E1i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1ED2/\u1EDC/\u1EE2/\u1EBE/T/H/I",
-    "Answer": "H\u1EDCIH\u1EE2T"
+    "Q": "Gợi ý: Thiếu chiều sâu, qua loa đại khái.",
+    "Tips": "Ồ/Ờ/Ợ/Ế/T/H/I",
+    "Answer": "HỜIHỢT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: V\u1ED9i v\u00E0ng, thi\u1EBFu c\u00E2n nh\u1EAFc.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u0128/T/P/\u1EF4/\u1EA4/H",
-    "Answer": "H\u1EA4PT\u1EA4P"
+    "Q": "Gợi ý: Vội vàng, thiếu cân nhắc.",
+    "Tips": "Ĩ/T/P/Ỵ/Ấ/H",
+    "Answer": "HẤPTẤP"
   },
   {
-    "Q": "G\u1EE3i \u00FD: L\u00E0m g\u1EA5p g\u00E1p, kh\u00F4ng thong th\u1EA3.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1ED8/G/I/\u00C0/\u00CA/V/\u1EE0/N",
-    "Answer": "V\u1ED8IV\u00C0NG"
+    "Q": "Gợi ý: Làm gấp gáp, không thong thả.",
+    "Tips": "Ộ/G/I/À/Ê/V/Ỡ/N",
+    "Answer": "VỘIVÀNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: T\u1EEB t\u1ED1n, kh\u00F4ng v\u1ED9i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "G/\u1EA2/T/N/\u1EEA/K/O/H",
-    "Answer": "THONGTH\u1EA2"
+    "Q": "Gợi ý: Từ tốn, không vội.",
+    "Tips": "G/Ả/T/N/Ừ/K/O/H",
+    "Answer": "THONGTHẢ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: C\u1EA9n th\u1EADn \u0111\u1EBFn t\u1EEBng chi ti\u1EBFt nh\u1ECF.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "T/M/\u1EC8/\u00CA/\u1EDA",
-    "Answer": "T\u1EC8M\u1EC8"
+    "Q": "Gợi ý: Cẩn thận đến từng chi tiết nhỏ.",
+    "Tips": "T/M/Ỉ/Ê/Ớ",
+    "Answer": "TỈMỈ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Kh\u00F4ng c\u1EE5 th\u1EC3, n\u00F3i \u0111\u1EA1i kh\u00E1i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/S/H/G/U/\u1EE0/N",
+    "Q": "Gợi ý: Không cụ thể, nói đại khái.",
+    "Tips": "C/S/H/G/U/Ỡ/N",
     "Answer": "CHUNGCHUNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: C\u1EE5 th\u1EC3, c\u00F3 nhi\u1EC1u th\u00F4ng tin nh\u1ECF.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EBE/\u00C2/\u1EDE/C/H/T/I",
-    "Answer": "CHITI\u1EBET"
+    "Q": "Gợi ý: Cụ thể, có nhiều thông tin nhỏ.",
+    "Tips": "Ế/Â/Ở/C/H/T/I",
+    "Answer": "CHITIẾT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: R\u00F5 r\u00E0ng, m\u1EA1ch l\u1EA1c, d\u1EC5 hi\u1EC3u.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EE6/M/N/\u1EA0/H/C/\u00C0/R/\u1EEC",
-    "Answer": "R\u00C0NHM\u1EA0CH"
+    "Q": "Gợi ý: Rõ ràng, mạch lạc, dễ hiểu.",
+    "Tips": "Ủ/M/N/Ạ/H/C/À/R/Ử",
+    "Answer": "RÀNHMẠCH"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Kh\u00F4ng b\u1EADn r\u1ED9n, c\u00F3 th\u1EDDi gian tr\u1ED1ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EEE/I/Q/R/H/\u1ED6/\u1EA2/N",
-    "Answer": "R\u1EA2NHR\u1ED6I"
+    "Q": "Gợi ý: Không bận rộn, có thời gian trống.",
+    "Tips": "Ữ/I/Q/R/H/Ỗ/Ả/N",
+    "Answer": "RẢNHRỖI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: G\u1ECDn g\u00E0ng, ch\u1EC9nh chu.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1ED6/\u01A0/T/Q/M/\u1EA4/\u01AF",
-    "Answer": "T\u01AF\u01A0MT\u1EA4T"
+    "Q": "Gợi ý: Gọn gàng, chỉnh chu.",
+    "Tips": "Ỗ/Ơ/T/Q/M/Ấ/Ư",
+    "Answer": "TƯƠMTẤT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Ng\u0103n n\u1EAFp, tr\u1EADt t\u1EF1.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00C0/\u1ECC/\u00C9/G/N/\u1EF4",
-    "Answer": "G\u1ECCNG\u00C0NG"
+    "Q": "Gợi ý: Ngăn nắp, trật tự.",
+    "Tips": "À/Ọ/É/G/N/Ỵ",
+    "Answer": "GỌNGÀNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: S\u1EAFp x\u1EBFp tr\u1EADt t\u1EF1, c\u00F3 quy c\u1EE7.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EC8/P/\u1EAE/\u0102/G/\u00C0/N",
-    "Answer": "NG\u0102NN\u1EAEP"
+    "Q": "Gợi ý: Sắp xếp trật tự, có quy củ.",
+    "Tips": "Ỉ/P/Ắ/Ă/G/À/N",
+    "Answer": "NGĂNNẮP"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Lung tung, kh\u00F4ng g\u1ECDn g\u00E0ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EEA/\u00CD/A/B/\u1EB8/\u1ED8/N",
-    "Answer": "B\u1EEAAB\u1ED8N"
+    "Q": "Gợi ý: Lung tung, không gọn gàng.",
+    "Tips": "Ừ/Í/A/B/Ẹ/Ộ/N",
+    "Answer": "BỪABỘN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u0102n m\u1EB7c nh\u1EBFch nh\u00E1c, b\u1EEBa b\u1ED9n.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "L/I/H/T/\u1ED6/\u1EC6/\u00D4",
-    "Answer": "L\u00D4ITH\u00D4I"
+    "Q": "Gợi ý: Ăn mặc nhếch nhác, bừa bộn.",
+    "Tips": "L/I/H/T/Ỗ/Ệ/Ô",
+    "Answer": "LÔITHÔI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: B\u1EA9n th\u1EC9u, thi\u1EBFu g\u1ECDn g\u00E0ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EA2/H/\u0102/N/\u00C1/\u1EBE/C",
-    "Answer": "NH\u1EBECHNH\u00C1C"
+    "Q": "Gợi ý: Bẩn thỉu, thiếu gọn gàng.",
+    "Tips": "Ả/H/Ă/N/Á/Ế/C",
+    "Answer": "NHẾCHNHÁC"
   },
   {
-    "Q": "G\u1EE3i \u00FD: T\u01B0\u01A1m t\u1EA5t, ho\u00E0n ch\u1EC9nh, k\u1EF9 l\u01B0\u1EE1ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EEA/\u1EDC/N/C/\u1EC8/U/H",
-    "Answer": "CH\u1EC8NCHU"
+    "Q": "Gợi ý: Tươm tất, hoàn chỉnh, kỹ lưỡng.",
+    "Tips": "Ừ/Ờ/N/C/Ỉ/U/H",
+    "Answer": "CHỈNCHU"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Nghi\u00EAm t\u00FAc, \u0111\u00FAng m\u1EF1c, ch\u00EDnh \u0111\u00E1ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00C0/N/G/O/\u0110/\u1EEE/H/X",
-    "Answer": "\u0110\u00C0NGHO\u00C0NG"
+    "Q": "Gợi ý: Nghiêm túc, đúng mực, chính đáng.",
+    "Tips": "À/N/G/O/Đ/Ữ/H/X",
+    "Answer": "ĐÀNGHOÀNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: L\u1ECBch s\u1EF1, nghi\u00EAm t\u00FAc, b\u1EC1 th\u1EBF.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00CD/\u1ECC/A/N/R/\u0128/T/G",
-    "Answer": "TRANGTR\u1ECCNG"
+    "Q": "Gợi ý: Lịch sự, nghiêm túc, bề thế.",
+    "Tips": "Í/Ọ/A/N/R/Ĩ/T/G",
+    "Answer": "TRANGTRỌNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Thi\u1EBFu ch\u0103m ch\u00FAt, \u0111\u01A1n gi\u1EA3n qu\u00E1 m\u1EE9c.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "S/\u01A0/I/O/\u1EC8/\u00C0",
-    "Answer": "S\u01A0S\u00C0I"
+    "Q": "Gợi ý: Thiếu chăm chút, đơn giản quá mức.",
+    "Tips": "S/Ơ/I/O/Ỉ/À",
+    "Answer": "SƠSÀI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: L\u00E0m \u1EA9u, thi\u1EBFu c\u1EA9n tr\u1ECDng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "E/\u1EA2/\u1EA8/T/U/\u1EB6/C/H",
-    "Answer": "C\u1EA8UTH\u1EA2"
+    "Q": "Gợi ý: Làm ẩu, thiếu cẩn trọng.",
+    "Tips": "E/Ả/Ẩ/T/U/Ặ/C/H",
+    "Answer": "CẨUTHẢ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: B\u1ED9c l\u1ED9 ra, kh\u00F4ng che gi\u1EA5u.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/G/A/I/C/\u00D9/\u00DA/K/\u00D4/H",
-    "Answer": "C\u00D4NGKHAI"
+    "Q": "Gợi ý: Bộc lộ ra, không che giấu.",
+    "Tips": "N/G/A/I/C/Ù/Ú/K/Ô/H",
+    "Answer": "CÔNGKHAI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Che gi\u1EA5u, kh\u00F4ng c\u00F4ng b\u1ED1.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "M/\u1EF4/B/\u00CD/T/\u1EF0/\u1EAC",
-    "Answer": "B\u00CDM\u1EACT"
+    "Q": "Gợi ý: Che giấu, không công bố.",
+    "Tips": "M/Ỵ/B/Í/T/Ự/Ậ",
+    "Answer": "BÍMẬT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: K\u00EDn \u0111\u00E1o, kh\u00F4ng \u0111\u1EC3 l\u1ED9 ra ngo\u00E0i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "Q/\u1EA6/K/T/D/N/H/\u00CD/M",
-    "Answer": "TH\u1EA6MK\u00CDN"
+    "Q": "Gợi ý: Kín đáo, không để lộ ra ngoài.",
+    "Tips": "Q/Ầ/K/T/D/N/H/Í/M",
+    "Answer": "THẦMKÍN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: R\u00F5 r\u00E0ng qu\u00E1 m\u1EE9c, d\u1EC5 b\u1ECB ph\u00E1t hi\u1EC7n.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "L/U/\u1ED8/\u00C8/I/\u1EF2/\u1EC4",
-    "Answer": "L\u1ED8LI\u1EC4U"
+    "Q": "Gợi ý: Rõ ràng quá mức, dễ bị phát hiện.",
+    "Tips": "L/U/Ộ/È/I/Ỳ/Ễ",
+    "Answer": "LỘLIỄU"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Th\u00E0nh th\u1EADt, n\u00F3i tr\u1EF1c ti\u1EBFp, kh\u00F4ng v\u00F2ng vo.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "K/G/\u1EA8/H/N/\u1EB2/T/\u1EAE",
-    "Answer": "TH\u1EB2NGTH\u1EAEN"
+    "Q": "Gợi ý: Thành thật, nói trực tiếp, không vòng vo.",
+    "Tips": "K/G/Ẩ/H/N/Ẳ/T/Ắ",
+    "Answer": "THẲNGTHẮN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Trung th\u1EF1c, kh\u00F4ng d\u1ED1i tr\u00E1.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EAA/\u00C0/\u1EAC/H/\u1EBE/T",
-    "Answer": "TH\u1EACTTH\u00C0"
+    "Q": "Gợi ý: Trung thực, không dối trá.",
+    "Tips": "Ẫ/À/Ậ/H/Ế/T",
+    "Answer": "THẬTTHÀ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Kh\u00F4ng trung th\u1EF1c, l\u1EEBa d\u1ED1i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1ED0/\u0168/A/G/D/I/X/N",
-    "Answer": "GIAND\u1ED0I"
+    "Q": "Gợi ý: Không trung thực, lừa dối.",
+    "Tips": "Ố/Ũ/A/G/D/I/X/N",
+    "Answer": "GIANDỐI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: T\u00EDnh t\u1EEB ch\u1EC9 s\u1EF1 l\u1EEBa l\u1ECDc, kh\u00F4ng th\u1EADt.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "T/\u00C1/\u00C8/\u1EF4/I/D/\u1ED0/R",
-    "Answer": "D\u1ED0ITR\u00C1"
+    "Q": "Gợi ý: Tính từ chỉ sự lừa lọc, không thật.",
+    "Tips": "T/Á/È/Ỵ/I/D/Ố/R",
+    "Answer": "DỐITRÁ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Th\u00E1i \u0111\u1ED9 c\u1EEDa quy\u1EC1n, xa r\u1EDDi th\u1EF1c t\u1EBF.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "A/U/\u00CA/I/\u1ECE/N/\u00D2/Q/L",
-    "Answer": "QUANLI\u00CAU"
+    "Q": "Gợi ý: Thái độ cửa quyền, xa rời thực tế.",
+    "Tips": "A/U/Ê/I/Ỏ/N/Ò/Q/L",
+    "Answer": "QUANLIÊU"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Th\u00E1i \u0111\u1ED9 k\u1EBB c\u1EA3, coi th\u01B0\u1EDDng ng\u01B0\u1EDDi kh\u00E1c.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00D4/H/\u00C1/D/C/\u1ECA/\u1EB4",
-    "Answer": "H\u00C1CHD\u1ECACH"
+    "Q": "Gợi ý: Thái độ kẻ cả, coi thường người khác.",
+    "Tips": "Ô/H/Á/D/C/Ị/Ẵ",
+    "Answer": "HÁCHDỊCH"
   },
   {
-    "Q": "G\u1EE3i \u00FD: C\u1ED1 ch\u1EA5p, kh\u00F4ng ch\u1ECBu \u0111\u1ED5i m\u1EDBi.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "H/T/\u1EE6/\u1EA2/B/\u0110/M/O",
-    "Answer": "B\u1EA2OTH\u1EE6"
+    "Q": "Gợi ý: Cố chấp, không chịu đổi mới.",
+    "Tips": "H/T/Ủ/Ả/B/Đ/M/O",
+    "Answer": "BẢOTHỦ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Hi\u1EC7n \u0111\u1EA1i, ti\u1EBFn b\u1ED9.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EBE/N/\u00CA/\u00DD/\u00C3/T/I",
-    "Answer": "TI\u00CANTI\u1EBEN"
+    "Q": "Gợi ý: Hiện đại, tiến bộ.",
+    "Tips": "Ế/N/Ê/Ý/Ã/T/I",
+    "Answer": "TIÊNTIẾN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: L\u1EA1c h\u1EADu, quan ni\u1EC7m x\u01B0a c\u0169.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/H/V/\u1EB8/\u1EE6/\u1ED4",
-    "Answer": "C\u1ED4H\u1EE6"
+    "Q": "Gợi ý: Lạc hậu, quan niệm xưa cũ.",
+    "Tips": "C/H/V/Ẹ/Ủ/Ổ",
+    "Answer": "CỔHỦ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: T\u1EE5t l\u1EA1i ph\u00EDa sau th\u1EDDi \u0111\u1EA1i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "H/L/\u1EA0/C/U/\u1EAC/P/\u1EEE",
-    "Answer": "L\u1EA0CH\u1EACU"
+    "Q": "Gợi ý: Tụt lại phía sau thời đại.",
+    "Tips": "H/L/Ạ/C/U/Ậ/P/Ữ",
+    "Answer": "LẠCHẬU"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Thi\u1EBFu c\u1EA3m x\u00FAc, thi\u1EBFu h\u1EA5p d\u1EABn.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "K/Q/\u00D4/\u0168/H/A/N",
-    "Answer": "KH\u00D4KHAN"
+    "Q": "Gợi ý: Thiếu cảm xúc, thiếu hấp dẫn.",
+    "Tips": "K/Q/Ô/Ũ/H/A/N",
+    "Answer": "KHÔKHAN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: S\u1ED1ng \u0111\u1ED9ng, gi\u00E0u h\u00ECnh \u1EA3nh, h\u1EA5p d\u1EABn.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u01AF/N/\u1ED8/S/I/H/\u1EF2/G/\u0110",
-    "Answer": "SINH\u0110\u1ED8NG"
+    "Q": "Gợi ý: Sống động, giàu hình ảnh, hấp dẫn.",
+    "Tips": "Ư/N/Ộ/S/I/H/Ỳ/G/Đ",
+    "Answer": "SINHĐỘNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Nhi\u1EC7t t\u00ECnh, ho\u1EA1t b\u00E1t.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00D4/X/\u1ED4/N/S/T/I",
-    "Answer": "S\u00D4IN\u1ED4I"
+    "Q": "Gợi ý: Nhiệt tình, hoạt bát.",
+    "Tips": "Ô/X/Ổ/N/S/T/I",
+    "Answer": "SÔINỔI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Y\u00EAn t\u0129nh, \u00EDt bi\u1EC3u l\u1ED9 c\u1EA3m x\u00FAc.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "L/T/\u1EAE/\u01A0/\u1EA6/N/R/\u00D3/M/G",
-    "Answer": "TR\u1EA6ML\u1EAENG"
+    "Q": "Gợi ý: Yên tĩnh, ít biểu lộ cảm xúc.",
+    "Tips": "L/T/Ắ/Ơ/Ầ/N/R/Ó/M/G",
+    "Answer": "TRẦMLẮNG"
   },
   {
-    "Q": "G\u1EE3i \u00FD: M\u1EA1nh m\u1EBD, s\u00E2u \u0111\u1EADm (t\u00ECnh c\u1EA3m).",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EC4/\u00C0/\u1ED2/N/\u1EE4/G",
-    "Answer": "N\u1ED2NGN\u00C0N"
+    "Q": "Gợi ý: Mạnh mẽ, sâu đậm (tình cảm).",
+    "Tips": "Ễ/À/Ồ/N/Ụ/G",
+    "Answer": "NỒNGNÀN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Thi\u1EBFu th\u00E2n thi\u1EC7n, \u00EDt quan t\u00E2m.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00CD/\u1EA0/H/N/L/P/T",
-    "Answer": "L\u1EA0NHNH\u1EA0T"
+    "Q": "Gợi ý: Thiếu thân thiện, ít quan tâm.",
+    "Tips": "Í/Ạ/H/N/L/P/T",
+    "Answer": "LẠNHNHẠT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u1EA4m \u00E1p, chan h\u00F2a t\u00ECnh c\u1EA3m.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/\u1EDE/\u1EAE/\u1EA4/M/\u1ED2/G",
-    "Answer": "N\u1ED2NG\u1EA4M"
+    "Q": "Gợi ý: Ấm áp, chan hòa tình cảm.",
+    "Tips": "N/Ở/Ắ/Ấ/M/Ồ/G",
+    "Answer": "NỒNGẤM"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u0110\u1EADm \u0111\u00E0; duy\u00EAn d\u00E1ng (v\u1EBB \u0111\u1EB9p).",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EB6/\u1EB0/\u1ECA/\u00D2/I/N/M",
-    "Answer": "M\u1EB6NM\u00D2I"
+    "Q": "Gợi ý: Đậm đà; duyên dáng (vẻ đẹp).",
+    "Tips": "Ặ/Ằ/Ị/Ò/I/N/M",
+    "Answer": "MẶNMÒI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Thi\u1EBFu h\u1EA5p d\u1EABn, v\u00F4 v\u1ECB.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EBC/H/\u1EA0/P/N/O/T/\u1EC4",
-    "Answer": "NH\u1EA0TNH\u1EBCO"
+    "Q": "Gợi ý: Thiếu hấp dẫn, vô vị.",
+    "Tips": "Ẽ/H/Ạ/P/N/O/T/Ễ",
+    "Answer": "NHẠTNHẼO"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Nhi\u1EC1u h\u01B0\u01A1ng v\u1ECB; \u0111\u1EADm t\u00ECnh ngh\u0129a.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00C0/\u00DA/\u1EB0/\u0110/\u1EAC/M",
-    "Answer": "\u0110\u1EACM\u0110\u00C0"
+    "Q": "Gợi ý: Nhiều hương vị; đậm tình nghĩa.",
+    "Tips": "À/Ú/Ằ/Đ/Ậ/M",
+    "Answer": "ĐẬMĐÀ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u1EA4m c\u00FAng, h\u1EA1nh ph\u00FAc (gia \u0111\u00ECnh).",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EA6/\u0110/A/\u1EE0/\u1EA4/M",
-    "Answer": "\u0110\u1EA6M\u1EA4M"
+    "Q": "Gợi ý: Ấm cúng, hạnh phúc (gia đình).",
+    "Tips": "Ầ/Đ/A/Ỡ/Ấ/M",
+    "Answer": "ĐẦMẤM"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Nhi\u1EC7t \u0111\u1ED9 d\u1EC5 ch\u1ECBu; c\u1EA3m gi\u00E1c \u0111\u01B0\u1EE3c y\u00EAu th\u01B0\u01A1ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00C0/\u1EA4/\u00D2/M/\u00C1/P",
-    "Answer": "\u1EA4M\u00C1P"
+    "Q": "Gợi ý: Nhiệt độ dễ chịu; cảm giác được yêu thương.",
+    "Tips": "À/Ấ/Ò/M/Á/P",
+    "Answer": "ẤMÁP"
   },
   {
-    "Q": "G\u1EE3i \u00FD: R\u1EA5t l\u1EA1nh; thi\u1EBFu h\u01A1i \u1EA5m t\u00ECnh ng\u01B0\u1EDDi.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "H/R/O/L/\u1EA0/\u1EE6/N/\u1EBC",
-    "Answer": "L\u1EA0NHL\u1EBCO"
+    "Q": "Gợi ý: Rất lạnh; thiếu hơi ấm tình người.",
+    "Tips": "H/R/O/L/Ạ/Ủ/N/Ẽ",
+    "Answer": "LẠNHLẼO"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Gi\u00F3 l\u1EA1nh th\u1EA5u da th\u1ECBt.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "U/N/\u1ED0/I/\u00D3/\u1EA0/T/B/G",
-    "Answer": "GI\u00D3BU\u1ED0T"
+    "Q": "Gợi ý: Gió lạnh thấu da thịt.",
+    "Tips": "U/N/Ố/I/Ó/Ạ/T/B/G",
+    "Answer": "GIÓBUỐT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u00C1nh n\u1EAFng m\u1EA1nh, gay g\u1EAFt.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EAE/N/G/\u1EE2/\u00D3/T",
-    "Answer": "N\u1EAENGG\u1EAET"
+    "Q": "Gợi ý: Ánh nắng mạnh, gay gắt.",
+    "Tips": "Ắ/N/G/Ợ/Ó/T",
+    "Answer": "NẮNGGẮT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: M\u01B0a r\u1EA3 r\u00EDch, k\u00E9o d\u00E0i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EA6/\u01AF/A/M/D/\u1EF4/\u1EDA",
-    "Answer": "M\u01AFAD\u1EA6M"
+    "Q": "Gợi ý: Mưa rả rích, kéo dài.",
+    "Tips": "Ầ/Ư/A/M/D/Ỵ/Ớ",
+    "Answer": "MƯADẦM"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Th\u1EDDi ti\u1EBFt d\u1EEF d\u1ED9i; \u1EA9n d\u1EE5 cho bi\u1EBFn c\u1ED1.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "K/I/\u00C3/G/O/N/\u1EEE/B/\u00D4",
-    "Answer": "GI\u00D4NGB\u00C3O"
+    "Q": "Gợi ý: Thời tiết dữ dội; ẩn dụ cho biến cố.",
+    "Tips": "K/I/Ã/G/O/N/Ữ/B/Ô",
+    "Answer": "GIÔNGBÃO"
   },
   {
-    "Q": "G\u1EE3i \u00FD: T\u0129nh l\u1EB7ng, kh\u00F4ng x\u00E1o tr\u1ED9n.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00CC/H/\u1EBE/B/\u1EAA/Y/\u00CA/N",
-    "Answer": "Y\u00CANB\u00CCNH"
+    "Q": "Gợi ý: Tĩnh lặng, không xáo trộn.",
+    "Tips": "Ì/H/Ế/B/Ẫ/Y/Ê/N",
+    "Answer": "YÊNBÌNH"
   },
   {
-    "Q": "G\u1EE3i \u00FD: B\u00ECnh an, t\u1ED1t \u0111\u1EB9p.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "L/\u00C0/H/Y/N/A/\u1ED2",
-    "Answer": "ANL\u00C0NH"
+    "Q": "Gợi ý: Bình an, tốt đẹp.",
+    "Tips": "L/À/H/Y/N/A/Ồ",
+    "Answer": "ANLÀNH"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Kh\u00F4ng nguy hi\u1EC3m, \u0111\u01B0\u1EE3c b\u1EA3o v\u1EC7.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "A/T/O/C/N/\u00C0/\u01AF",
-    "Answer": "ANTO\u00C0N"
+    "Q": "Gợi ý: Không nguy hiểm, được bảo vệ.",
+    "Tips": "A/T/O/C/N/À/Ư",
+    "Answer": "ANTOÀN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: C\u00F3 th\u1EC3 g\u00E2y h\u1EA1i, r\u1EE7i ro cao.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "H/\u1EF8/\u0102/G/M/N/\u1EC2/Y/I/U",
-    "Answer": "NGUYHI\u1EC2M"
+    "Q": "Gợi ý: Có thể gây hại, rủi ro cao.",
+    "Tips": "H/Ỹ/Ă/G/M/N/Ể/Y/I/U",
+    "Answer": "NGUYHIỂM"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Nguy c\u01A1 b\u1EA5t l\u1EE3i c\u00F3 th\u1EC3 x\u1EA3y ra.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EE6/C/O/\u00CD/I/R",
-    "Answer": "R\u1EE6IRO"
+    "Q": "Gợi ý: Nguy cơ bất lợi có thể xảy ra.",
+    "Tips": "Ủ/C/O/Í/I/R",
+    "Answer": "RỦIRO"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u0110i\u1EC1u ki\u1EC7n t\u1ED1t gi\u00FAp c\u00F4ng vi\u1EC7c su\u00F4n s\u1EBB.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EAC/T/I/U/\u1EE2/N/L/\u1EB8/\u00C9/H",
-    "Answer": "THU\u1EACNL\u1EE2I"
+    "Q": "Gợi ý: Điều kiện tốt giúp công việc suôn sẻ.",
+    "Tips": "Ậ/T/I/U/Ợ/N/L/Ẹ/É/H",
+    "Answer": "THUẬNLỢI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Tr\u1EDF ng\u1EA1i khi\u1EBFn vi\u1EC7c kh\u00F3 ho\u00E0n th\u00E0nh.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "H/\u1EC4/\u0102/\u00D3/N/K/\u00CA",
-    "Answer": "KH\u00D3KH\u0102N"
+    "Q": "Gợi ý: Trở ngại khiến việc khó hoàn thành.",
+    "Tips": "H/Ễ/Ă/Ó/N/K/Ê",
+    "Answer": "KHÓKHĂN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Nhi\u1EC1u th\u1EED th\u00E1ch, v\u1EA5t v\u1EA3.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/G/M/\u1EE6/A/I",
+    "Q": "Gợi ý: Nhiều thử thách, vất vả.",
+    "Tips": "N/G/M/Ủ/A/I",
     "Answer": "GIANNAN"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Ph\u1EA3i lao l\u1EF1c nhi\u1EC1u, c\u1EF1c nh\u1ECDc.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EA4/\u1EA2/\u1EAE/T/V/\u00CC",
-    "Answer": "V\u1EA4TV\u1EA2"
+    "Q": "Gợi ý: Phải lao lực nhiều, cực nhọc.",
+    "Tips": "Ấ/Ả/Ắ/T/V/Ì",
+    "Answer": "VẤTVẢ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Kh\u00F3 kh\u0103n, thi\u1EBFu th\u1ED1n \u0111\u1EE7 b\u1EC1.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EAC/C/V/T/\u00D5/\u1EDC/H",
-    "Answer": "CH\u1EACTV\u1EACT"
+    "Q": "Gợi ý: Khó khăn, thiếu thốn đủ bề.",
+    "Tips": "Ậ/C/V/T/Õ/Ờ/H",
+    "Answer": "CHẬTVẬT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: \u00CDt vi\u1EC7c, ngh\u1EC9 ng\u01A1i nhi\u1EC1u.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/\u00C0/H/\u1EB8/\u1EA0/\u1EBC",
-    "Answer": "NH\u00C0NH\u1EA0"
+    "Q": "Gợi ý: Ít việc, nghỉ ngơi nhiều.",
+    "Tips": "N/À/H/Ẹ/Ạ/Ẽ",
+    "Answer": "NHÀNHẠ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Th\u01B0 th\u00E1i, kh\u00F4ng b\u1EADn t\u00E2m.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u01A0/I/N/X/H/\u00D5/T/\u1EA2",
-    "Answer": "TH\u1EA2NHTH\u01A0I"
+    "Q": "Gợi ý: Thư thái, không bận tâm.",
+    "Tips": "Ơ/I/N/X/H/Õ/T/Ả",
+    "Answer": "THẢNHTHƠI"
   },
   {
-    "Q": "G\u1EE3i \u00FD: B\u1EADn r\u1ED9n, \u0111i \u0111i l\u1EA1i l\u1EA1i nhi\u1EC1u.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EA0/\u1EA4/B/Q/T/\u1EAC",
-    "Answer": "T\u1EA4TB\u1EACT"
+    "Q": "Gợi ý: Bận rộn, đi đi lại lại nhiều.",
+    "Tips": "Ạ/Ấ/B/Q/T/Ậ",
+    "Answer": "TẤTBẬT"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Ni\u1EC1m n\u1EDF, th\u00E2n m\u1EADt th\u00E1i qu\u00E1.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "V/\u00C3/B/\u1EB4/\u1ED2/N",
-    "Answer": "V\u1ED2NV\u00C3"
+    "Q": "Gợi ý: Niềm nở, thân mật thái quá.",
+    "Tips": "V/Ã/B/Ẵ/Ồ/N",
+    "Answer": "VỒNVÃ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: D\u1EEDng d\u01B0ng, kh\u00F4ng quan t\u00E2m.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "I/\u1EDC/\u01A0/H/T/\u1EC6",
-    "Answer": "TH\u1EDC\u01A0"
+    "Q": "Gợi ý: Dửng dưng, không quan tâm.",
+    "Tips": "I/Ờ/Ơ/H/T/Ệ",
+    "Answer": "THỜƠ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Ch\u00FA \u00FD, \u0111\u1EC3 \u00FD \u0111\u1EBFn ai/vi\u1EC7c g\u00EC.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00C2/M/U/A/\u0128/Q/T/\u1ED4/N",
-    "Answer": "QUANT\u00C2M"
+    "Q": "Gợi ý: Chú ý, để ý đến ai/việc gì.",
+    "Tips": "Â/M/U/A/Ĩ/Q/T/Ổ/N",
+    "Answer": "QUANTÂM"
   },
   {
-    "Q": "G\u1EE3i \u00FD: Lo li\u1EC7u, tr\u00F4ng nom t\u1EADn t\u00ECnh.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "M/S/C/\u00D3/\u1EE0/A/\u0102/H",
-    "Answer": "CH\u0102MS\u00D3C"
+    "Q": "Gợi ý: Lo liệu, trông nom tận tình.",
+    "Tips": "M/S/C/Ó/Ỡ/A/Ă/H",
+    "Answer": "CHĂMSÓC"
   },
   {
-    "Q": "G\u1EE3i \u00FD: L\u1ECBch s\u1EF1, t\u1ED1t b\u1EE5ng, bi\u1EBFt \u0111i\u1EC1u.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EBE/U/\u1EAC/\u1EEC/T",
-    "Answer": "T\u1EECT\u1EBE"
+    "Q": "Gợi ý: Lịch sự, tốt bụng, biết điều.",
+    "Tips": "Ế/U/Ậ/Ử/T",
+    "Answer": "TỬTẾ"
   },
   {
-    "Q": "G\u1EE3i \u00FD: R\u1ED9ng r\u00E3i, s\u1EB5n l\u00F2ng cho \u0111i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/P/\u00D3/\u00C0/\u1EE4/H/\u1EBC/G/O",
-    "Answer": "H\u00C0OPH\u00D3NG"
+    "Q": "Gợi ý: Rộng rãi, sẵn lòng cho đi.",
+    "Tips": "N/P/Ó/À/Ụ/H/Ẽ/G/O",
+    "Answer": "HÀOPHÓNG"
+  },
+  {
+    "Q": "Gợi ý: Bủn xỉn, không muốn chi tiêu.",
+    "Tips": "T/Ệ/E/A/O/Ắ/I/K",
+    "Answer": "KEOKIỆT"
   }
 ]

@@ -1,0 +1,42 @@
+# Build outputs
+bin/
+obj/
+*.user
+
+# Sensitive configuration files
+appsettings.json
+appsettings.*.json
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# User preferences
+playerprefs.json
+
+# Logs
+*.log
+
+# Visual Studio temporary files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/

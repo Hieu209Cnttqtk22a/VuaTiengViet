@@ -4,6 +4,7 @@ using System.Net.Mail;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
+using Microsoft.Extensions.Configuration;
 
 namespace VuaTiengViet.Services
 {
@@ -21,17 +22,23 @@ namespace VuaTiengViet.Services
 
     public static class EmailOtpSender
     {
-        // TODO: ĐIỀN GIÁ TRỊ THẬT
-        private static readonly SmtpConfig Smtp = new SmtpConfig
+        private static SmtpConfig? _smtpConfig;
+
+        private static SmtpConfig Smtp
         {
-            Host = "smtp.gmail.com",
-            Port = 587,              // 587 (STARTTLS) hoặc 465 (SSL)
-            UseSsl = true,
-            Username = "svmc1122@gmail.com",     // <-- ĐỔI
-            Password = "vrchbhohngzemahw",       // <-- ĐỔI (App Password)
-            FromEmail = "svmc1122@gmail.com",    // <-- ĐỔI
-            FromDisplay = "Support"
-        };
+            get
+            {
+                if (_smtpConfig == null)
+                {
+                    var builder = new ConfigurationBuilder()
+                        .SetBasePath(AppDomain.CurrentDomain.BaseDirectory)
+                        .AddJsonFile("appsettings.json", optional: true, reloadOnChange: true);
+                    var config = builder.Build();
+                    _smtpConfig = config.GetSection("Smtp").Get<SmtpConfig>() ?? new SmtpConfig();
+                }
+                return _smtpConfig;
+            }
+        }
 
         public static bool IsConfigured(out string reason)
         {

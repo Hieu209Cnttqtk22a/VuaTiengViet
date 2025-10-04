@@ -1,275 +1,202 @@
 [
   {
-    "Q": "M\u00E0u \u0111en trong ru\u1ED9t b\u00FAt.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/M/\u1EF0",
-    "Answer": "M\u1EF0C"
+    "Q": "Màu đen trong ruột bút.",
+    "Tips": "C/M/Ự",
+    "Answer": "MỰC"
   },
   {
-    "Q": "Gi\u1ECDt v\u00E0ng gi\u00FAp b\u00E1nh r\u00E1n h\u00E1t.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "U/\u1EA6/D",
-    "Answer": "D\u1EA6U"
+    "Q": "Giọt vàng giúp bánh rán hát.",
+    "Tips": "U/Ầ/D",
+    "Answer": "DẦU"
   },
   {
-    "Q": "C\u00E2y tr\u1ED3ng ch\u1EEF tr\u00EAn c\u00E1nh \u0111\u1ED3ng gi\u1EA5y.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00DA/B/T",
-    "Answer": "B\u00DAT"
+    "Q": "Cây trồng chữ trên cánh đồng giấy.",
+    "Tips": "Ú/B/T",
+    "Answer": "BÚT"
   },
   {
-    "Q": "N\u01A1i th\u1EDDi gian ho\u00E1 th\u00E0nh m\u00F9i th\u01A1m v\u00E0 ti\u1EBFng l\u00E1ch c\u00E1ch.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "P/B/\u1EBE",
-    "Answer": "B\u1EBEP"
+    "Q": "Nơi thời gian hoá thành mùi thơm và tiếng lách cách.",
+    "Tips": "P/B/Ế",
+    "Answer": "BẾP"
   },
   {
-    "Q": "Ng\u00F4i nh\u00E0 c\u00F3 quai cho \u0111\u1ED3 u\u1ED1ng n\u00F3ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/C/\u1ED0",
-    "Answer": "C\u1ED0C"
+    "Q": "Ngôi nhà có quai cho đồ uống nóng.",
+    "Tips": "C/C/Ố",
+    "Answer": "CỐC"
   },
   {
-    "Q": "Hai l\u01B0\u1EE1i g\u1EB7p nhau \u0111\u1EC3 chia \u0111\u00F4i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "K/O/\u00C9",
-    "Answer": "K\u00C9O"
+    "Q": "Hai lưỡi gặp nhau để chia đôi.",
+    "Tips": "K/O/É",
+    "Answer": "KÉO"
   },
   {
-    "Q": "S\u00E2n ph\u1EB3ng cho m\u00F3n \u0103n tr\u00ECnh di\u1EC5n khi b\u00E1t ngh\u1EC9.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u0128/\u0110/A",
-    "Answer": "\u0110\u0128A"
+    "Q": "Sân phẳng cho món ăn trình diễn khi bát nghỉ.",
+    "Tips": "Ĩ/Đ/A",
+    "Answer": "ĐĨA"
   },
   {
-    "Q": "\u0110\u00E0n c\u1EEBu th\u01B0 th\u1EA3 tr\u00EAn tr\u1EDDi.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00C2/Y/M",
-    "Answer": "M\u00C2Y"
+    "Q": "Đàn cừu thư thả trên trời.",
+    "Tips": "Â/Y/M",
+    "Answer": "MÂY"
   },
   {
-    "Q": "Kho\u1EA3ng c\u00E1ch th\u00EDch r\u00FAt ng\u1EAFn.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1EA6/N/G",
-    "Answer": "G\u1EA6N"
+    "Q": "Khoảng cách thích rút ngắn.",
+    "Tips": "Ầ/N/G",
+    "Answer": "GẦN"
   },
   {
-    "Q": "C\u00E2y b\u00FAt c\u1EE7a s\u1EE3i v\u1EA3i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "T/D/\u1EC6",
-    "Answer": "D\u1EC6T"
+    "Q": "Cây bút của sợi vải.",
+    "Tips": "T/D/Ệ",
+    "Answer": "DỆT"
   },
   {
-    "Q": "Nh\u00E1nh nh\u1ECF n\u1ED3ng n\u00E0n, xua m\u00F9i v\u00E0 th\u00EAm v\u1ECB.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1ECE/I/T",
-    "Answer": "T\u1ECEI"
+    "Q": "Nhánh nhỏ nồng nàn, xua mùi và thêm vị.",
+    "Tips": "Ỏ/I/T",
+    "Answer": "TỎI"
   },
   {
-    "Q": "S\u1EE3i v\u00E0ng c\u00F2n th\u01A1m n\u1EAFng \u0111\u1ED3ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "M/\u01A0/R",
-    "Answer": "R\u01A0M"
+    "Q": "Sợi vàng còn thơm nắng đồng.",
+    "Tips": "M/Ơ/R",
+    "Answer": "RƠM"
   },
   {
-    "Q": "Con \u0111\u01B0\u1EDDng cho \u0111i\u1EC7n ch\u1EA1y.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00C2/Y/D",
-    "Answer": "D\u00C2Y"
+    "Q": "Con đường cho điện chạy.",
+    "Tips": "Â/Y/D",
+    "Answer": "DÂY"
   },
   {
-    "Q": "C\u00E1nh c\u1EEDa tr\u00F2n c\u1EE7a chi\u1EBFc l\u1ECD.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/P/\u1EAE",
-    "Answer": "N\u1EAEP"
+    "Q": "Cánh cửa tròn của chiếc lọ.",
+    "Tips": "N/P/Ắ",
+    "Answer": "NẮP"
   },
   {
-    "Q": "B\u01B0u t\u00E1 v\u00F4 h\u00ECnh c\u1EE7a m\u00F9i h\u01B0\u01A1ng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00D3/I/G",
-    "Answer": "GI\u00D3"
+    "Q": "Bưu tá vô hình của mùi hương.",
+    "Tips": "Ó/I/G",
+    "Answer": "GIÓ"
   },
   {
-    "Q": "Chi\u1EBFc m\u00F3ng kim lo\u1EA1i gi\u1EEF \u00E1o l\u1EA1i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/M/\u00D3",
-    "Answer": "M\u00D3C"
+    "Q": "Chiếc móng kim loại giữ áo lại.",
+    "Tips": "C/M/Ó",
+    "Answer": "MÓC"
   },
   {
-    "Q": "C\u01A1n m\u01B0a b\u1EA1n t\u1EF1 b\u1EADt.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "T/\u1EAE/M",
-    "Answer": "T\u1EAEM"
+    "Q": "Cơn mưa bạn tự bật.",
+    "Tips": "T/Ắ/M",
+    "Answer": "TẮM"
   },
   {
-    "Q": "Th\u00E2n d\u00E0i ng\u1ECDt, \u00E9p th\u00E0nh d\u00F2ng m\u00E1t m\u00F9a tr\u01B0a.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "M/A/\u00CD",
-    "Answer": "M\u00CDA"
+    "Q": "Thân dài ngọt, ép thành dòng mát mùa trưa.",
+    "Tips": "M/A/Í",
+    "Answer": "MÍA"
   },
   {
-    "Q": "\u1EA8n s\u1ED1 \u0111\u1EDDi s\u1ED1ng: \u0111\u1ECDc k\u0129 t\u1EEBng k\u00FD t\u1EF1, gh\u00E9p th\u00E0nh m\u1ED9t th\u1EE9 quen thu\u1ED9c.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "K/P/\u1EB8",
-    "Answer": "K\u1EB8P"
+    "Q": "Ẩn số đời sống: đọc kĩ từng ký tự, ghép thành một thứ quen thuộc.",
+    "Tips": "K/P/Ẹ",
+    "Answer": "KẸP"
   },
   {
-    "Q": "B\u1EE5ng tr\u00F2n gi\u1EEF b\u00ED m\u1EADt s\u00F4i l\u0103n t\u0103n.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/I/\u1ED2",
-    "Answer": "N\u1ED2I"
+    "Q": "Bụng tròn giữ bí mật sôi lăn tăn.",
+    "Tips": "N/I/Ồ",
+    "Answer": "NỒI"
   },
   {
-    "Q": "D\u00E0n nh\u1EA1c gi\u1ECDt g\u00F5 m\u00E1i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "M/\u01AF/A",
-    "Answer": "M\u01AFA"
+    "Q": "Dàn nhạc giọt gõ mái.",
+    "Tips": "M/Ư/A",
+    "Answer": "MƯA"
   },
   {
-    "Q": "Ch\u1EA5m tr\u00F2n ra l\u1EC7nh cho m\u00E1y.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "T/\u00DA/N",
-    "Answer": "N\u00DAT"
+    "Q": "Chấm tròn ra lệnh cho máy.",
+    "Tips": "T/Ú/N",
+    "Answer": "NÚT"
   },
   {
-    "Q": "Khi b\u00E0n tay th\u00F4i n\u00EDu.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "R/\u01A0/I",
-    "Answer": "R\u01A0I"
+    "Q": "Khi bàn tay thôi níu.",
+    "Tips": "R/Ơ/I",
+    "Answer": "RƠI"
   },
   {
-    "Q": "C\u1EB7p g\u1ED7 \u0111i th\u00E0nh \u0111\u00F4i, nh\u1EA5c th\u1EE9c \u0103n kh\u00F4ng ph\u00E1t ti\u1EBFng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "A/\u0110/\u0168",
-    "Answer": "\u0110\u0168A"
+    "Q": "Cặp gỗ đi thành đôi, nhấc thức ăn không phát tiếng.",
+    "Tips": "A/Đ/Ũ",
+    "Answer": "ĐŨA"
   },
   {
-    "Q": "Con \u0111\u01B0\u1EDDng treo gi\u1EEFa hai b\u1EDD.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/U/\u1EA6",
-    "Answer": "C\u1EA6U"
+    "Q": "Con đường treo giữa hai bờ.",
+    "Tips": "C/U/Ầ",
+    "Answer": "CẦU"
   },
   {
-    "Q": "C\u01A1n m\u01B0a nh\u1ECF d\u00E0nh ri\u00EAng cho t\u00F3c.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u1ED8/I/G",
-    "Answer": "G\u1ED8I"
+    "Q": "Cơn mưa nhỏ dành riêng cho tóc.",
+    "Tips": "Ộ/I/G",
+    "Answer": "GỘI"
   },
   {
-    "Q": "N\u01A1i thuy\u1EC1n nghe ti\u1EBFng s\u00F3ng v\u1ED7 s\u00E1t tai.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "B/N/\u1EBE",
-    "Answer": "B\u1EBEN"
+    "Q": "Nơi thuyền nghe tiếng sóng vỗ sát tai.",
+    "Tips": "B/N/Ế",
+    "Answer": "BẾN"
   },
   {
-    "Q": "Hang \u0111\u00E1 nh\u1ECF cho h\u1EA1t ng\u0169 c\u1ED1c.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/I/\u1ED0",
-    "Answer": "C\u1ED0I"
+    "Q": "Hang đá nhỏ cho hạt ngũ cốc.",
+    "Tips": "C/I/Ố",
+    "Answer": "CỐI"
   },
   {
-    "Q": "C\u00E1nh tay kim lo\u1EA1i c\u1EE7a d\u00F2ng n\u01B0\u1EDBc.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00D2/V/I",
-    "Answer": "V\u00D2I"
+    "Q": "Cánh tay kim loại của dòng nước.",
+    "Tips": "Ò/V/I",
+    "Answer": "VÒI"
   },
   {
-    "Q": "S\u1EE3i ch\u1EC9 n\u1ED1i hai m\u1EA3nh kh\u00E1c nhau.",
-    "Options": null,
-    "AnswerIndex": 0,
+    "Q": "Sợi chỉ nối hai mảnh khác nhau.",
     "Tips": "Y/M/A",
     "Answer": "MAY"
   },
   {
-    "Q": "Bi\u1EC3n \u0111\u01B0\u1EE3c b\u1EBB v\u1EE5n th\u00E0nh v\u00F4 s\u1ED1 h\u1EA1t nh\u1ECF.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "T/\u00C1/C",
-    "Answer": "C\u00C1T"
+    "Q": "Biển được bẻ vụn thành vô số hạt nhỏ.",
+    "Tips": "T/Á/C",
+    "Answer": "CÁT"
   },
   {
-    "Q": "T\u1EA5m l\u01B0ng kh\u1ED5ng l\u1ED3 c\u1EE7a tr\u00E1i \u0111\u1EA5t.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "I/\u00DA/N",
-    "Answer": "N\u00DAI"
+    "Q": "Tấm lưng khổng lồ của trái đất.",
+    "Tips": "I/Ú/N",
+    "Answer": "NÚI"
   },
   {
-    "Q": "V\u1EADt bi\u1EBFn \u0111i\u1EC7n th\u00E0nh vi\u1EC7c.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "\u00C1/Y/M",
-    "Answer": "M\u00C1Y"
+    "Q": "Vật biến điện thành việc.",
+    "Tips": "Á/Y/M",
+    "Answer": "MÁY"
   },
   {
-    "Q": "Nh\u1EEFng c\u00E2u chuy\u1EC7n \u0111\u00E3 h\u1EBFt vai tr\u00F2.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/\u00C1/R",
-    "Answer": "R\u00C1C"
+    "Q": "Những câu chuyện đã hết vai trò.",
+    "Tips": "C/Á/R",
+    "Answer": "RÁC"
   },
   {
-    "Q": "Qu\u1EA3 t\u1EA1 bi\u1EBFt nh\u1EAFm \u0111inh.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "B/A/\u00DA",
-    "Answer": "B\u00DAA"
+    "Q": "Quả tạ biết nhắm đinh.",
+    "Tips": "B/A/Ú",
+    "Answer": "BÚA"
   },
   {
-    "Q": "M\u00E1i nh\u00E0 di \u0111\u1ED9ng c\u1EE7a c\u00E1i \u0111\u1EA7u v\u00E0o tr\u01B0a n\u1EAFng.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "N/N/\u00D3",
-    "Answer": "N\u00D3N"
+    "Q": "Mái nhà di động của cái đầu vào trưa nắng.",
+    "Tips": "N/N/Ó",
+    "Answer": "NÓN"
   },
   {
-    "Q": "L\u01B0\u1EE1i r\u0103ng c\u1EAFn g\u1ED7 ch\u1EADm r\u00E3i.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "C/A/\u01AF",
-    "Answer": "C\u01AFA"
+    "Q": "Lưỡi răng cắn gỗ chậm rãi.",
+    "Tips": "C/A/Ư",
+    "Answer": "CƯA"
   },
   {
-    "Q": "V\u00E0nh cao su \u00F4m b\u00E1nh xe.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "P/L/\u1ED0",
-    "Answer": "L\u1ED0P"
+    "Q": "Vành cao su ôm bánh xe.",
+    "Tips": "P/L/Ố",
+    "Answer": "LỐP"
   },
   {
-    "Q": "Da th\u1EE9 hai c\u1EE7a qu\u1EA7n \u00E1o.",
-    "Options": null,
-    "AnswerIndex": 0,
-    "Tips": "I/\u1EA2/V",
-    "Answer": "V\u1EA2I"
+    "Q": "Da thứ hai của quần áo.",
+    "Tips": "I/Ả/V",
+    "Answer": "VẢI"
+  },
+  {
+    "Q": "Cục thời gian quay ngược cho nét bút chì.",
+    "Tips": "T/Ẩ/Y",
+    "Answer": "TẨY"
   }
 ]

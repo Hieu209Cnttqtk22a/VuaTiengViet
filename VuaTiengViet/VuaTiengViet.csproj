@@ -4,6 +4,17 @@
 		<TargetFramework>net8.0-windows</TargetFramework>
 		<UseWPF>true</UseWPF>
 		<Nullable>enable</Nullable>
+		<!-- Application Information -->
+		<AssemblyName>VuaTiengViet</AssemblyName>
+		<Product>Vua Tieng Viet Game</Product>
+		<Company>VuaTiengViet</Company>
+		<Description>Vietnamese Word Game - Educational Application</Description>
+		<Copyright>Copyright © 2025</Copyright>
+		<AssemblyVersion>1.0.0.0</AssemblyVersion>
+		<FileVersion>1.0.0.0</FileVersion>
+		<!-- Reduce false positive virus detection -->
+		<ApplicationManifest>app.manifest</ApplicationManifest>
+		<NoWin32Manifest>false</NoWin32Manifest>
 	</PropertyGroup>
 	<ItemGroup>
 	  <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
@@ -22,5 +33,10 @@
 	  <Content Include="Assets\**\*">
 	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 	  </Content>
+	</ItemGroup>
+	<ItemGroup>
+	  <None Update="appsettings.json">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
 	</ItemGroup>
 </Project>

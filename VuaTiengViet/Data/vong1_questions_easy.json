@@ -1,17 +1,5 @@
 [
   {
-    "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 \u0111\u00E1nh r\u0103ng?",
-    "Options": [
-      "Th\u00ECa",
-      "L\u01B0\u1EE3c",
-      "B\u00FAt",
-      "B\u00E0n ch\u1EA3i"
-    ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
-  },
-  {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 mang s\u00E1ch v\u1EDF?",
     "Options": [
       "B\u00ECnh hoa",
@@ -19,9 +7,7 @@
       "C\u1EB7p",
       "N\u1ED3i"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 che m\u01B0a?",
@@ -31,9 +17,7 @@
       "M\u0169 len",
       "\u00D4"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 c\u1EAFt gi\u1EA5y?",
@@ -43,9 +27,7 @@
       "K\u00E9o",
       "B\u00FAt d\u1EA1"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 xem gi\u1EDD?",
@@ -55,9 +37,7 @@
       "B\u00E0n ph\u00EDm",
       "\u0110\u1ED3ng h\u1ED3"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 g\u1ECDi \u0111i\u1EC7n?",
@@ -67,9 +47,7 @@
       "M\u00E1y in",
       "\u0110i\u1EC7n tho\u1EA1i"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 t\u1EA9y ch\u1EEF b\u00FAt ch\u00EC?",
@@ -79,9 +57,7 @@
       "G\u00F4m",
       "Dao"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 nghe nh\u1EA1c ri\u00EAng t\u01B0?",
@@ -91,9 +67,7 @@
       "Tai nghe",
       "K\u00E8n"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 ghi ch\u00E9p?",
@@ -102,10 +76,7 @@
       "N\u1ED3i \u0111\u1EA5t",
       "\u0110\u0129a CD",
       "Ch\u1EA3o"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 \u0111\u1EF1ng n\u01B0\u1EDBc mang theo?",
@@ -115,9 +86,7 @@
       "B\u00ECnh n\u01B0\u1EDBc",
       "T\u00FAi v\u1EA3i"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 g\u00F5 v\u0103n b\u1EA3n?",
@@ -127,9 +96,7 @@
       "B\u00E0n l\u00E0",
       "B\u00E0n ph\u00EDm"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 s\u1EA1c \u0111i\u1EC7n tho\u1EA1i?",
@@ -139,9 +106,7 @@
       "D\u00E2y th\u1EEBng",
       "C\u00E1p s\u1EA1c"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 m\u1EDF n\u1EAFp chai?",
@@ -151,9 +116,7 @@
       "\u0110\u1ED3 khui n\u1EAFp",
       "C\u1EDD l\u00EA"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 b\u1EA3o qu\u1EA3n \u0111\u1ED3 \u0103n l\u1EA1nh?",
@@ -163,9 +126,7 @@
       "L\u00F2 n\u01B0\u1EDBng",
       "T\u1EE7 l\u1EA1nh"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Khi v\u00E0o l\u1EDBp, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -174,10 +135,7 @@
       "N\u00F3i chuy\u1EC7n to",
       "\u0102n qu\u00E0",
       "Ch\u1EA1y nh\u1EA3y"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Khi qua \u0111\u01B0\u1EDDng, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -187,9 +145,7 @@
       "B\u1EA5t k\u1EF3 ch\u1ED7 n\u00E0o",
       "\u0110i gi\u1EEFa \u0111\u01B0\u1EDDng"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Khi \u0111\u1EBFn nh\u00E0 ng\u01B0\u1EDDi kh\u00E1c, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -199,9 +155,7 @@
       "La l\u1EDBn",
       "G\u00F5 c\u1EEDa/xin ph\u00E9p"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Khi \u0111i xe m\u00E1y, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -211,9 +165,7 @@
       "\u0110\u1ED9i m\u0169 b\u1EA3o hi\u1EC3m",
       "\u0110\u1ED9i m\u0169 len"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Khi ho, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -223,9 +175,7 @@
       "Quay sang ng\u01B0\u1EDDi kh\u00E1c",
       "Che mi\u1EC7ng"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Khi trong th\u01B0 vi\u1EC7n, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -234,10 +184,7 @@
       "N\u00F3i chuy\u1EC7n to",
       "B\u1EADt loa",
       "Ch\u1EA1y nh\u1EA3y"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Khi l\u00E0m r\u01A1i r\u00E1c n\u01A1i c\u00F4ng c\u1ED9ng, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -246,10 +193,7 @@
       "\u0110\u00E1 sang ch\u1ED7 kh\u00E1c",
       "Che l\u1EA1i",
       "\u0110\u1EC3 \u0111\u00F3"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Khi thang m\u00E1y \u0111\u00F4ng ng\u01B0\u1EDDi, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -258,10 +202,7 @@
       "\u0102n u\u1ED1ng",
       "Chen l\u1EA5n",
       "N\u00F3i to"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Khi th\u1EA5y ng\u01B0\u1EDDi gi\u00E0 mu\u1ED1n qua \u0111\u01B0\u1EDDng, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -271,9 +212,7 @@
       "Tr\u00EAu ch\u1ECDc",
       "Gi\u00FAp \u0111\u1EE1 khi an to\u00E0n"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Khi \u0111i h\u1ECDc mu\u1ED9n, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -283,9 +222,7 @@
       "Xin l\u1ED7i v\u00E0 xin ph\u00E9p",
       "L\u1EDD \u0111i"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -295,9 +232,7 @@
       "Em xin phep co cho em vao l\u1EDBp a.",
       "Em sin phep c\u00F4 cho em v\u00E0o l\u1EDBp \u1EA1."
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -307,9 +242,7 @@
       "Xin c\u1EA3m \u01A1n m\u1ECDi ng\u01B0\u1EDDi.",
       "Xin c\u1EA3m \u01A1n m\u1ECDi ng\u01B0\u1EDDi"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -319,9 +252,7 @@
       "Xin l\u1ED7i vi em d\u1EBFn mu\u1ED9n.",
       "Xin l\u1ED7i v\u00EC em \u0111\u1EBFn mu\u1ED9n."
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -331,9 +262,7 @@
       "Ch\u00FAc th\u1EA7y c\u00F4 m\u1ED9t ng\u00E0y t\u1ED1t l\u00E0nh.",
       "Ch\u00FAc th\u1EA7y c\u00F4 m\u1ED9t ng\u00E0y t\u1ED1t l\u00E0nh"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -343,9 +272,7 @@
       "B\u1EA1n c\u00F3 th\u1EC3 gi\u00FAp m\u00ECnh v\u1EDBi kh\u00F4ng?",
       "B\u1EA1n c\u00F3 th\u1EC3 gi\u00FAp m\u00ECnh v\u1EDBi kh\u00F4ng"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -354,10 +281,7 @@
       "Em h\u1EE9a se gi\u1EEF tr\u1EADt t\u1EF1.",
       "Em h\u1EE9a s\u1EBD gi\u1EEF tr\u1EADt t\u1EF1",
       "Em h\u1EE9a s\u1EBD gi\u1EEF tr\u1EADt t\u1EF1."
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -367,9 +291,7 @@
       "Kh\u00F4ng x\u1EA3 r\u00E1c n\u01A1i c\u00F4ng c\u1ED9ng.",
       "Khong xa rac noi cong c\u1ED9ng."
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -378,10 +300,7 @@
       "Em s\u1EBD v\u1EC1 \u0111\u00FAng gi\u1EDD \u1EA1.",
       "Em s\u1EBD v\u1EC1 \u0111\u00FAng gi\u1EDD \u1EA1",
       "Em se v\u1EC1 dung gi\u1EDD a."
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -390,10 +309,7 @@
       "Chung em xin phep b\u1EAFt d\u1EA7u.",
       "Ch\u00FAng em xin ph\u00E9p b\u1EAFt \u0111\u1EA7u",
       "Ch\u00FAng em sin phep b\u1EAFt \u0111\u1EA7u."
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -403,9 +319,7 @@
       "C\u1EA3m \u01A1n b\u1EA1n v\u00EC \u0111\u00E3 gi\u00FAp \u0111\u1EE1.",
       "C\u1EA3m \u01A1n b\u1EA1n v\u00EC \u0111\u00E3 gi\u00FAp \u0111\u1EE1"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng h\u1ECDc t\u1EADp:",
@@ -415,9 +329,7 @@
       "Ch\u1EA3o",
       "Th\u01B0\u1EDBc"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng h\u1ECDc t\u1EADp:",
@@ -427,9 +339,7 @@
       "N\u1ED3i",
       "T\u1EA9y"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng h\u1ECDc t\u1EADp:",
@@ -439,9 +349,7 @@
       "Ch\u1ED5i",
       "B\u00FAt ch\u00EC"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng h\u1ECDc t\u1EADp:",
@@ -451,9 +359,7 @@
       "N\u1ED3i",
       "B\u00FAt bi"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng nh\u00E0 b\u1EBFp:",
@@ -463,9 +369,7 @@
       "V\u1EDF",
       "Th\u01B0\u1EDBc"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng nh\u00E0 b\u1EBFp:",
@@ -475,9 +379,7 @@
       "Ch\u1EA3o",
       "V\u1EDF"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng nh\u00E0 b\u1EBFp:",
@@ -487,9 +389,7 @@
       "Mu\u00F4i",
       "Th\u01B0\u1EDBc"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng nh\u00E0 b\u1EBFp:",
@@ -499,9 +399,7 @@
       "B\u00FAt",
       "Dao"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m ph\u01B0\u01A1ng ti\u1EC7n giao th\u00F4ng:",
@@ -511,9 +409,7 @@
       "Xe \u0111\u1EA1p",
       "C\u00E1i k\u00E9o"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m ph\u01B0\u01A1ng ti\u1EC7n giao th\u00F4ng:",
@@ -523,9 +419,7 @@
       "Xe m\u00E1y",
       "B\u00E0n"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m ph\u01B0\u01A1ng ti\u1EC7n giao th\u00F4ng:",
@@ -534,10 +428,7 @@
       "C\u00E1i k\u00E9o",
       "Gh\u1EBF",
       "B\u00E0n"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m ph\u01B0\u01A1ng ti\u1EC7n giao th\u00F4ng:",
@@ -547,9 +438,7 @@
       "C\u00E1i k\u00E9o",
       "T\u00E0u h\u1ECFa"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng v\u1EC7 sinh:",
@@ -559,9 +448,7 @@
       "Qu\u1EA1t",
       "X\u00E0 ph\u00F2ng"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng v\u1EC7 sinh:",
@@ -571,9 +458,7 @@
       "B\u00E0n ch\u1EA3i",
       "\u0110i\u1EC1u h\u00F2a"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng v\u1EC7 sinh:",
@@ -582,10 +467,7 @@
       "M\u00E1y in",
       "\u0110i\u1EC1u h\u00F2a",
       "Qu\u1EA1t"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng v\u1EC7 sinh:",
@@ -595,9 +477,7 @@
       "N\u01B0\u1EDBc s\u00FAc mi\u1EC7ng",
       "M\u00E1y in"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng c\u00E1 nh\u00E2n:",
@@ -606,10 +486,7 @@
       "B\u1EBFp ga",
       "M\u00E1y gi\u1EB7t",
       "T\u1EE7 l\u1EA1nh"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng c\u00E1 nh\u00E2n:",
@@ -619,9 +496,7 @@
       "M\u00E1y gi\u1EB7t",
       "G\u01B0\u01A1ng"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng c\u00E1 nh\u00E2n:",
@@ -630,10 +505,7 @@
       "B\u1EBFp ga",
       "M\u00E1y gi\u1EB7t",
       "T\u1EE7 l\u1EA1nh"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng c\u00E1 nh\u00E2n:",
@@ -643,9 +515,7 @@
       "T\u1EE7 l\u1EA1nh",
       "B\u1EBFp ga"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o ph\u00F9 h\u1EE3p \u0111\u1EC3 \u0111\u00E1nh r\u0103ng?",
@@ -655,9 +525,7 @@
       "L\u01B0\u1EE3c",
       "B\u00E0n ch\u1EA3i"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "V\u1EADt n\u00E0o b\u1EA1n n\u00EAn d\u00F9ng \u0111\u1EC3 che m\u01B0a?",
@@ -667,9 +535,7 @@
       "M\u0169 len",
       "\u00D4"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "N\u00EAn gi\u1EEF tr\u1EADt t\u1EF1 trong l\u1EDBp h\u1ECDc.",
@@ -679,9 +545,7 @@
       "Ch\u1EA1y nh\u1EA3y",
       "Gi\u1EEF tr\u1EADt t\u1EF1"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 \u0111\u00E1nh r\u0103ng?",
@@ -691,9 +555,7 @@
       "L\u01B0\u1EE3c",
       "B\u00E0n ch\u1EA3i"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 mang s\u00E1ch v\u1EDF?",
@@ -702,10 +564,7 @@
       "B\u00ECnh hoa",
       "N\u1ED3i",
       "G\u1ED1i"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 che m\u01B0a?",
@@ -715,9 +574,7 @@
       "\u00D4",
       "G\u0103ng tay"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 c\u1EAFt gi\u1EA5y?",
@@ -727,9 +584,7 @@
       "\u0110\u0169a",
       "B\u00FAt d\u1EA1"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 xem gi\u1EDD?",
@@ -739,9 +594,7 @@
       "Radio",
       "B\u00E0n ph\u00EDm"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 g\u1ECDi \u0111i\u1EC7n?",
@@ -751,9 +604,7 @@
       "M\u00E1y \u1EA3nh",
       "N\u1ED3i c\u01A1m"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 t\u1EA9y ch\u1EEF b\u00FAt ch\u00EC?",
@@ -763,9 +614,7 @@
       "Chu\u1ED9t m\u00E1y t\u00EDnh",
       "K\u1EB9p gi\u1EA5y"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 nghe nh\u1EA1c ri\u00EAng t\u01B0?",
@@ -775,9 +624,7 @@
       "Loa to",
       "Tai nghe"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 ghi ch\u00E9p?",
@@ -787,9 +634,7 @@
       "\u0110\u0129a CD",
       "Ch\u1EA3o"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 \u0111\u1EF1ng n\u01B0\u1EDBc mang theo?",
@@ -799,9 +644,7 @@
       "B\u00ECnh n\u01B0\u1EDBc",
       "H\u1ED9p b\u00FAt"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 g\u00F5 v\u0103n b\u1EA3n?",
@@ -810,10 +653,7 @@
       "B\u00E0n l\u00E0",
       "Ch\u1ED5i",
       "Qu\u1EA1t tr\u1EA7n"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 s\u1EA1c \u0111i\u1EC7n tho\u1EA1i?",
@@ -823,9 +663,7 @@
       "C\u00E1p s\u1EA1c",
       "B\u0103ng d\u00EDnh"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 m\u1EDF n\u1EAFp chai?",
@@ -835,9 +673,7 @@
       "\u0110\u1ED3 khui n\u1EAFp",
       "K\u00ECm"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "D\u1EE5ng c\u1EE5 n\u00E0o d\u00F9ng \u0111\u1EC3 b\u1EA3o qu\u1EA3n \u0111\u1ED3 \u0103n l\u1EA1nh?",
@@ -846,10 +682,7 @@
       "L\u00F2 n\u01B0\u1EDBng",
       "B\u1EBFp ga",
       "B\u1EBFp t\u1EEB"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Khi v\u00E0o l\u1EDBp, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -859,9 +692,7 @@
       "Ch\u00E0o th\u1EA7y c\u00F4",
       "\u0102n qu\u00E0"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Khi qua \u0111\u01B0\u1EDDng, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -871,9 +702,7 @@
       "\u0110i gi\u1EEFa \u0111\u01B0\u1EDDng",
       "\u0110i theo v\u1EA1ch k\u1EBB"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Khi \u0111\u1EBFn nh\u00E0 ng\u01B0\u1EDDi kh\u00E1c, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -883,9 +712,7 @@
       "La l\u1EDBn",
       "N\u00E9m \u0111\u1ED3"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Khi \u0111i xe m\u00E1y, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -894,10 +721,7 @@
       "Kh\u00F4ng \u0111\u1ED9i g\u00EC",
       "\u0110\u1ED9i m\u0169 l\u01B0\u1EE1i trai",
       "\u0110\u1ED9i m\u0169 len"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Khi ho, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -907,9 +731,7 @@
       "Ho th\u1EADt to",
       "Kh\u00F4ng l\u00E0m g\u00EC"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Khi trong th\u01B0 vi\u1EC7n, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -919,9 +741,7 @@
       "B\u1EADt loa",
       "Gi\u1EEF y\u00EAn l\u1EB7ng"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Khi l\u00E0m r\u01A1i r\u00E1c n\u01A1i c\u00F4ng c\u1ED9ng, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -931,9 +751,7 @@
       "Nh\u1EB7t l\u00EAn b\u1ECF \u0111\u00FAng ch\u1ED7",
       "Che l\u1EA1i"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Khi thang m\u00E1y \u0111\u00F4ng ng\u01B0\u1EDDi, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -943,9 +761,7 @@
       "N\u00F3i to",
       "\u0110\u1EE9ng g\u1ECDn, nh\u01B0\u1EDDng l\u1ED1i"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Khi th\u1EA5y ng\u01B0\u1EDDi gi\u00E0 mu\u1ED1n qua \u0111\u01B0\u1EDDng, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -954,10 +770,7 @@
       "H\u00F2 h\u00E9t",
       "B\u1ECF qua",
       "Tr\u00EAu ch\u1ECDc"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Khi \u0111i h\u1ECDc mu\u1ED9n, vi\u1EC7c n\u00E0o \u0111\u00FAng?",
@@ -967,9 +780,7 @@
       "L\u1EDD \u0111i",
       "Xin l\u1ED7i v\u00E0 xin ph\u00E9p"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -978,10 +789,7 @@
       "Em xin ph\u00E9p c\u00F4 cho em v\u00E0o l\u1EDBp \u1EA1",
       "Em sin phep c\u00F4 cho em v\u00E0o l\u1EDBp \u1EA1.",
       "Em xin phep co cho em vao l\u1EDBp a."
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -990,10 +798,7 @@
       "Xin cam on moi ngu\u1EDDi.",
       "Xin c\u1EA3m \u01A1n m\u1ECDi ng\u01B0\u1EDDi",
       "Sin c\u1EA3m \u01A1n m\u1ECDi ng\u01B0\u1EDDi."
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -1003,9 +808,7 @@
       "Xin l\u1ED7i vi em d\u1EBFn mu\u1ED9n.",
       "Sin l\u1ED5i vi em \u0111\u1EBFn mu\u1ED9n."
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -1015,9 +818,7 @@
       "Ch\u00FAc th\u1EA7y c\u00F4 m\u1ED9t ng\u00E0y t\u1ED1t l\u00E0nh.",
       "Ch\u00FAc th\u1EA7y c\u00F4 m\u1ED9t ng\u00E0y t\u1ED1t l\u00E0nh."
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -1027,9 +828,7 @@
       "B\u1EA1n c\u00F3 th\u1EC3 gi\u00FAp m\u00ECnh v\u1EDBi kh\u00F4ng?",
       "B\u1EA1n c\u00F3 th\u1EC3 gi\u00FAp m\u00ECnh v\u1EDBi kh\u00F4ng?"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -1039,9 +838,7 @@
       "Em h\u1EE9a se gi\u1EEF tr\u1EADt t\u1EF1.",
       "Em h\u1EE9a s\u1EBD gi\u1EEF tr\u1EADt t\u1EF1."
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -1051,9 +848,7 @@
       "Kh\u00F4ng x\u1EA3 r\u00E1c n\u01A1i c\u00F4ng c\u1ED9ng.",
       "Kh\u00F4ng x\u1EA3 r\u00E1c n\u01A1i c\u00F4ng c\u1ED9ng"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -1063,9 +858,7 @@
       "Em s\u1EBD v\u1EC1 \u0111\u00FAng gi\u1EDD \u1EA1.",
       "Em s\u1EBD v\u1EC1 \u0111\u00FAng gi\u1EDD \u1EA1"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -1075,9 +868,7 @@
       "Ch\u00FAng em xin ph\u00E9p b\u1EAFt \u0111\u1EA7u.",
       "Ch\u00FAng em xin ph\u00E9p b\u1EAFt \u0111\u1EA7u"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn c\u00E2u vi\u1EBFt \u0111\u00FAng ch\u00EDnh t\u1EA3/l\u1ECBch s\u1EF1:",
@@ -1087,9 +878,7 @@
       "C\u1EA3m \u01A1n b\u1EA1n v\u00EC \u0111\u00E3 gi\u00FAp \u0111\u1EE1.",
       "C\u1EA3m \u01A1n b\u1EA1n vi \u0111\u00E3 gi\u00FAp \u0111\u1EE1."
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng h\u1ECDc t\u1EADp:",
@@ -1099,9 +888,7 @@
       "Ch\u1EA3o",
       "Th\u01B0\u1EDBc"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng h\u1ECDc t\u1EADp:",
@@ -1111,9 +898,7 @@
       "T\u1EA9y",
       "Ch\u1ED5i"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng h\u1ECDc t\u1EADp:",
@@ -1123,9 +908,7 @@
       "Ch\u1EA3o",
       "N\u1ED3i"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng h\u1ECDc t\u1EADp:",
@@ -1135,9 +918,7 @@
       "Ch\u1EA3o",
       "B\u00FAt bi"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng nh\u00E0 b\u1EBFp:",
@@ -1147,9 +928,7 @@
       "N\u1ED3i",
       "V\u1EDF"
     ],
-    "AnswerIndex": 2,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 2
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng nh\u00E0 b\u1EBFp:",
@@ -1159,9 +938,7 @@
       "B\u00FAt",
       "Ch\u1EA3o"
     ],
-    "AnswerIndex": 3,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 3
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng nh\u00E0 b\u1EBFp:",
@@ -1171,9 +948,7 @@
       "V\u1EDF",
       "B\u00FAt"
     ],
-    "AnswerIndex": 1,
-    "Tips": null,
-    "Answer": null
+    "AnswerIndex": 1
   },
   {
     "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m \u0111\u1ED3 d\u00F9ng nh\u00E0 b\u1EBFp:",
@@ -1182,9 +957,15 @@
       "B\u00FAt",
       "Th\u01B0\u1EDBc",
       "V\u1EDF"
-    ],
-    "AnswerIndex": 0,
-    "Tips": null,
-    "Answer": null
+    ]
+  },
+  {
+    "Q": "Ch\u1ECDn m\u1ED9t t\u1EEB thu\u1ED9c nh\u00F3m ph\u01B0\u01A1ng ti\u1EC7n giao th\u00F4ng:",
+    "Options": [
+      "Xe \u0111\u1EA1p",
+      "B\u00E0n",
+      "C\u00E1i k\u00E9o",
+      "Gh\u1EBF"
+    ]
   }
 ]

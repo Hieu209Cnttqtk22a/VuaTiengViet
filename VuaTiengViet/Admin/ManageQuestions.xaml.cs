@@ -6,6 +6,7 @@ using System.ComponentModel;
 using System.IO;
 using System.Linq;
 using System.Text.Json;
+using System.Text.Json.Serialization;
 using System.Windows;
 using System.Windows.Controls;
 using VuaTiengViet.DomainModels;
@@ -23,7 +24,8 @@ namespace VuaTiengViet.Admin
 
         private readonly JsonSerializerOptions _serializerOptions = new()
         {
-            WriteIndented = true
+            WriteIndented = true,
+            DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
         };
 
         public ManageQuestions()
@@ -405,18 +407,28 @@ namespace VuaTiengViet.Admin
 
             var q = new Question
             {
-                Q = QuestionText?.Trim(),
-                Options = isVong2 ? null : new[]
+                Q = QuestionText?.Trim()
+            };
+
+            if (isVong2)
+            {
+                // Vòng 2: chỉ có Q, Answer, Tips
+                q.Answer = string.IsNullOrWhiteSpace(AnswerText) ? null : AnswerText.Trim();
+                q.Tips = string.IsNullOrWhiteSpace(Tips) ? null : Tips.Trim();
+                q.AnswerIndex = 0; // Sẽ bị ignore vì JsonIgnore(WhenWritingDefault)
+            }
+            else
+            {
+                // Vòng 1: có Q, Options, AnswerIndex
+                q.Options = new[]
                 {
                     Option1?.Trim() ?? string.Empty,
                     Option2?.Trim() ?? string.Empty,
                     Option3?.Trim() ?? string.Empty,
                     Option4?.Trim() ?? string.Empty
-                },
-                AnswerIndex = isVong2 ? 0 : Math.Max(0, Math.Min(3, AnswerIndex)),
-                Answer = string.IsNullOrWhiteSpace(AnswerText) ? null : AnswerText.Trim(),
-                Tips = string.IsNullOrWhiteSpace(Tips) ? null : Tips.Trim()
-            };
+                };
+                q.AnswerIndex = Math.Max(0, Math.Min(3, AnswerIndex));
+            }
 
             return q;
         }

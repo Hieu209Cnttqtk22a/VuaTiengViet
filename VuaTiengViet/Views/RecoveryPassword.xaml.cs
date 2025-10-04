@@ -9,6 +9,7 @@ using System.Windows;
 using System.Windows.Input;
 using VuaTiengViet.Services;
 using VuaTiengViet.DomainModels;
+using Microsoft.Extensions.Configuration;
 
 namespace VuaTiengViet.Views
 {
@@ -20,16 +21,22 @@ namespace VuaTiengViet.Views
         }
 
         // =====================  SMTP CONFIG  =====================
-        private static readonly SmtpConfig SmtpCfg = new SmtpConfig
+        // Load SMTP configuration from appsettings.json instead of hardcoding
+        private static SmtpConfig GetSmtpConfig()
         {
-            Host = "smtp.gmail.com",
-            Port = 587,
-            UseSsl = true,
-            Username = "svmc1122@gmail.com",     // <-- ĐỔI
-            Password = "vrchbhohngzemahw",       // <-- ĐỔI (App Password)
-            FromEmail = "svmc1122@gmail.com",    // <-- ĐỔI
-            FromDisplay = "Support"
-        };
+            try
+            {
+                var builder = new ConfigurationBuilder()
+                    .SetBasePath(AppDomain.CurrentDomain.BaseDirectory)
+                    .AddJsonFile("appsettings.json", optional: true, reloadOnChange: true);
+                var configuration = builder.Build();
+                return configuration.GetSection("Smtp").Get<SmtpConfig>() ?? new SmtpConfig();
+            }
+            catch
+            {
+                return new SmtpConfig();
+            }
+        }
 
         // =====================  UI HANDLER  =====================
         private async void OnSendClick(object sender, RoutedEventArgs e)
@@ -100,20 +107,30 @@ namespace VuaTiengViet.Views
         {
             const string appName = "VuaTiengViet";
             var bodyHtml = BuildHtmlEmail(appName, newPassword);
+            
+            var smtpCfg = GetSmtpConfig();
+            
+            // Validate SMTP configuration
+            if (string.IsNullOrEmpty(smtpCfg.Username) || string.IsNullOrEmpty(smtpCfg.Password))
+            {
+                throw new InvalidOperationException(
+                    "SMTP chưa được cấu hình. Vui lòng cập nhật file appsettings.json với thông tin email hợp lệ.");
+            }
 
             using var msg = new MailMessage
             {
-                From = new MailAddress(SmtpCfg.FromEmail, SmtpCfg.FromDisplay),
-                Subject = "Khôi phục mật khẩu",
+                From = new MailAddress(smtpCfg.FromEmail, smtpCfg.FromDisplay),
+                Subject = "Khôi phục mật khẩu - " + appName,
                 Body = bodyHtml,
                 IsBodyHtml = true
             };
             msg.To.Add(toEmail);
 
-            using var client = new SmtpClient(SmtpCfg.Host, SmtpCfg.Port)
+            using var client = new SmtpClient(smtpCfg.Host, smtpCfg.Port)
             {
-                EnableSsl = SmtpCfg.UseSsl,
-                Credentials = new NetworkCredential(SmtpCfg.Username, SmtpCfg.Password)
+                EnableSsl = smtpCfg.UseSsl,
+                Credentials = new NetworkCredential(smtpCfg.Username, smtpCfg.Password),
+                Timeout = 10000 // 10 second timeout
             };
             await client.SendMailAsync(msg);
         }

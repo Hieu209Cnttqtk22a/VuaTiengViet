@@ -118,3 +118,4 @@ C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj
 C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj\Debug\net8.0-windows\VuaTiengViet.pdb
 C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj\Debug\net8.0-windows\VuaTiengViet.genruntimeconfig.cache
 C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj\Debug\net8.0-windows\ref\VuaTiengViet.dll
+C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\bin\Debug\net8.0-windows\appsettings.json

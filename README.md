@@ -15,6 +15,8 @@
 
 **VuaTiengViet** là một ứng dụng game trí tuệ tiếng Việt được phát triển bằng WPF .NET 8.0. Game mang đến trải nghiệm học tập và giải trí thú vị thông qua các câu hỏi về tiếng Việt với nhiều mức độ khó khác nhau.
 
+> **⚠️ Lưu ý về Windows Defender**: Đây là ứng dụng giáo dục hợp pháp. Nếu Windows Defender cảnh báo, vui lòng thêm vào danh sách ngoại lệ. Ứng dụng chỉ truy cập file dữ liệu game local và không thu thập thông tin cá nhân.
+
 ## ✨ Tính Năng Chính
 
 ### 🎮 Game Play
@@ -25,8 +27,8 @@
 - **Gợi Ý (Tips)**: Hỗ trợ người chơi khi gặp khó khăn
 
 ### 👤 Quản Lý Người Dùng
-- **Đăng Ký/Đăng Nhập**: Hệ thống xác thực người dùng an toàn với OTP email
-- **Khôi Phục Mật Khẩu**: Tính năng lấy lại mật khẩu qua email
+- **Đăng Ký/Đăng Nhập**: Hệ thống xác thực người dùng an toàn
+- **Khôi Phục Mật Khẩu**: Tính năng lấy lại mật khẩu qua email (cần cấu hình SMTP)
 - **Hồ Sơ Cá Nhân**: Xem và chỉnh sửa thông tin người dùng
 - **Bảng Xếp Hạng**: Theo dõi thứ hạng và thành tích
 
@@ -35,6 +37,13 @@
 - **Quản Lý Câu Hỏi**: Thêm, sửa, xóa câu hỏi theo từng vòng và độ khó
 - **Quản Lý Người Dùng**: Quản lý tài khoản người chơi
 - **Thống Kê**: Xem báo cáo và thống kê hệ thống
+
+## 🔒 Bảo Mật & Quyền Riêng Tư
+
+- **Dữ liệu local**: Tất cả dữ liệu game được lưu trữ local trong thư mục Data
+- **Không thu thập thông tin**: Ứng dụng KHÔNG gửi dữ liệu người dùng đi đâu
+- **Email tùy chọn**: Tính năng email chỉ dùng để khôi phục mật khẩu (cần cấu hình)
+- **Mã nguồn mở**: Code có thể được kiểm tra và xác minh
 
 ## 🏗️ Kiến Trúc Kỹ Thuật
 
@@ -45,8 +54,8 @@
 - **Dependency Injection**: Microsoft.Extensions.DependencyInjection
 
 ### Backend & Database
-- **Database**: SQLite với Microsoft.Data.Sqlite
-- **Data Migration**: Tự động migrate từ JSON sang SQLite
+- **Database**: SQLite với Microsoft.Data.Sqlite (local storage cho game saves)
+- **Data Migration**: Tự động migrate từ JSON sang SQLite cho backward compatibility
 - **Audio**: NAudio cho xử lý âm thanh
 - **JSON Processing**: Newtonsoft.Json
 
