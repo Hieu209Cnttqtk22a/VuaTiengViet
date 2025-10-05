@@ -1,10 +1,11 @@
 ﻿<Window x:Class="VuaTiengViet.Admin.ManageUser"
-        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Quản lý người chơi"
-        Width="980" Height="580"
-        WindowStartupLocation="CenterOwner"
-        Background="#F8FAFC">
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Quản lý người chơi"
+    Width="980" Height="580"
+    WindowStartupLocation="CenterOwner"
+    WindowState="Maximized"
+    Background="#F8FAFC">
 
     <Window.Resources>
         <SolidColorBrush x:Key="Surface" Color="#FFFFFFFF"/>
@@ -23,6 +24,20 @@
             <Setter Property="Height" Value="32"/>
             <Setter Property="Padding" Value="14,4"/>
             <Setter Property="Margin" Value="0,0,8,0"/>
+        </Style>
+
+        <!-- Centered cell display for numeric columns -->
+        <Style x:Key="CenterCellTextBlock" TargetType="TextBlock">
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="TextAlignment" Value="Center" />
+        </Style>
+
+        <!-- Centered editing TextBox for numeric columns -->
+        <Style x:Key="CenterEditingTextBox" TargetType="TextBox">
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+            <Setter Property="Padding" Value="2" />
         </Style>
 
         <!-- Radio “User” tự checked khi IsAdmin == false (không cần converter) -->
@@ -111,10 +126,29 @@
                                         Width="1.4*"/>
                     <DataGridTextColumn Header="Coins"
                                         Binding="{Binding Coins, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                                        Width="100"/>
+                                        Width="100"
+                                        ElementStyle="{StaticResource CenterCellTextBlock}"
+                                        EditingElementStyle="{StaticResource CenterEditingTextBox}" />
                     <DataGridTextColumn Header="HighestScore"
                                         Binding="{Binding HighestScore, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                                        Width="120"/>
+                                        Width="120"
+                                        ElementStyle="{StaticResource CenterCellTextBlock}"
+                                        EditingElementStyle="{StaticResource CenterEditingTextBox}" />
+                    <DataGridTextColumn Header="Điểm Dễ"
+                                        Binding="{Binding HighestScoreEasy, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                        Width="100"
+                                        ElementStyle="{StaticResource CenterCellTextBlock}"
+                                        EditingElementStyle="{StaticResource CenterEditingTextBox}" />
+                    <DataGridTextColumn Header="Điểm Trung Bình"
+                                        Binding="{Binding HighestScoreNormal, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                        Width="120"
+                                        ElementStyle="{StaticResource CenterCellTextBlock}"
+                                        EditingElementStyle="{StaticResource CenterEditingTextBox}" />
+                    <DataGridTextColumn Header="Điểm Khó"
+                                        Binding="{Binding HighestScoreHard, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                        Width="100"
+                                        ElementStyle="{StaticResource CenterCellTextBlock}"
+                                        EditingElementStyle="{StaticResource CenterEditingTextBox}" />
 
                     <!-- Vai trò: User/Admin -->
                     <DataGridTemplateColumn Header="Role" Width="180">

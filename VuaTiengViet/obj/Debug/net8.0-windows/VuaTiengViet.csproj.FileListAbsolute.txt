@@ -35,7 +35,6 @@ C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj
 C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\obj\Debug\net8.0-windows\VuaTiengViet.pdb
 C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\bin\Debug\net8.0-windows\Assets\logo.png
 C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\bin\Debug\net8.0-windows\Assets\README.md
-C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\bin\Debug\net8.0-windows\appsettings.json
 C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\bin\Debug\net8.0-windows\VuaTiengViet.exe
 C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\bin\Debug\net8.0-windows\VuaTiengViet.deps.json
 C:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\bin\Debug\net8.0-windows\VuaTiengViet.runtimeconfig.json

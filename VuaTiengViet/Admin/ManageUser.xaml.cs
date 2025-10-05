@@ -121,6 +121,9 @@ namespace VuaTiengViet.Admin
                         IsAdmin = u?.IsAdmin ?? false,
                         Coins = p?.Coins ?? 0,
                         HighestScore = p?.HighestScore ?? 0,
+                        HighestScoreEasy = p?.HighestScoreEasy ?? 0,
+                        HighestScoreNormal = p?.HighestScoreNormal ?? 0,
+                        HighestScoreHard = p?.HighestScoreHard ?? 0,
 
                         // Không cho tick/xóa tài khoản đang đăng nhập
                         CanDelete = !string.Equals(email, _currentEmail, OrdIgnore)
@@ -247,6 +250,9 @@ namespace VuaTiengViet.Admin
                     p.Username = (r.Username ?? "").Trim();
                     p.Coins = r.Coins;
                     p.HighestScore = r.HighestScore;
+                    p.HighestScoreEasy = r.HighestScoreEasy;
+                    p.HighestScoreNormal = r.HighestScoreNormal;
+                    p.HighestScoreHard = r.HighestScoreHard;
                     p.UpdatedUtc = DateTime.UtcNow;
                 }
 
@@ -332,6 +338,9 @@ namespace VuaTiengViet.Admin
                 IsAdmin = false,
                 Coins = 0,
                 HighestScore = 0,
+                HighestScoreEasy = 0,
+                HighestScoreNormal = 0,
+                HighestScoreHard = 0,
                 CanDelete = true
             };
 
@@ -374,6 +383,9 @@ namespace VuaTiengViet.Admin
         public bool IsAdmin { get; set; }
         public int Coins { get; set; }
         public int HighestScore { get; set; }
+        public int HighestScoreEasy { get; set; }
+        public int HighestScoreNormal { get; set; }
+        public int HighestScoreHard { get; set; }
 
         // checkbox chọn để xóa
         public bool IsSelectedForDelete

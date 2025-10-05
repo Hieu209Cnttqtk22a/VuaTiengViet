@@ -1,11 +1,12 @@
 ﻿<Window x:Class="VuaTiengViet.Admin.AdminPanelWindow"
-        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Vua Tiếng Việt — Admin"
-        Width="560" Height="420"
-        WindowStartupLocation="CenterOwner"
-        ResizeMode="NoResize"
-        Background="#F8FAFC">
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Vua Tiếng Việt — Admin"
+    Width="560" Height="420"
+    WindowStartupLocation="CenterOwner"
+    WindowState="Maximized"
+    ResizeMode="NoResize"
+    Background="#F8FAFC">
 
     <!-- Styles tối giản -->
     <Window.Resources>
