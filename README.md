@@ -374,12 +374,3 @@ Nâng cấp ưu tiên:
 - Admin: `Admin/ManageUser.xaml.cs`, `Admin/ManageQuestions.xaml.cs`
 - Utils converters: `Utils/*.cs`
 
----
-
-## 15. Kết luận & bước tiếp theo
-Tôi đã tạo tài liệu `DOC_API_REFERENCE.md` (file này). Nội dung trên là bản mô tả chi tiết các API/hàm/feature chính và vị trí trong project. Gợi ý tiếp theo tôi có thể làm cho bạn (chọn 1 trong):
-- Tạo test unit cho `AuthStore` & `PlayerDataStore` (tạo test project + tests cơ bản) và chạy.
-- Triển khai hashing password migration (migrate DB & update AuthStore).
-- Viết script import CSV questions (dùng CsvHelper) và giao diện trong `ManageQuestions`.
-
-Bạn muốn tôi làm bước nào tiếp theo?
