@@ -390,112 +390,105 @@ Bạn muốn tôi làm bước nào tiếp theo?
 
 Phần này mô tả các thuật toán chính đang được sử dụng trong project, các lựa chọn thiết kế thuật toán hiện tại, phân tích độ phức tạp, và đề xuất cải tiến (với pseudocode khi hữu ích). Mục tiêu: giúp bạn hiểu rõ hơn về mặt kỹ thuật, tối ưu hoá hiệu năng, dễ bảo trì và mở rộng.
 
-1) Chọn & phân phối câu hỏi (Vòng 1)
- - Hiện trạng: Vong1ViewModel tải 3 pool (easy/normal/hard), hợp nhất vào `_allQuestions` (unique theo KeyFor), sau đó áp phân phối (_distEasy/_distNormal/_distHard) và dùng các hàm SampleDistinct / TakeFromPoolsDistinct để lấy bộ câu không trùng.
- - Thuật toán chính: lấy mẫu ngẫu nhiên không lặp (sampling without replacement) từ nhiều nguồn ưu tiên.
- - Độ phức tạp: tạo danh sách union O(N) (N = tổng câu), sau đó shuffle O(N) hoặc sampling O(k) cho k câu cần lấy. Tổng O(N) chuẩn bị + O(k) lấy mẫu.
- - Vấn đề & cải tiến:
-   * Với pool lớn, đọc toàn bộ JSON vào memory có thể tốn bộ nhớ. Cải tiến: stream đọc JSON và build index/metadata (ví dụ: chỉ giữ key + offset trên đĩa) để sample bằng phương pháp reservoir sampling hoặc bằng chọn ngẫu nhiên chỉ những mục cần thiết.
-   * Để đảm bảo không lặp qua nhiều lượt chơi, duy trì metadata sử dụng Bloom filter hoặc hash set nhưng lưu trên disk (cache) để tránh chọn lại toàn bộ các câu đã xuất hiện gần đây.
- - Pseudocode (simple sampling without replacement):
-   ```text
-   function sampleDistinct(sourceList, count, excludeSet):
-       pool = [x in sourceList if KeyFor(x) not in excludeSet]
-       if pool.size <= count: return pool
-       // Fisher-Yates partial shuffle
-       for i in 0..count-1:
-           j = random(i, pool.size-1)
-           swap(pool[i], pool[j])
-       return pool[0..count-1]
-   ```
+## 1) Chọn & phân phối câu hỏi (Vòng 1)
+- Ý tưởng chính: từ 3 "hồ" câu (dễ / trung bình / khó) ta cần lấy một bộ câu cho 1 ván theo tỉ lệ cố định, và đảm bảo không chọn trùng.
+- Khi dùng: lúc bắt đầu ván Vòng 1 để tạo danh sách câu chơi.
+- Cách hoạt động (thông thường): gộp các câu lại, rồi theo tỉ lệ (ví dụ 15 dễ, 5 trung bình, 0 khó) chọn ngẫu nhiên từng khối. Khi chọn, loại bỏ câu đã chọn để không lặp.
+- Ví dụ: bạn có 3 túi kẹo (A, B, C). Muốn lấy tổng 20 viên: lấy 15 từ A, 5 từ B. Mỗi lần lấy thì bỏ viên đã lấy khỏi túi.
+- Lưu ý: nếu kho lớn, đọc toàn bộ file JSON vào bộ nhớ có thể tốn. Có thể dùng streaming hoặc indexing để lấy mẫu mà không nạp hết.
 
-2) Xáo trộn & sắp xếp (Shuffle)
- - Hiện trạng: shuffle dùng LINQ OrderBy(_ => rng.Next()) ở một số nơi và Fisher-Yates cho shuffle nội bộ.
- - Độ phức tạp: Fisher-Yates O(n), OrderBy-rng O(n log n) (không tối ưu) — nên thống nhất dùng Fisher-Yates khi cần shuffle thực sự.
- - Đề xuất: thay thế mọi OrderBy(_ => rng.Next()) bằng Fisher-Yates để đảm bảo hiệu năng và phân bố ngẫu nhiên đúng.
+---
 
-3) Timer & loop game (~60 FPS)
- - Hiện trạng: DispatcherTimer interval ~16ms (60FPS) để cập nhật RemainingSeconds, vẽ hiệu ứng mượt.
- - Lưu ý thuật toán: cập nhật dựa trên delta-time (DateTime.Now - lastTick) để đảm bảo tính chính xác khi Tick bị gián đoạn.
- - Độ phức tạp: O(1) mỗi tick; cần đảm bảo xử lý nhẹ trong tick (không block UI thread).
- - Cải tiến: di chuyển tính toán nặng (ví dụ logging/analytics) ra background thread; throttle các cập nhật UI (ví dụ cập nhật text chỉ mỗi 100ms thay vì mọi tick).
+## 2) Xáo trộn (Shuffle)
+- Ý tưởng chính: đảo thứ tự phần tử để tạo ngẫu nhiên thực sự.
+- Khi dùng: trộn danh sách câu, trộn đáp án...
+- Cách hoạt động (đơn giản): dùng Fisher–Yates: duyệt dãy, với mỗi vị trí i chọn một vị trí j ngẫu nhiên trong phần còn lại và đổi chỗ.
+- Pseudocode ngắn:
+  - for i from 0 to n-1:
+  -    j = random(i..n-1)
+  -    swap(a[i], a[j])
+- Lưu ý: tránh dùng OrderBy(x => rng.Next()) vì chậm hơn và không tối ưu.
 
-4) 50:50 (FiftyFifty) và loại đáp án
- - Hiện trạng: hàm FiftyFifty chọn 2 đáp án sai để disable; thực thi trên OptionStates array.
- - Thuật toán: chọn ngẫu nhiên 2 index khác đáp án đúng.
- - Pseudocode:
-   ```text
-   function fiftyFifty(correctIndex, optionsCount=4):
-       candidates = [i for i in 0..optionsCount-1 if i != correctIndex]
-       shuffle(candidates)
-       disabled = candidates[0..(candidatesToDisable-1)]
-       return disabled
-   ```
- - Độ phức tạp: O(m) where m = optionsCount (thường 4)
+---
 
-5) AI assist (Vòng 2)
- - Hiện trạng: UseAI() tìm ký tự phù hợp chưa dùng (Characters where !IsTaken && Value == needed) và push vào answer; nếu >60% filled thì auto-skip.
- - Thuật toán: greedy chọn ký tự có OriginalIndex nhỏ nhất (hoặc khác) để duy trì tính ổn định giao diện.
- - Phân tích: O(c) per use (c = số ký tự trong pool, thường nhỏ). Chi phí coins được kiểm tra trước.
- - Cải tiến: nếu cần AI phức tạp hơn, xây mô hình gợi ý dựa trên n-gram hoặc thống kê tần suất (dùng tập câu hỏi để huấn luyện), hoặc dùng beam search cho multi-step hints.
+## 3) Timer & vòng lặp game (~60 FPS)
+- Ý tưởng chính: cập nhật thời gian đếm ngược và hiệu ứng mượt, nhưng không làm lag giao diện.
+- Cách hoạt động: đặt bộ đếm chạy mỗi ~16ms (60 lần/giây). Mỗi lần chạy tính delta-time (thời gian thực giữa hai lần) và giảm thời gian còn lại tương ứng.
+- Lưu ý: luôn dùng delta-time để tránh sai số khi tick bị chậm; giữ xử lý trong tick thật nhẹ.
 
-6) Leaderboard & sorting
- - Hiện trạng: tải toàn bộ PlayerData, filter admin, sort theo HighestScore hoặc theo SelectedDifficulty mapping.
- - Độ phức tạp: O(P log P) với P = số player; tốt cho P nhỏ (<10k). Nếu P lớn (>100k), cần pagination & index ở DB.
- - Cải tiến:
-   * Dùng SQLite ORDER BY và LIMIT/OFFSET cho pagination, tránh load toàn bộ vào memory.
-   * Giữ cache top-N in-memory và chỉ refresh incremental khi có update (Upsert) để hiển thị nhanh.
+---
 
-7) Persistence & Migration (JSON -> SQLite)
- - Hiện trạng: `SqliteMigration.MigrateFromJson()` đọc JSON đầy đủ rồi insert vào DB.
- - Độ phức tạp: O(N) with N records. Việc insert nên dùng transaction (đã dùng) và prepared statements (đã dùng) để nhanh.
- - Cải tiến: nếu file JSON rất lớn, dùng streaming API của System.Text.Json (Utf8JsonReader) để đọc từng object và INSERT theo batch, tránh allocate quá nhiều list.
+## 4) 50:50 (loại 2 đáp án sai)
+- Ý tưởng chính: khi người chơi dùng quyền 50:50, loại bỏ 2 đáp án sai trong 4 đáp án.
+- Cách làm: liệt kê chỉ số đáp án sai, trộn, chọn 2 chỉ số đầu để disable.
+- Độ phức tạp: O(1) vì optionsCount thường = 4.
 
-8) OTP generation & security
- - Hiện trạng: OTP tạo bằng RandomNumberGenerator.GetInt32(0, 1_000_000) -> 6 chữ số; lưu secret tạm thời trong VM với expiresAt.
- - Độ an toàn: RNG crypto-secure tốt; OTP lưu trong process memory (ephemeral). Thời hạn 5 phút hợp lý.
- - Cải tiến: nếu cần robust hơn: lưu OTP (hashed) vào SQLite với TTL và số lần thử; rate-limit per-email; log failed attempts.
+---
 
-9) Password storage (bảo mật)
- - Hiện trạng: mật khẩu lưu plain-text ở DB.
- - Bắt buộc sửa: migrate sang hashing (bcrypt/Argon2). Thiết kế:
-   * Thêm cột `PasswordHash` (TEXT) và `PasswordSalt` hoặc dùng built-in hashing algorithm with work factor.
-   * Khi đăng nhập: nếu record có PasswordHash, verify; nếu không (legacy plain), verify plain then migrate (hash và ghi vào DB, xóa plain hoặc giữ cho tương thích).
- - Pseudocode migrate-on-login:
-   ```text
-   function verifyLogin(user, inputPw):
-       if user.PasswordHash != null: return verifyHash(inputPw, user.PasswordHash)
-       else if user.Password == inputPw:
-           user.PasswordHash = hash(inputPw)
-           user.Password = null
-           Save(user)
-           return true
-       else return false
-   ```
+## 5) AI assist (Vòng 2)
+- Ý tưởng chính: giúp người chơi bằng cách tự động điền 1 ký tự đúng vào vị trí kế tiếp, đổi lại người chơi mất coins.
+- Cách hoạt động: lấy ký tự cần cho ô tiếp theo, tìm ký tự tương ứng trong pool mà chưa dùng, đánh dấu là dùng và đặt vào ô trả lời.
+- Lưu ý: hiện dùng chiến lược greedy (chọn ký tự phù hợp đầu tiên). Để nâng cao có thể dùng thống kê n-gram hoặc beam search.
 
-10) Import/Export CSV & parsing (Admin)
- - Hiện trạng: csproj đã include CsvHelper; admin UI hiện chỉnh JSON trực tiếp.
- - Gợi ý: implement import CSV with validation pipeline:
-   * Parse CSV row-by-row using CsvHelper (streaming), validate (email format, options count, answer index), accumulate errors, show preview, then commit to JSON/DB in batch.
- - Độ phức tạp: O(R) with R rows.
+---
 
-11) Caching & debounce
- - Cần cache các resource lặp (images, question pools) và debounce các cập nhật UI intensive.
- - Đề xuất: cache BitmapImage trong MemoryCache keyed by path; release when memory high.
+## 6) Bảng xếp hạng (Leaderboard)
+- Ý tưởng chính: sắp xếp người chơi theo điểm cao nhất.
+- Khi dùng: hiển thị top player, tính rank.
+- Cách hoạt động: lấy player data, loại trừ admin, sắp xếp giảm dần theo điểm.
+- Lưu ý: với số người lớn nên dùng DB ORDER BY + LIMIT/OFFSET thay vì load toàn bộ vào memory.
 
-12) Concurrency & thread-safety
- - UI đang dùng Dispatcher (UI thread). Các thao tác I/O lớn đã dispatch ra Task.Run trong ViewModels (LoginViewModel làm đúng cho Auth/Player I/O).
- - Lưu ý: các phương thức SaveAll hiện làm DELETE + INSERT; nếu có multi-threaded access, cần lock/transaction (DB đã dùng transaction). Đảm bảo các store không bị gọi đồng thời từ nhiều thread.
+---
 
-13) Logging & telemetry nhẹ
- - Hiện DebugLog append text file; tốt cho debugging local.
- - Gợi ý: bổ sung structured logging (JSON lines) để dễ phân tích; thêm levels và correlation id cho một phiên chơi để trace.
+## 7) Lưu & di cư dữ liệu (JSON -> SQLite)
+- Ý tưởng chính: chuyển dữ liệu từ file JSON (legacy) sang SQLite để truy vấn/ghi nhanh hơn.
+- Cách làm: đọc JSON (toàn bộ hoặc streaming), chèn từng bản ghi vào DB trong 1 transaction để nhanh và an toàn.
+- Lưu ý: nếu JSON quá lớn, sử dụng streaming reader (System.Text.Json Utf8JsonReader) thay vì nạp toàn bộ.
 
-14) Tối ưu hóa I/O cho thiết bị chậm
- - Batch writes: gộp nhiều upsert/insert vào transaction (đã thực hiện). Đối với frequent small writes (ví dụ cập nhật coins sau mỗi câu), dùng debounce (ghi sau x giây hoặc sau N sự kiện) để giảm IO.
+---
 
-15) Độ phức tạp tóm tắt (big-O) cho các thao tác chính
- - Tải tất cả users/players: O(R) đọc DB rồi O(R log R) nếu sort.
- - Build question pool: O(N) to merge + O(k) to sample k câu.
- - Shuffle (Fisher-Yates): O(n).
- - Leaderboard top-K via DB ORDER BY + LIMIT: O(K log N) hoặc DB optimized depending index.
+## 8) OTP generation & gửi email
+- Ý tưởng chính: tạo mã 6 chữ số ngẫu nhiên, gửi email để xác minh.
+- Cách làm: dùng RandomNumberGenerator.GetInt32(0..1_000_000) -> format 6 chữ số; lưu tạm trong VM với TTL (ví dụ 5 phút); gửi bằng SMTP.
+- Lưu ý: để mạnh mẽ hơn, lưu OTP (đã hash) vào DB với TTL và giới hạn số lần thử.
+
+---
+
+## 9) Lưu mật khẩu (bảo mật)
+- Hiện tại: mật khẩu lưu plain-text (không an toàn).
+- Cách khắc phục đơn giản: dùng hashing (bcrypt hoặc Argon2).
+- Migrate-on-login (chiến lược an toàn): khi người dùng đăng nhập, nếu bản ghi chỉ có plain password và khớp, ta băm password rồi lưu PasswordHash và xoá/plain không dùng nữa.
+- Pseudocode migrate-on-login:
+  - if user.PasswordHash != null: verify bằng hash
+  - else if user.Password == inputPw: user.PasswordHash = hash(inputPw); user.Password = null; Save(user); login thành công
+
+---
+
+## 10) Import/Export CSV (Admin)
+- Ý tưởng: admin có thể import câu hỏi bằng CSV.
+- Cách làm: dùng CsvHelper đọc hàng‑hàng, validate mỗi hàng, hiển thị preview lỗi, commit in batch vào JSON/DB.
+- Lưu ý: xử lý streaming, không nạp toàn bộ file lớn vào memory.
+
+---
+
+## 11) Caching & debounce (tối ưu UX)
+- Ý tưởng: gom nhiều small writes thành 1 lần, cache ảnh/câu hỏi để giảm I/O và tăng mượt.
+- Ví dụ: ghi coins sau mỗi 5–10s hoặc khi ván kết thúc thay vì sau mỗi câu.
+
+---
+
+## 12) Concurrency & thread-safety
+- Quy tắc: mọi thao tác UI chạy trên UI thread; I/O nặng chạy background.
+- Ứng dụng hiện đã dùng Task.Run cho 1 số I/O; SaveAll dùng transaction DB (tốt). Cần tránh gọi store đồng thời từ nhiều thread.
+
+---
+
+## Tóm tắt nhanh
+- Chọn câu: lấy mẫu không lặp từ các pool theo tỉ lệ.
+- Shuffle: Fisher‑Yates (khuyến nghị).
+- Timer: cập nhật theo delta-time.
+- 50:50: chọn 2 đáp án sai ngẫu nhiên.
+- AI: điền ký tự đúng còn lại theo cách greedy.
+- Leaderboard: sort hoặc DB ORDER BY cho pagination.
+- OTP: RNG bảo mật + TTL 5 phút.
+- Password: migrate sang hash (ưu tiên thực hiện).
