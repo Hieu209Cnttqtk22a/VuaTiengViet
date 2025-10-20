@@ -1,1002 +1,759 @@
 [
+  // --- Dạng 1: Viết đúng chính tả (ĐÃ SỬA LỖI) ---
   {
-    "Q": "Đói ăn vụng, ... làm liều",
+    "Q": "Từ Hán-Việt nào có nghĩa là 'ở bên cạnh xem, không tham dự vào'?",
     "Options": [
-      "Hèn",
-      "Túng",
-      "Tính",
-      "Hay"
+      "Bàng quang",
+      "Bàng quan",
+      "Thám quan",
+      "Chủ quan"
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Ở chi hai dạ ba lòng, Dạ cam thì ngọt, dạ bòng thì ...",
+    "Q": "Chọn từ viết đúng:",
     "Options": [
-      "Chua",
-      "Đắng",
-      "Chát",
-      "Lạt"
+      "Châu chấu",
+      "Trâu chấu",
+      "Châu trấu",
+      "Trâu trấu"
     ],
     "AnswerIndex": 0
   },
   {
-    "Q": "Trầu này đủ vỏ, đủ ... Đủ cau, đủ thuốc, đủ mùi xạ hương",
+    "Q": "Theo từ điển, đâu là cách viết chuẩn?",
     "Options": [
-      "Lòng",
-      "Cay",
-      "Đắng",
-      "Vôi"
+      "Giông bão",
+      "Dông bão",
+      "Rông bão",
+      "Dông bảo"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Ngoằn ngoèo",
+      "Ngoằn nghèo",
+      "Ngoằn ngèo",
+      "Ngoằn goèo"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn từ đúng:",
+    "Options": [
+      "Sơ suất",
+      "Sơ xuất",
+      "Xơ suất",
+      "Xơ xuất"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Sáp nhập",
+      "Sát nhập",
+      "Xáp nhập",
+      "Xát nhập"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Đâu là cách viết đúng?",
+    "Options": [
+      "Sửa chữa",
+      "Sửa chửa",
+      "Sữa chữa",
+      "Sữa chửa"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Thăm quan",
+      "Tham quan",
+      "Thâm quan",
+      "Thơm quan"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Trau dồi",
+      "Chau dồi",
+      "Trau giồi",
+      "Chau giồi"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Trăn trối",
+      "Chăn trối",
+      "Trăn chối",
+      "Chăn chối"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Đâu là từ viết đúng?",
+    "Options": [
+      "Chẩn đoán",
+      "Chuẩn đoán",
+      "Chẩn đoáng",
+      "Chuẩn đoáng"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Bôn ba",
+      "Bôn ba",
+      "Bôn ba",
+      "Bôn ba"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Hằng ngày",
+      "Hàng ngày",
+      "Hằng ngày",
+      "Hàng ngày"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Bắt chuyện",
+      "Bắt truyện",
+      "Bắc chuyện",
+      "Bắc truyện"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Đâu là từ viết đúng?",
+    "Options": [
+      "Súc tích",
+      "Xúc tích",
+      "Súc tít",
+      "Xúc tít"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Lưu xúy",
+      "Lưu suý",
+      "Lưu xý",
+      "Lưu sý"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Tựu trung",
+      "Tựu chung",
+      "Tựu trong",
+      "Tựu chong"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Ủy mị",
+      "Uỷ mị",
+      "Ủy mỵ",
+      "Uỷ mỵ"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Đâu là từ viết đúng?",
+    "Options": [
+      "Nhậm chức",
+      "Nhiệm chức",
+      "Nhậm chức",
+      "Nhiệm chức"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Thiên niên kỷ",
+      "Thiên niên kỉ",
+      "Thiên niên kỹ",
+      "Thiên niên kỵ"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Trau chuốt",
+      "Trau chuốc",
+      "Chau chuốt",
+      "Chau chuốc"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Chung thủy",
+      "Chung thỉ",
+      "Trung thủy",
+      "Trung thỉ"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Đâu là từ viết đúng?",
+    "Options": [
+      "Giả dối",
+      "Dả dối",
+      "Giả rối",
+      "Dả rối"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Độc giả",
+      "Đọc giả",
+      "Độc dã",
+      "Đọc dã"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Bạt mạng",
+      "Bạc mạng",
+      "Bạt mạng",
+      "Bạc mạng"
+    ],
+    "AnswerIndex": 0
+  },
+
+  // --- Dạng 2: Điền từ còn thiếu (25 câu) ---
+  {
+    "Q": "Điền từ còn thiếu trong câu thơ của Nguyễn Du: 'Trăm năm trong cõi người ta, chữ ___ chữ mệnh khéo là ghét nhau.'",
+    "Options": ["tâm", "tài", "tình", "thân"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Hoàn thành câu: 'Múa rìu qua mắt ___.'",
+    "Options": ["thầy", "thợ", "thợ mộc", "thợ rèn"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Châu chấu đá xe, tưởng rằng chấu ___.'",
+    "Options": ["thắng", "bại", "ngã", "chết"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'Lực bất tòng ___.'",
+    "Options": ["nhân", "tâm", "chí", "lực"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Một chữ cũng là thầy, nửa chữ cũng là ___.'",
+    "Options": ["bạn", "thầy", "cô", "anh"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Hoàn thành câu: 'Một kho vàng không bằng một nang ___.'",
+    "Options": ["bạc", "kim cương", "chữ", "gạo"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Nhất tự vi sư, bán tự vi ___.'",
+    "Options": ["đồ", "hữu", "sư", "phụ"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'No mất ngon, giận mất ___.'",
+    "Options": ["khôn", "vui", "bạn", "thân"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Thượng vàng hạ ___.'",
+    "Options": ["ngọc", "bạc", "cám", "đất"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'Tre già măng ___.'",
+    "Options": ["mọc", "non", "nhú", "lên"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Trong cái rủi có cái ___.'",
+    "Options": ["may", "hên", "vui", "sướng"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Hoàn thành câu: 'Trọng nghĩa khinh ___.'",
+    "Options": ["tình", "tài", "danh", "lợi"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Việc nhà thì nhác, việc chú bác thì ___.'",
+    "Options": ["lười", "trễ", "siêng", "nhanh"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'Vụng múa chê đất ___.'",
+    "Options": ["cứng", "mềm", "lệch", "nghiêng"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Xa mặt cách ___.'",
+    "Options": ["nhau", "lòng", "tim", "gan"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Hoàn thành câu: 'Bầu ơi thương lấy bí cùng, tuy rằng khác giống nhưng chung một ___.'",
+    "Options": ["nhà", "vườn", "giàn", "cây"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Con hơn cha là nhà có ___.'",
+    "Options": ["phúc", "lộc", "thọ", "tài"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Hoàn thành câu: 'Dốt đến đâu học lâu cũng ___.'",
+    "Options": ["giỏi", "biết", "khá", "thông"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Học thầy không tày học ___.'",
+    "Options": ["bạn", "anh", "chị", "em"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Hoàn thành câu: 'Im lặng là ___.'",
+    "Options": ["bạc", "kim cương", "ngọc", "vàng"],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Kính lão đắc ___.'",
+    "Options": ["nhân", "lễ", "nghĩa", "thọ"],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Hoàn thành câu: 'Lửa thử vàng, gian nan thử ___.'",
+    "Options": ["lòng", "người", "chí", "sức"],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Mất bò mới lo làm ___.'",
+    "Options": ["nhà", "cửa", "chuồng", "cỏ"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'Mèo khen mèo dài ___.'",
+    "Options": ["chân", "đuôi", "lông", "râu"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Người đẹp vì lụa, lúa tốt vì ___.'",
+    "Options": ["nước", "phân", "giống", "công"],
+    "AnswerIndex": 1
+  },
+
+  // --- Dạng 3: Sửa lỗi sai trong câu (25 câu) ---
+  {
+    "Q": "Câu nào sau đây mắc lỗi logic?",
+    "Options": [
+      "Vì bị gãy chân, anh ấy đã không tham gia trận đấu hôm qua.",
+      "Vì bị gãy chân nên trận đấu hôm qua anh ấy không tham gia.",
+      "Trận đấu hôm qua anh ấy không tham gia vì bị gãy chân.",
+      "Anh ấy không tham gia trận đấu hôm qua vì bị gãy chân."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu đúng nhất về mặt phong cách:",
+    "Options": [
+      "Sự cố gắng của anh ấy đã mang lại những thành quả hết sức là to lớn.",
+      "Sự cố gắng của anh ấy đã mang lại thành quả to lớn.",
+      "Sự cố gắng của anh ấy đã mang lại những thành quả vô cùng to lớn.",
+      "Sự cố gắng của anh ấy đã mang lại thành quả rất to lớn."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Câu nào dưới đây không mắc lỗi cấu trúc?",
+    "Options": [
+      "Qua tác phẩm, đã cho thấy tác giả là người yêu nước.",
+      "Qua tác phẩm, tác giả đã cho thấy mình là người yêu nước.",
+      "Tác phẩm đã cho thấy tác giả là người yêu nước.",
+      "Cả B và C đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Đẫ từng ăn bát cơm đầy. Đã từng ... đói cả ngày chẳng ăn",
+    "Q": "Tìm câu văn đúng:",
     "Options": [
-      "Bụng",
-      "Miệng",
-      "Tay",
-      "Lưỡi"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Trách anh sao vội ra về. Để cho giông bão ê ... trong em",
-    "Options": [
-      "Chê",
-      "Chè",
-      "Chề",
-      "Chệ"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Ở nuôi cha mẹ trọn niềm, Bao giờ trăng khuyết ... ... sẽ hay",
-    "Options": [
-      "Lưỡi Liền",
-      "Lưỡi Liềm",
-      "Lưỡi Liêm",
-      "Liềm Lưỡi"
+      "Đây là một vấn đề nan giải, khó khăn.",
+      "Đây là một vấn đề nan giải.",
+      "Đây là một vấn đề khó khăn, nan giải.",
+      "Đây là một vấn đề rất nan giải và khó khăn."
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "hoàn thành cụm từ sau: 'D_i d_ng _ă_ t_",
+    "Q": "Câu nào sau đây hoàn chỉnh và đúng ngữ pháp?",
     "Options": [
-      "a, o, b, i, o",
-      "a, o, v, n, ự",
-      "a, o, d, t, u",
-      "o, a, r, n, ự"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Tiền nghìn ... ...",
-    "Options": [
-      "Bạc vạn",
-      "Bạc vàng",
-      "Bạc ngàn",
-      "Bậc vạn"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Vật gì càng nhiều lỗ càng giữ được nước?",
-    "Options": [
-      "Tấm vải",
-      "Cái rổ",
-      "Miếng bọt biển",
-      "Áo len"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Chìa khóa để mở miệng người khác là gì?",
-    "Options": [
-      "Quà",
-      "Tiền",
-      "Nụ cười",
-      "Im lặng"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Thứ gì càng bị lấy cắp càng lớn?",
-    "Options": [
-      "Bí mật",
-      "Đá",
-      "Tiền",
-      "Bánh"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Khi nào một cánh cửa không còn là cánh cửa?",
-    "Options": [
-      "Khi nó hỏng",
-      "Khi nó mở hé",
-      "Khi khóa",
-      "Khi sơn lại"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì có thể mang tiếng nhưng không có tai?",
-    "Options": [
-      "Tiếng vang",
-      "Đàn violon",
-      "Sóng radio",
-      "Cái loa"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì có thể bị bắt nhưng không thể ném?",
-    "Options": [
-      "Cảm lạnh",
-      "Bướm",
-      "Bóng",
-      "Cá"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì có giường nhưng không ngủ?",
-    "Options": [
-      "Cây",
-      "Đồng hồ",
-      "Khách sạn",
-      "Con sông"
+      "Với truyền thống yêu nước, nhân dân ta đã chiến thắng kẻ thù.",
+      "Truyền thống yêu nước đã giúp nhân dân ta chiến thắng kẻ thù.",
+      "Nhờ có truyền thống yêu nước, nhân dân ta đã chiến thắng kẻ thù.",
+      "Tất cả đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Cái gì có thành phố nhưng không có nhà, sông mà không có nước?",
+    "Q": "Chọn câu đúng:",
     "Options": [
-      "Bản đồ",
-      "Kế hoạch",
-      "Tranh vẽ",
-      "Ảnh chụp"
+      "Anh ấy có rất nhiều yếu điểm.",
+      "Anh ấy có rất nhiều điểm yếu.",
+      "Anh ấy có rất nhiều điểm yếu, yếu điểm.",
+      "Anh ấy có rất nhiều yếu điểm, điểm yếu."
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 1
   },
   {
-    "Q": "Bạn chỉ có thể có nó sau khi cho đi. Là gì?",
+    "Q": "Đâu là câu không mắc lỗi lặp từ?",
     "Options": [
-      "Quà",
-      "Bí mật",
-      "Tiền",
-      "Lời tha thứ"
+      "Cuốn sách này nói về những câu chuyện lịch sử.",
+      "Cuốn sách này kể về những câu chuyện lịch sử.",
+      "Cuốn sách này viết về những câu chuyện lịch sử.",
+      "Tất cả đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Thứ gì ai cũng có nhưng hiếm khi dùng đúng cách?",
+    "Q": "Câu nào sau đây diễn đạt tốt nhất?",
     "Options": [
-      "Đôi tay",
-      "Thời gian",
-      "Giọng nói",
-      "Tiền lẻ"
+      "Em xin phép được trình bày ý kiến của mình.",
+      "Em xin trình bày ý kiến của mình.",
+      "Em trình bày ý kiến của mình.",
+      "Sau đây, em xin trình bày ý kiến của mình."
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Cái gì có thể bị bẻ nhưng không cầm nắm?",
+    "Q": "Chọn câu đúng ngữ pháp:",
     "Options": [
-      "Lời hứa",
-      "Kẹo",
-      "Que kem",
-      "Bút chì"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì có chân nhưng không di chuyển?",
-    "Options": [
-      "Bàn",
-      "Ghế",
-      "Giường",
-      "Cột đèn"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Bạn thấy người lạ ngất xỉu nơi công cộng, việc đầu tiên nên làm là gì?",
-    "Options": [
-      "Quay video",
-      "Di chuyển nạn nhân ngay",
-      "Đưa nước ngọt",
-      "Đảm bảo an toàn và gọi trợ giúp"
+      "Những học sinh đạt giải trong kỳ thi vừa qua. Nhà trường đã tuyên dương.",
+      "Nhà trường đã tuyên dương những học sinh đạt giải trong kỳ thi vừa qua.",
+      "Những học sinh đạt giải trong kỳ thi vừa qua đã được nhà trường tuyên dương.",
+      "Cả B và C đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Bạn nhặt được ví tiền có giấy tờ, cách xử lý đúng nhất?",
+    "Q": "Câu nào sau đây không mắc lỗi logic?",
     "Options": [
-      "Liên hệ trả lại qua thông tin giấy tờ",
-      "Bỏ mặc",
-      "Lấy tiền, bỏ ví",
-      "Giữ lại dùng tạm"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Tin nhắn lạ yêu cầu cung cấp mã OTP, bạn nên?",
-    "Options": [
-      "Cung cấp ngay để tránh khóa",
-      "Chia sẻ cho bạn bè xem",
-      "Không cung cấp và báo xấu/lừa đảo",
-      "Bấm vào liên kết lạ"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Bạn nhận cuộc gọi tự xưng ngân hàng yêu cầu mật khẩu, bạn nên?",
-    "Options": [
-      "Gửi email mật khẩu",
-      "Từ chối, liên hệ qua kênh chính thức",
-      "Nhắn bạn bè hỏi",
-      "Cung cấp ngay"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Bạn cần góp ý thẳng thắn với bạn cùng lớp, cách nói phù hợp?",
-    "Options": [
-      "Chỉ trích trước đám đông",
-      "Nói rõ vấn đề và tôn trọng",
-      "Im lặng mãi",
-      "Mỉa mai trên mạng"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Chọn câu dùng 'tuy nhiên' đúng:",
-    "Options": [
-      "Tuy nhiên trời mưa chúng em vẫn đi học.",
-      "Trời mưa tuy nhiên, chúng em vẫn đi học.",
-      "Trời mưa, tuy nhiên chúng em vẫn đi học.",
-      "Trời mưa, chúng em tuy nhiên vẫn đi học."
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Chọn câu dùng 'mặc dù... nhưng...' đúng:",
-    "Options": [
-      "Trời mưa mặc dù nhưng chúng em vẫn đi học.",
-      "Chúng em mặc dù vẫn đi học nhưng trời mưa.",
-      "Mặc dù nhưng trời mưa chúng em vẫn đi học.",
-      "Mặc dù trời mưa nhưng chúng em vẫn đi học."
+      "Mặc dù trời mưa nhưng đường không trơn.",
+      "Mặc dù trời mưa nhưng đường vẫn không trơn.",
+      "Mặc dù trời mưa nhưng đường không trơn tí nào.",
+      "Tất cả đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Một người mặc đồ đen, không đèn, đi trên đường nông thôn; một chiếc xe đen không bật đèn đi tới nhưng vẫn tránh được. Vì sao?",
+    "Q": "Chọn câu không bị thừa từ:",
     "Options": [
-      "Ban ngày",
-      "Có biển cảnh báo",
-      "May mắn",
-      "Tài xế có mắt thần"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Bạn vào phòng chỉ có một que diêm, trong phòng có đèn dầu, bếp củi, bếp than. Bạn thắp gì trước?",
-    "Options": [
-      "Que diêm",
-      "Bếp củi",
-      "Đèn dầu",
-      "Bếp than"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Nếu có một thứ của bạn, người khác có thể làm nhưng bạn không thể ở cùng lúc, đó là gì?",
-    "Options": [
-      "Chụp ảnh bạn",
-      "Ăn cơm của bạn",
-      "Đọc sách của bạn",
-      "Đi giày của bạn"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì có một mắt nhưng không nhìn thấy?",
-    "Options": [
-      "Cơn lốc",
-      "Cây kim",
-      "Cá voi",
-      "Cơn bão"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Thứ gì bạn càng giặt càng bẩn?",
-    "Options": [
-      "Nước",
-      "Thảm",
-      "Quần áo",
-      "Bàn"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Người ta mua để ăn nhưng không ăn được, là gì?",
-    "Options": [
-      "Giấy ăn",
-      "Nồi",
-      "Đĩa",
-      "Muỗng"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Bạn có thể nghe mà không bao giờ nhìn thấy, chạm được. Là gì?",
-    "Options": [
-      "Mùi hương",
-      "Sóng",
-      "Âm thanh",
-      "Gió"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Cánh cửa nào không mở được?",
-    "Options": [
-      "Cửa cuốn",
-      "Cửa sổ",
-      "Cửa hàng",
-      "Cửa gió"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Vật gì càng nhiều lỗ càng giữ được nước?",
-    "Options": [
-      "Tấm vải",
-      "Miếng bọt biển",
-      "Cái rổ",
-      "Áo len"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Chìa khóa để mở miệng người khác là gì?",
-    "Options": [
-      "Quà",
-      "Nụ cười",
-      "Tiền",
-      "Im lặng"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Thứ gì càng bị lấy cắp càng lớn?",
-    "Options": [
-      "Bánh",
-      "Bí mật",
-      "Tiền",
-      "Đá"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Khi nào một cánh cửa không còn là cánh cửa?",
-    "Options": [
-      "Khi khóa",
-      "Khi nó mở hé",
-      "Khi nó hỏng",
-      "Khi sơn lại"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì có thể mang tiếng nhưng không có tai?",
-    "Options": [
-      "Cái loa",
-      "Sóng radio",
-      "Đàn violon",
-      "Tiếng vang"
+      "Chúng ta phải nỗ lực cố gắng hơn nữa.",
+      "Chúng ta phải nỗ lực hơn nữa.",
+      "Chúng ta phải cố gắng hơn nữa.",
+      "Cả B và C đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Cái gì có thể bị bắt nhưng không thể ném?",
+    "Q": "Đâu là câu đúng?",
     "Options": [
-      "Bóng",
-      "Cảm lạnh",
-      "Bướm",
-      "Cá"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì có giường nhưng không ngủ?",
-    "Options": [
-      "Đồng hồ",
-      "Khách sạn",
-      "Cây",
-      "Con sông"
+      "Anh ấy là một người rất tài hoa.",
+      "Anh ấy là một người tài hoa.",
+      "Anh ấy rất tài hoa.",
+      "Cả B và C đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Cái gì có thành phố nhưng không có nhà, sông mà không có nước?",
+    "Q": "Câu nào sau đây diễn đạt trong sáng nhất?",
     "Options": [
-      "Ảnh chụp",
-      "Kế hoạch",
-      "Bản đồ",
-      "Tranh vẽ"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Bạn chỉ có thể có nó sau khi cho đi. Là gì?",
-    "Options": [
-      "Lời tha thứ",
-      "Bí mật",
-      "Tiền",
-      "Quà"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Thứ gì ai cũng có nhưng hiếm khi dùng đúng cách?",
-    "Options": [
-      "Thời gian",
-      "Tiền lẻ",
-      "Giọng nói",
-      "Đôi tay"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì có thể bị bẻ nhưng không cầm nắm?",
-    "Options": [
-      "Kẹo",
-      "Lời hứa",
-      "Que kem",
-      "Bút chì"
+      "Với tư cách là một người bạn, tôi khuyên anh nên cẩn thận.",
+      "Là một người bạn, tôi khuyên anh nên cẩn thận.",
+      "Tôi khuyên anh nên cẩn thận với tư cách là một người bạn.",
+      "Tôi khuyên anh nên cẩn thận vì tôi là bạn của anh."
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Cái gì có chân nhưng không di chuyển?",
+    "Q": "Chọn câu đúng về trật tự từ:",
     "Options": [
-      "Cột đèn",
-      "Giường",
-      "Ghế",
-      "Bàn"
+      "Anh ấy đã hy sinh anh dũng.",
+      "Anh ấy đã anh dũng hy sinh.",
+      "Anh ấy hy sinh đã anh dũng.",
+      "Anh dũng anh ấy đã hy sinh."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Câu nào sau đây không mắc lỗi?",
+    "Options": [
+      "Đây là một kết quả không tiền khoáng hậu.",
+      "Đây là một thành công chưa từng có.",
+      "Đây là một thành công vô tiền khoáng hậu.",
+      "Cả B và C đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Bạn thấy người lạ ngất xỉu nơi công cộng, việc đầu tiên nên làm là gì?",
+    "Q": "Tìm câu đúng:",
     "Options": [
-      "Quay video",
-      "Di chuyển nạn nhân ngay",
-      "Đảm bảo an toàn và gọi trợ giúp",
-      "Đưa nước ngọt"
+      "Bất kể trong hoàn cảnh nào, chúng ta cũng phải vươn lên.",
+      "Trong bất kể hoàn cảnh nào, chúng ta cũng phải vươn lên.",
+      "Trong bất kỳ hoàn cảnh nào, chúng ta cũng phải vươn lên.",
+      "Cả A và C đều đúng."
     ],
     "AnswerIndex": 2
   },
   {
-    "Q": "Bạn nhặt được ví tiền có giấy tờ, cách xử lý đúng nhất?",
+    "Q": "Chọn câu có cách diễn đạt phù hợp:",
     "Options": [
-      "Giữ lại dùng tạm",
-      "Lấy tiền, bỏ ví",
-      "Bỏ mặc",
-      "Liên hệ trả lại qua thông tin giấy tờ"
+      "Vợ của ông ấy đã từ trần.",
+      "Phu nhân của ông ấy đã từ trần.",
+      "Bà nhà của ông ấy đã từ trần.",
+      "Cả A và B đều đúng."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Câu nào không mắc lỗi dùng từ?",
+    "Options": [
+      "Anh ấy là một người có linh cảm tốt.",
+      "Anh ấy là một người có trực giác tốt.",
+      "Anh ấy là một người có giác quan thứ sáu tốt.",
+      "Tất cả đều đúng."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu đúng:",
+    "Options": [
+      "Vấn đề này rất khả thi.",
+      "Phương án này rất khả thi.",
+      "Dự án này rất khả thi.",
+      "Cả B và C đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Tin nhắn lạ yêu cầu cung cấp mã OTP, bạn nên?",
+    "Q": "Câu nào sau đây là câu ghép?",
     "Options": [
-      "Cung cấp ngay để tránh khóa",
-      "Chia sẻ cho bạn bè xem",
-      "Bấm vào liên kết lạ",
-      "Không cung cấp và báo xấu/lừa đảo"
+      "Mặt trời mọc, sương tan.",
+      "Mặt trời mọc làm sương tan.",
+      "Khi mặt trời mọc, sương tan.",
+      "Cả A, B, C đều đúng."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu nào mắc lỗi về quan hệ từ?",
+    "Options": [
+      "Cuốn sách này về lịch sử.",
+      "Cuốn sách này viết về lịch sử.",
+      "Cuốn sách này của tôi.",
+      "Cả A và C đều đúng."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn câu có chủ ngữ và vị ngữ phù hợp:",
+    "Options": [
+      "Niềm vui của em là được điểm cao.",
+      "Được điểm cao là niềm vui của em.",
+      "Em vui vì được điểm cao.",
+      "Tất cả đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Bạn nhận cuộc gọi tự xưng ngân hàng yêu cầu mật khẩu, bạn nên?",
+    "Q": "Tìm câu đúng:",
     "Options": [
-      "Từ chối, liên hệ qua kênh chính thức",
-      "Cung cấp ngay",
-      "Nhắn bạn bè hỏi",
-      "Gửi email mật khẩu"
+      "Sự ra đi của anh ấy để lại niềm thương tiếc.",
+      "Sự ra đi của anh ấy đã để lại niềm thương tiếc.",
+      "Anh ấy ra đi để lại niềm thương tiếc.",
+      "Tất cả đều đúng."
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 2
   },
   {
-    "Q": "Bạn cần góp ý thẳng thắn với bạn cùng lớp, cách nói phù hợp?",
+    "Q": "Câu nào sau đây là một câu hoàn chỉnh?",
     "Options": [
-      "Chỉ trích trước đám đông",
-      "Mỉa mai trên mạng",
-      "Im lặng mãi",
-      "Nói rõ vấn đề và tôn trọng"
+      "Trên bầu trời cao xanh.",
+      "Những cánh chim bay lượn.",
+      "Khi hoàng hôn buông xuống.",
+      "Dưới những vòm cây."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu đúng:",
+    "Options": [
+      "Anh ấy có một tinh thần lạc quan.",
+      "Anh ấy có tinh thần lạc quan.",
+      "Tinh thần của anh ấy rất lạc quan.",
+      "Cả B và C đều đúng."
     ],
     "AnswerIndex": 3
   },
+
+  // --- Dạng 4: Đếm số danh từ, động từ, tính từ (25 câu) ---
   {
-    "Q": "Chọn câu dùng 'tuy nhiên' đúng:",
-    "Options": [
-      "Trời mưa, chúng em tuy nhiên vẫn đi học.",
-      "Tuy nhiên trời mưa chúng em vẫn đi học.",
-      "Trời mưa, tuy nhiên chúng em vẫn đi học.",
-      "Trời mưa tuy nhiên, chúng em vẫn đi học."
-    ],
+    "Q": "Câu 'Niềm tin chiến thắng mãnh liệt là vũ khí sắc bén giúp họ vượt qua mọi khó khăn.' có mấy DANH TỪ?",
+    "Options": ["3", "4", "5", "6"],
     "AnswerIndex": 2
   },
   {
-    "Q": "Chọn câu dùng 'mặc dù... nhưng...' đúng:",
-    "Options": [
-      "Chúng em mặc dù vẫn đi học nhưng trời mưa.",
-      "Mặc dù nhưng trời mưa chúng em vẫn đi học.",
-      "Trời mưa mặc dù nhưng chúng em vẫn đi học.",
-      "Mặc dù trời mưa nhưng chúng em vẫn đi học."
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Một người mặc đồ đen, không đèn, đi trên đường nông thôn; một chiếc xe đen không bật đèn đi tới nhưng vẫn tránh được. Vì sao?",
-    "Options": [
-      "Có biển cảnh báo",
-      "Tài xế có mắt thần",
-      "Ban ngày",
-      "May mắn"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Bạn vào phòng chỉ có một que diêm, trong phòng có đèn dầu, bếp củi, bếp than. Bạn thắp gì trước?",
-    "Options": [
-      "Bếp than",
-      "Đèn dầu",
-      "Bếp củi",
-      "Que diêm"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Nếu có một thứ của bạn, người khác có thể làm nhưng bạn không thể ở cùng lúc, đó là gì?",
-    "Options": [
-      "Đi giày của bạn",
-      "Chụp ảnh bạn",
-      "Ăn cơm của bạn",
-      "Đọc sách của bạn"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì có một mắt nhưng không nhìn thấy?",
-    "Options": [
-      "Cá voi",
-      "Cây kim",
-      "Cơn bão",
-      "Cơn lốc"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Thứ gì bạn càng giặt càng bẩn?",
-    "Options": [
-      "Quần áo",
-      "Thảm",
-      "Nước",
-      "Bàn"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Người ta mua để ăn nhưng không ăn được, là gì?",
-    "Options": [
-      "Muỗng",
-      "Nồi",
-      "Giấy ăn",
-      "Đĩa"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Bạn có thể nghe mà không bao giờ nhìn thấy, chạm được. Là gì?",
-    "Options": [
-      "Mùi hương",
-      "Âm thanh",
-      "Sóng",
-      "Gió"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cánh cửa nào không mở được?",
-    "Options": [
-      "Cửa cuốn",
-      "Cửa hàng",
-      "Cửa gió",
-      "Cửa sổ"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Vật gì càng nhiều lỗ càng giữ được nước?",
-    "Options": [
-      "Tấm vải",
-      "Miếng bọt biển",
-      "Áo len",
-      "Cái rổ"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Chìa khóa để mở miệng người khác là gì?",
-    "Options": [
-      "Nụ cười",
-      "Quà",
-      "Tiền",
-      "Im lặng"
-    ],
+    "Q": "Câu 'Ánh mắt trìu mến của mẹ tiếp thêm sức mạnh cho em.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 0
   },
   {
-    "Q": "Thứ gì càng bị lấy cắp càng lớn?",
-    "Options": [
-      "Tiền",
-      "Bí mật",
-      "Đá",
-      "Bánh"
-    ],
+    "Q": "Câu 'Cảnh vật mùa thu mang một vẻ đẹp buồn man mác.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Khi nào một cánh cửa không còn là cánh cửa?",
-    "Options": [
-      "Khi sơn lại",
-      "Khi khóa",
-      "Khi nó mở hé",
-      "Khi nó hỏng"
-    ],
+    "Q": "Câu 'Những ước mơ của tuổi trẻ chắp cánh cho tương lai.' có bao nhiêu DANH TỪ?",
+    "Options": ["2", "3", "4", "5"],
     "AnswerIndex": 2
   },
   {
-    "Q": "Cái gì có thể mang tiếng nhưng không có tai?",
-    "Options": [
-      "Tiếng vang",
-      "Đàn violon",
-      "Cái loa",
-      "Sóng radio"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì có thể bị bắt nhưng không thể ném?",
-    "Options": [
-      "Cảm lạnh",
-      "Cá",
-      "Bướm",
-      "Bóng"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì có giường nhưng không ngủ?",
-    "Options": [
-      "Cây",
-      "Khách sạn",
-      "Con sông",
-      "Đồng hồ"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Cái gì có thành phố nhưng không có nhà, sông mà không có nước?",
-    "Options": [
-      "Tranh vẽ",
-      "Kế hoạch",
-      "Ảnh chụp",
-      "Bản đồ"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Bạn chỉ có thể có nó sau khi cho đi. Là gì?",
-    "Options": [
-      "Quà",
-      "Bí mật",
-      "Lời tha thứ",
-      "Tiền"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Thứ gì ai cũng có nhưng hiếm khi dùng đúng cách?",
-    "Options": [
-      "Tiền lẻ",
-      "Thời gian",
-      "Đôi tay",
-      "Giọng nói"
-    ],
+    "Q": "Câu 'Em ước mơ trở thành một bác sĩ giỏi.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Cái gì có thể bị bẻ nhưng không cầm nắm?",
-    "Options": [
-      "Kẹo",
-      "Bút chì",
-      "Lời hứa",
-      "Que kem"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Cái gì có chân nhưng không di chuyển?",
-    "Options": [
-      "Giường",
-      "Bàn",
-      "Ghế",
-      "Cột đèn"
-    ],
+    "Q": "Câu 'Tình yêu thương là thứ tình cảm thiêng liêng, cao quý.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Bạn thấy người lạ ngất xỉu nơi công cộng, việc đầu tiên nên làm là gì?",
-    "Options": [
-      "Di chuyển nạn nhân ngay",
-      "Đảm bảo an toàn và gọi trợ giúp",
-      "Quay video",
-      "Đưa nước ngọt"
-    ],
+    "Q": "Câu 'Sự hy sinh thầm lặng của các anh đã làm nên lịch sử.' có mấy DANH TỪ?",
+    "Options": ["2", "3", "4", "5"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Câu 'Lòng dũng cảm phi thường của người lính khiến kẻ thù khiếp sợ.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Nỗi buồn mênh mang của Kiều trong đêm trăng tròn.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Bạn nhặt được ví tiền có giấy tờ, cách xử lý đúng nhất?",
-    "Options": [
-      "Bỏ mặc",
-      "Liên hệ trả lại qua thông tin giấy tờ",
-      "Giữ lại dùng tạm",
-      "Lấy tiền, bỏ ví"
-    ],
+    "Q": "Câu 'Cuộc sống thanh bình ở làng quê mang lại cho ta cảm giác yên ả.' có mấy DANH TỪ?",
+    "Options": ["3", "4", "5", "6"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Câu 'Gió thổi mạnh làm gãy cành cây to.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Tin nhắn lạ yêu cầu cung cấp mã OTP, bạn nên?",
-    "Options": [
-      "Chia sẻ cho bạn bè xem",
-      "Bấm vào liên kết lạ",
-      "Không cung cấp và báo xấu/lừa đảo",
-      "Cung cấp ngay để tránh khóa"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Bạn nhận cuộc gọi tự xưng ngân hàng yêu cầu mật khẩu, bạn nên?",
-    "Options": [
-      "Cung cấp ngay",
-      "Gửi email mật khẩu",
-      "Từ chối, liên hệ qua kênh chính thức",
-      "Nhắn bạn bè hỏi"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Bạn cần góp ý thẳng thắn với bạn cùng lớp, cách nói phù hợp?",
-    "Options": [
-      "Nói rõ vấn đề và tôn trọng",
-      "Chỉ trích trước đám đông",
-      "Mỉa mai trên mạng",
-      "Im lặng mãi"
-    ],
+    "Q": "Câu 'Bức tranh phong cảnh hữu tình làm say đắm lòng người.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 0
   },
   {
-    "Q": "Chọn câu dùng 'tuy nhiên' đúng:",
-    "Options": [
-      "Trời mưa, chúng em tuy nhiên vẫn đi học.",
-      "Trời mưa, tuy nhiên chúng em vẫn đi học.",
-      "Trời mưa tuy nhiên, chúng em vẫn đi học.",
-      "Tuy nhiên trời mưa chúng em vẫn đi học."
-    ],
+    "Q": "Câu 'Trí tuệ nhân tạo đang thay đổi thế giới một cách nhanh chóng.' có mấy DANH TỪ?",
+    "Options": ["2", "3", "4", "5"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Chọn câu dùng 'mặc dù... nhưng...' đúng:",
-    "Options": [
-      "Chúng em mặc dù vẫn đi học nhưng trời mưa.",
-      "Mặc dù nhưng trời mưa chúng em vẫn đi học.",
-      "Trời mưa mặc dù nhưng chúng em vẫn đi học.",
-      "Mặc dù trời mưa nhưng chúng em vẫn đi học."
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Một người mặc đồ đen, không đèn, đi trên đường nông thôn; một chiếc xe đen không bật đèn đi tới nhưng vẫn tránh được. Vì sao?",
-    "Options": [
-      "Ban ngày",
-      "May mắn",
-      "Có biển cảnh báo",
-      "Tài xế có mắt thần"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Bạn vào phòng chỉ có một que diêm, trong phòng có đèn dầu, bếp củi, bếp than. Bạn thắp gì trước?",
-    "Options": [
-      "Bếp củi",
-      "Đèn dầu",
-      "Que diêm",
-      "Bếp than"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Nếu có một thứ của bạn, người khác có thể làm nhưng bạn không thể ở cùng lúc, đó là gì?",
-    "Options": [
-      "Đọc sách của bạn",
-      "Chụp ảnh bạn",
-      "Ăn cơm của bạn",
-      "Đi giày của bạn"
-    ],
+    "Q": "Câu 'Họ quyết định đầu tư vào dự án tiềm năng này.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Cái gì có một mắt nhưng không nhìn thấy?",
-    "Options": [
-      "Cơn lốc",
-      "Cá voi",
-      "Cơn bão",
-      "Cây kim"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Thứ gì bạn càng giặt càng bẩn?",
-    "Options": [
-      "Nước",
-      "Thảm",
-      "Quần áo",
-      "Bàn"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Người ta mua để ăn nhưng không ăn được, là gì?",
-    "Options": [
-      "Muỗng",
-      "Đĩa",
-      "Giấy ăn",
-      "Nồi"
-    ],
+    "Q": "Câu 'Không khí trong lành của buổi sớm mai thật dễ chịu.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Bạn có thể nghe mà không bao giờ nhìn thấy, chạm được. Là gì?",
-    "Options": [
-      "Sóng",
-      "Mùi hương",
-      "Âm thanh",
-      "Gió"
-    ],
+    "Q": "Câu 'Chính sách mới của chính phủ đã tác động tích cực đến nền kinh tế.' có mấy DANH TỪ?",
+    "Options": ["3", "4", "5", "6"],
     "AnswerIndex": 2
   },
   {
-    "Q": "Cánh cửa nào không mở được?",
-    "Options": [
-      "Cửa hàng",
-      "Cửa cuốn",
-      "Cửa sổ",
-      "Cửa gió"
-    ],
+    "Q": "Câu 'Công ty đang nghiên cứu phát triển một sản phẩm đột phá.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Câu 'Sự kiên trì bền bỉ là chìa khóa dẫn đến thành công.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Câu 'Nền văn hóa độc đáo của Việt Nam thu hút nhiều du khách quốc tế.' có mấy DANH TỪ?",
+    "Options": ["3", "4", "5", "6"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Câu 'Chúng tôi cố gắng hoàn thành công việc đúng thời hạn.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Câu 'Màu xanh hy vọng của bầu trời sau cơn mưa thật đẹp.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 0
   },
   {
-    "Q": "Vật gì càng nhiều lỗ càng giữ được nước?",
-    "Options": [
-      "Tấm vải",
-      "Cái rổ",
-      "Miếng bọt biển",
-      "Áo len"
-    ],
+    "Q": "Câu 'Bản nhạc du dương của nghệ sĩ tài hoa đã chinh phục khán giả.' có mấy DANH TỪ?",
+    "Options": ["3", "4", "5", "6"],
     "AnswerIndex": 2
   },
   {
-    "Q": "Chìa khóa để mở miệng người khác là gì?",
-    "Options": [
-      "Tiền",
-      "Im lặng",
-      "Nụ cười",
-      "Quà"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Thứ gì càng bị lấy cắp càng lớn?",
-    "Options": [
-      "Tiền",
-      "Đá",
-      "Bí mật",
-      "Bánh"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Khi nào một cánh cửa không còn là cánh cửa?",
-    "Options": [
-      "Khi sơn lại",
-      "Khi nó hỏng",
-      "Khi khóa",
-      "Khi nó mở hé"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Cái gì có thể mang tiếng nhưng không có tai?",
-    "Options": [
-      "Tiếng vang",
-      "Đàn violon",
-      "Sóng radio",
-      "Cái loa"
-    ],
+    "Q": "Câu 'Quyển sách này giải thích rõ ràng những khái niệm phức tạp.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 0
   },
   {
-    "Q": "Cái gì có thể bị bắt nhưng không thể ném?",
-    "Options": [
-      "Bướm",
-      "Bóng",
-      "Cảm lạnh",
-      "Cá"
-    ],
-    "AnswerIndex": 2
+    "Q": "Câu 'Một ý tưởng sáng tạo độc đáo có thể thay đổi cả thế giới.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 1
   },
   {
-    "Q": "Cái gì có giường nhưng không ngủ?",
-    "Options": [
-      "Khách sạn",
-      "Đồng hồ",
-      "Con sông",
-      "Cây"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Cái gì có thành phố nhưng không có nhà, sông mà không có nước?",
-    "Options": [
-      "Kế hoạch",
-      "Tranh vẽ",
-      "Bản đồ",
-      "Ảnh chụp"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Bạn chỉ có thể có nó sau khi cho đi. Là gì?",
-    "Options": [
-      "Lời tha thứ",
-      "Quà",
-      "Tiền",
-      "Bí mật"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Thứ gì ai cũng có nhưng hiếm khi dùng đúng cách?",
-    "Options": [
-      "Đôi tay",
-      "Giọng nói",
-      "Thời gian",
-      "Tiền lẻ"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Cái gì có thể bị bẻ nhưng không cầm nắm?",
-    "Options": [
-      "Kẹo",
-      "Lời hứa",
-      "Que kem",
-      "Bút chì"
-    ],
+    "Q": "Câu 'Sức mạnh của sự đoàn kết tạo nên những chiến thắng vĩ đại.' có mấy DANH TỪ?",
+    "Options": ["2", "3", "4", "5"],
     "AnswerIndex": 1
   }
 ]

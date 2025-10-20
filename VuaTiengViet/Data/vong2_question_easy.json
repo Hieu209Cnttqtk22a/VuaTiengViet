@@ -1,202 +1,487 @@
 [
   {
-    "Q": "Màu đen trong ruột bút.",
-    "Tips": "C/M/Ự",
-    "Answer": "MỰC"
+    "Q": "Sắp xếp.",
+    "Tips": "O/M/È",
+    "Answer": "MÈO"
   },
   {
-    "Q": "Giọt vàng giúp bánh rán hát.",
-    "Tips": "U/Ầ/D",
-    "Answer": "DẦU"
+    "Q": "Sắp xếp.",
+    "Tips": "Ó/H/C",
+    "Answer": "CHÓ"
   },
   {
-    "Q": "Cây trồng chữ trên cánh đồng giấy.",
-    "Tips": "Ú/B/T",
+    "Q": "Sắp xếp.",
+    "Tips": "N/B/À",
+    "Answer": "BÀN"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ế/H/G",
+    "Answer": "GHẾ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "H/C/Á/S",
+    "Answer": "SÁCH"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ở/V",
+    "Answer": "VỞ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "T/Ú/B",
     "Answer": "BÚT"
   },
   {
-    "Q": "Nơi thời gian hoá thành mùi thơm và tiếng lách cách.",
-    "Tips": "P/B/Ế",
-    "Answer": "BẾP"
+    "Q": "Sắp xếp.",
+    "Tips": "C/Â/Y",
+    "Answer": "CÂY"
   },
   {
-    "Q": "Ngôi nhà có quai cho đồ uống nóng.",
-    "Tips": "C/C/Ố",
-    "Answer": "CỐC"
+    "Q": "Sắp xếp.",
+    "Tips": "A/O/H",
+    "Answer": "HOA"
   },
   {
-    "Q": "Hai lưỡi gặp nhau để chia đôi.",
-    "Tips": "K/O/É",
-    "Answer": "KÉO"
+    "Q": "Sắp xếp.",
+    "Tips": "H/N/À",
+    "Answer": "NHÀ"
   },
   {
-    "Q": "Sân phẳng cho món ăn trình diễn khi bát nghỉ.",
-    "Tips": "Ĩ/Đ/A",
-    "Answer": "ĐĨA"
+    "Q": "Sắp xếp.",
+    "Tips": "A/Ử/C",
+    "Answer": "CỬA"
   },
   {
-    "Q": "Đàn cừu thư thả trên trời.",
-    "Tips": "Â/Y/M",
-    "Answer": "MÂY"
+    "Q": "Sắp xếp.",
+    "Tips": "G/N/Ô/S",
+    "Answer": "SÔNG"
   },
   {
-    "Q": "Khoảng cách thích rút ngắn.",
-    "Tips": "Ầ/N/G",
-    "Answer": "GẦN"
-  },
-  {
-    "Q": "Cây bút của sợi vải.",
-    "Tips": "T/D/Ệ",
-    "Answer": "DỆT"
-  },
-  {
-    "Q": "Nhánh nhỏ nồng nàn, xua mùi và thêm vị.",
-    "Tips": "Ỏ/I/T",
-    "Answer": "TỎI"
-  },
-  {
-    "Q": "Sợi vàng còn thơm nắng đồng.",
-    "Tips": "M/Ơ/R",
-    "Answer": "RƠM"
-  },
-  {
-    "Q": "Con đường cho điện chạy.",
-    "Tips": "Â/Y/D",
-    "Answer": "DÂY"
-  },
-  {
-    "Q": "Cánh cửa tròn của chiếc lọ.",
-    "Tips": "N/P/Ắ",
-    "Answer": "NẮP"
-  },
-  {
-    "Q": "Bưu tá vô hình của mùi hương.",
-    "Tips": "Ó/I/G",
-    "Answer": "GIÓ"
-  },
-  {
-    "Q": "Chiếc móng kim loại giữ áo lại.",
-    "Tips": "C/M/Ó",
-    "Answer": "MÓC"
-  },
-  {
-    "Q": "Cơn mưa bạn tự bật.",
-    "Tips": "T/Ắ/M",
-    "Answer": "TẮM"
-  },
-  {
-    "Q": "Thân dài ngọt, ép thành dòng mát mùa trưa.",
-    "Tips": "M/A/Í",
-    "Answer": "MÍA"
-  },
-  {
-    "Q": "Ẩn số đời sống: đọc kĩ từng ký tự, ghép thành một thứ quen thuộc.",
-    "Tips": "K/P/Ẹ",
-    "Answer": "KẸP"
-  },
-  {
-    "Q": "Bụng tròn giữ bí mật sôi lăn tăn.",
-    "Tips": "N/I/Ồ",
-    "Answer": "NỒI"
-  },
-  {
-    "Q": "Dàn nhạc giọt gõ mái.",
-    "Tips": "M/Ư/A",
-    "Answer": "MƯA"
-  },
-  {
-    "Q": "Chấm tròn ra lệnh cho máy.",
-    "Tips": "T/Ú/N",
-    "Answer": "NÚT"
-  },
-  {
-    "Q": "Khi bàn tay thôi níu.",
-    "Tips": "R/Ơ/I",
-    "Answer": "RƠI"
-  },
-  {
-    "Q": "Cặp gỗ đi thành đôi, nhấc thức ăn không phát tiếng.",
-    "Tips": "A/Đ/Ũ",
-    "Answer": "ĐŨA"
-  },
-  {
-    "Q": "Con đường treo giữa hai bờ.",
-    "Tips": "C/U/Ầ",
-    "Answer": "CẦU"
-  },
-  {
-    "Q": "Cơn mưa nhỏ dành riêng cho tóc.",
-    "Tips": "Ộ/I/G",
-    "Answer": "GỘI"
-  },
-  {
-    "Q": "Nơi thuyền nghe tiếng sóng vỗ sát tai.",
-    "Tips": "B/N/Ế",
-    "Answer": "BẾN"
-  },
-  {
-    "Q": "Hang đá nhỏ cho hạt ngũ cốc.",
-    "Tips": "C/I/Ố",
-    "Answer": "CỐI"
-  },
-  {
-    "Q": "Cánh tay kim loại của dòng nước.",
-    "Tips": "Ò/V/I",
-    "Answer": "VÒI"
-  },
-  {
-    "Q": "Sợi chỉ nối hai mảnh khác nhau.",
-    "Tips": "Y/M/A",
-    "Answer": "MAY"
-  },
-  {
-    "Q": "Biển được bẻ vụn thành vô số hạt nhỏ.",
-    "Tips": "T/Á/C",
-    "Answer": "CÁT"
-  },
-  {
-    "Q": "Tấm lưng khổng lồ của trái đất.",
-    "Tips": "I/Ú/N",
+    "Q": "Sắp xếp.",
+    "Tips": "Ú/I/N",
     "Answer": "NÚI"
   },
   {
-    "Q": "Vật biến điện thành việc.",
-    "Tips": "Á/Y/M",
-    "Answer": "MÁY"
+    "Q": "Sắp xếp.",
+    "Tips": "A/M/Ư",
+    "Answer": "MƯA"
   },
   {
-    "Q": "Những câu chuyện đã hết vai trò.",
-    "Tips": "C/Á/R",
-    "Answer": "RÁC"
+    "Q": "Sắp xếp.",
+    "Tips": "G/Ắ/N/N",
+    "Answer": "NẮNG"
   },
   {
-    "Q": "Quả tạ biết nhắm đinh.",
-    "Tips": "B/A/Ú",
-    "Answer": "BÚA"
+    "Q": "Sắp xếp.",
+    "Tips": "O/G/Ạ",
+    "Answer": "GẠO"
   },
   {
-    "Q": "Mái nhà di động của cái đầu vào trưa nắng.",
-    "Tips": "N/N/Ó",
-    "Answer": "NÓN"
+    "Q": "Sắp xếp.",
+    "Tips": "Ố/I/U/M",
+    "Answer": "MUỐI"
   },
   {
-    "Q": "Lưỡi răng cắn gỗ chậm rãi.",
-    "Tips": "C/A/Ư",
-    "Answer": "CƯA"
+    "Q": "Sắp xếp.",
+    "Tips": "Ờ/Ư/N/G/Đ",
+    "Answer": "ĐƯỜNG"
   },
   {
-    "Q": "Vành cao su ôm bánh xe.",
-    "Tips": "P/L/Ố",
-    "Answer": "LỐP"
+    "Q": "Sắp xếp.",
+    "Tips": "H/N/Á/B",
+    "Answer": "BÁNH"
   },
   {
-    "Q": "Da thứ hai của quần áo.",
-    "Tips": "I/Ả/V",
-    "Answer": "VẢI"
+    "Q": "Sắp xếp.",
+    "Tips": "O/K/Ẹ",
+    "Answer": "KẸO"
   },
   {
-    "Q": "Cục thời gian quay ngược cho nét bút chì.",
-    "Tips": "T/Ẩ/Y",
-    "Answer": "TẨY"
+    "Q": "Sắp xếp.",
+    "Tips": "O/Á/T",
+    "Answer": "TÁO"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "A/M/C",
+    "Answer": "CAM"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "H/C/N/A",
+    "Answer": "CHANH"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ê/L",
+    "Answer": "LÊ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "I/Đ",
+    "Answer": "ĐI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "G/N/Ứ/Đ",
+    "Answer": "ĐỨNG"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/N/Ằ",
+    "Answer": "NẰM"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "G/Ồ/I/N",
+    "Answer": "NGỒI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "N/Ă",
+    "Answer": "ĂN"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "G/N/Ố/U",
+    "Answer": "UỐNG"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "H/C/Ọ",
+    "Answer": "HỌC"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "I/Ơ/C/H",
+    "Answer": "CHƠI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ọ/C/Đ",
+    "Answer": "ĐỌC"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "T/Ế/I/V",
+    "Answer": "VIẾT"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ó/I/N",
+    "Answer": "NÓI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ờ/I/Ư/C",
+    "Answer": "CƯỜI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "C/Ó/H/K",
+    "Answer": "KHÓC"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "G/N/Ủ",
+    "Answer": "NGỦ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "C/Ứ/H/T",
+    "Answer": "THỨC"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "U/Ê/Y",
+    "Answer": "YÊU"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "H/T/É/G",
+    "Answer": "GHÉT"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "T/Ố/T",
+    "Answer": "TỐT"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "U/Ấ/X",
+    "Answer": "XẤU"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "P/Đ/Ẹ",
+    "Answer": "ĐẸP"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "O/A/C",
+    "Answer": "CAO"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "P/Ấ/H/T",
+    "Answer": "THẤP"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "I/À/D",
+    "Answer": "DÀI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "N/Ắ/G/N",
+    "Answer": "NGẮN"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ó/N/G/N",
+    "Answer": "NÓNG"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "H/N/L/Ạ",
+    "Answer": "LẠNH"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "I/V/U",
+    "Answer": "VUI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ồ/U/B/N",
+    "Answer": "BUỒN"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "N/A/H/H/N",
+    "Answer": "NHANH"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/H/C/Ậ",
+    "Answer": "CHẬM"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "G/N/Ắ/T/R",
+    "Answer": "TRẮNG"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "N/Đ/E",
+    "Answer": "ĐEN"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Đ/Ỏ",
+    "Answer": "ĐỎ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "H/A/X/N",
+    "Answer": "XANH"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "G/N/À/V",
+    "Answer": "VÀNG"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/Í/T",
+    "Answer": "TÍM"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Â/U/N",
+    "Answer": "NÂU"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/Ớ/I",
+    "Answer": "MỚI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "C/Ũ",
+    "Answer": "CŨ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ẻ/R",
+    "Answer": "RẺ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "T/Đ/Ắ",
+    "Answer": "ĐẮT"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Đ/Ú/G/N",
+    "Answer": "ĐÚNG"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "A/S/I",
+    "Answer": "SAI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "T/A/Y",
+    "Answer": "TAY"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Â/H/N/C",
+    "Answer": "CHÂN"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ầ/U/Đ",
+    "Answer": "ĐẦU"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "T/Ắ/M",
+    "Answer": "MẮT"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "I/Ũ/M",
+    "Answer": "MŨI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "G/N/Ệ/I/M",
+    "Answer": "MIỆNG"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "A/I/T",
+    "Answer": "TAI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ó/C/T",
+    "Answer": "TÓC"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/C/Ơ",
+    "Answer": "CƠM"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "H/N/A/C",
+    "Answer": "CANH"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "A/C/Á",
+    "Answer": "CÁ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "T/H/Ị/T",
+    "Answer": "THỊT"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "U/A/R",
+    "Answer": "RAU"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "B/Ố",
+    "Answer": "BỐ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/Ẹ",
+    "Answer": "MẸ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "H/N/A",
+    "Answer": "ANH"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ị/H/C",
+    "Answer": "CHỊ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/E",
+    "Answer": "EM"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Â/Y/Ả/B",
+    "Answer": "BẢY"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/Á/T",
+    "Answer": "TÁM"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "N/Í/H/C",
+    "Answer": "CHÍN"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ờ/Ư/I/M",
+    "Answer": "MƯỜI"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/Â/T/R",
+    "Answer": "TRĂM"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ì/H/N/N/G",
+    "Answer": "NGHÌN"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Â/N/X/U",
+    "Answer": "XUÂN"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "Ạ/H",
+    "Answer": "HẠ"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "U/H/T",
+    "Answer": "THU"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "G/Đ/Ô/N",
+    "Answer": "ĐÔNG"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "M/Y/Â",
+    "Answer": "MÂY"
+  },
+  {
+    "Q": "Sắp xếp.",
+    "Tips": "I/Ó/G",
+    "Answer": "GIÓ"
   }
 ]

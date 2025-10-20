@@ -1,1002 +1,759 @@
 [
+  // --- Dạng 1: Viết đúng chính tả (ĐÃ SỬA LỖI) ---
   {
-    "Q": "Tháng nào trong năm có ít nhất 28 ngày?",
+    "Q": "Từ nào sau đây viết ĐÚNG chính tả?",
     "Options": [
-      "Tất cả các tháng",
-      "Chỉ tháng Hai năm nhuận",
-      "Không tháng nào",
-      "Chỉ tháng Hai"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì càng lau càng ướt?",
-    "Options": [
-      "Mặt bàn",
-      "Khăn tắm",
-      "Quần áo",
-      "Thảm"
+      "Sáng lạng",
+      "Xán lạn",
+      "Sán lạn",
+      "Xáng lạng"
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Cái gì có nhiều phím nhưng không mở được ổ khóa?",
+    "Q": "Đâu là cách viết đúng?",
     "Options": [
-      "Piano",
-      "Cửa",
-      "Bàn phím",
-      "Điện thoại phím cứng"
+      "Giả thuyết",
+      "Giả thiết",
+      "Dả thuyết",
+      "Dả thiết"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết SAI chính tả?",
+    "Options": [
+      "Bác sĩ",
+      "Y sĩ",
+      "Nha sĩ",
+      "Bác sỹ"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Sửa xe",
+      "Chữa xe",
+      "Sữa xe",
+      "Chửa xe"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Lãn công",
+      "Lãng công",
+      "Nãn công",
+      "Nãng công"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Đâu là từ viết đúng để chỉ sự 'bàn bạc'?",
+    "Options": [
+      "Bàng bạc",
+      "Bàn bạc",
+      "Bàn bạt",
+      "Bàng bạt"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Lắp ráp",
+      "Nắp ráp",
+      "Lắp dáp",
+      "Nắp dáp"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn từ đúng trong các từ sau:",
+    "Options": [
+      "Nóng nảy",
+      "Nóng nải",
+      "Lóng nảy",
+      "Lóng nải"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết SAI chính tả?",
+    "Options": [
+      "Dịu dàng",
+      "Rì rào",
+      "Rung rinh",
+      "Diệu hiền"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Đâu là cách viết đúng?",
+    "Options": [
+      "Huyên náo",
+      "Huyên lào",
+      "Huyền náo",
+      "Huyền lào"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Nề nếp",
+      "Lề nếp",
+      "Nề nép",
+      "Lề nép"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Rành mạch",
+      "Dành mạch",
+      "Giành mạch",
+      "Ràng mạch"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Rổ rá",
+      "Dổ rá",
+      "Rổ giá",
+      "Dổ giá"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Đâu là từ viết đúng?",
+    "Options": [
+      "Rườm rà",
+      "Dườm dà",
+      "Rườm dà",
+      "Dườm rà"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết SAI?",
+    "Options": [
+      "Lưu luyến",
+      "Luyến tiếc",
+      "Quyến luyến",
+      "Lưu liến"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Xuất sắc",
+      "Suất sắc",
+      "Xuất xắc",
+      "Suất xắc"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Dành dụm",
+      "Giành dụm",
+      "Dành dóm",
+      "Giành dóm"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Đâu là từ viết đúng?",
+    "Options": [
+      "Chỉn chu",
+      "Chỉnh chu",
+      "Chỉn tru",
+      "Chỉnh tru"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Cổ xúy",
+      "Cổ súy",
+      "Cổ xứy",
+      "Cổ sý"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Lãng mạn",
+      "Lãng mạng",
+      "Lãng mạn",
+      "Lãng mạng"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Khúc khuỷu",
+      "Khúc khủy",
+      "Khúc khỉu",
+      "Khúc khủy"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Đâu là từ viết đúng?",
+    "Options": [
+      "Huyên thuyên",
+      "Huyên thiên",
+      "Huyên thiêng",
+      "Huyên thuyên"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào sau đây viết đúng?",
+    "Options": [
+      "Vô hình trung",
+      "Vô hình chung",
+      "Vô hình chong",
+      "Vô hình trong"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn từ viết đúng:",
+    "Options": [
+      "Dã ngoại",
+      "Giã ngoại",
+      "Dã ngọa",
+      "Giã ngọa"
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Từ nào viết đúng?",
+    "Options": [
+      "Rõ rệt",
+      "Rõ dệt",
+      "Rõ rệt",
+      "Rõ dệt"
+    ],
+    "AnswerIndex": 0
+  },
+
+  // --- Dạng 2: Điền từ còn thiếu (25 câu) ---
+  {
+    "Q": "Điền từ còn thiếu: 'Gieo gió gặt ___.'",
+    "Options": ["bão", "mưa", "lốc", "xoáy"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Hoàn thành câu: 'Ăn cháo đá ___.'",
+    "Options": ["nồi", "bát", "thìa", "đũa"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Cháy nhà ra mặt ___.'",
+    "Options": ["người", "hàng xóm", "chuột", "mèo"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'Bút sa gà ___.'",
+    "Options": ["chạy", "bay", "chết", "sống"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Cái khó bó cái ___.'",
+    "Options": ["khôn", "dại", "chân", "tay"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Hoàn thành câu: 'Đứng núi này trông núi ___.'",
+    "Options": ["kia", "khác", "nọ", "cao"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Đời cha ăn mặn, đời con khát ___.'",
+    "Options": ["bia", "sữa", "nước", "canh"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'Đầu voi đuôi ___.'",
+    "Options": ["mèo", "lợn", "hổ", "chuột"],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Đánh kẻ chạy đi, không ai đánh người chạy ___.'",
+    "Options": ["vào", "lại", "tới", "đến"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Hoàn thành câu: 'Gừng càng già càng ___.'",
+    "Options": ["cay", "đắng", "ngọt", "chua"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Há miệng chờ ___.'",
+    "Options": ["cơm", "quà", "sung", "táo"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'Khôn nhà dại ___.'",
+    "Options": ["ngõ", "đường", "sân", "chợ"],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Mạnh vì gạo, bạo vì ___.'",
+    "Options": ["tiền", "vàng", "đất", "súng"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Hoàn thành câu: 'Nước chảy đá ___.'",
+    "Options": ["trôi", "lở", "mòn", "vỡ"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Thẳng như ruột ___.'",
+    "Options": ["mèo", "lợn", "ngựa", "bò"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'Thua keo này ta bày keo ___.'",
+    "Options": ["khác", "mới", "sau", "kia"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Thùng rỗng kêu ___.'",
+    "Options": ["vang", "to", "lớn", "nhỏ"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Hoàn thành câu: 'Tiền nào của ___.'",
+    "Options": ["nấy", "đó", "kia", "ấy"],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'Trèo cao ngã ___.'",
+    "Options": ["nhẹ", "sấp", "ngửa", "đau"],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Hoàn thành câu: 'Vỏ quýt dày có móng tay ___.'",
+    "Options": ["dài", "cứng", "sắc", "nhọn"],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Xanh vỏ đỏ ___.'",
+    "Options": ["ruột", "lòng", "tim", "gan"],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Hoàn thành câu: 'Yêu cho roi cho ___.'",
+    "Options": ["kẹo", "bánh", "vọt", "thịt"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Điền vào chỗ trống: 'An cư lạc ___.'",
+    "Options": ["thổ", "gia", "nghiệp", "tộc"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Hoàn thành câu: 'Buôn có bạn, bán có ___.'",
+    "Options": ["làng", "xã", "phường", "hội"],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Điền từ còn thiếu: 'Cá không ăn muối cá ___.'",
+    "Options": ["thối", "thiu", "hỏng", "ươn"],
+    "AnswerIndex": 3
+  },
+
+  // --- Dạng 3: Sửa lỗi sai trong câu (25 câu) ---
+  {
+    "Q": "Câu nào sau đây mắc lỗi thừa từ?",
+    "Options": [
+      "Em là học sinh lớp 5.",
+      "Hai anh em cậu ấy đều học giỏi.",
+      "Bố em là một người nông dân.",
+      "Hoa hồng là loài hoa đẹp."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Chọn câu đúng:",
+    "Options": [
+      "Mẹ em đang nấu cơm nước.",
+      "Mẹ em đang nấu cơm.",
+      "Mẹ em đang nấu nước.",
+      "Mẹ em đang nấu cơm và nước."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Câu nào diễn đạt trong sáng nhất?",
+    "Options": [
+      "Em bé có một đôi mắt rất đẹp.",
+      "Đôi mắt của em bé rất đẹp.",
+      "Em bé có đôi mắt rất đẹp.",
+      "Tất cả đều đúng."
     ],
     "AnswerIndex": 2
   },
   {
-    "Q": "Cái gì càng dùng càng sắc?",
+    "Q": "Tìm câu không mắc lỗi:",
     "Options": [
-      "Dao",
-      "Bút chì",
-      "Trí tuệ",
-      "Kéo"
+      "Nhà trường tổ chức đi du lịch cho học sinh.",
+      "Nhà trường tổ chức chuyến đi du lịch cho học sinh.",
+      "Nhà trường tổ chức cuộc đi du lịch cho học sinh.",
+      "Nhà trường tổ chức một chuyến đi du lịch cho học sinh."
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 0
   },
   {
-    "Q": "Bạn mở cửa thấy trời mưa, không ô, không mũ mà tóc không ướt. Vì sao?",
+    "Q": "Câu nào sau đây đúng?",
     "Options": [
-      "Do mưa nhẹ",
-      "Do gió",
-      "Bạn hói",
-      "Do phép thuật"
+      "Tôi rất thích nghe nhạc và đọc sách.",
+      "Tôi rất thích nghe nhạc cũng như đọc sách.",
+      "Tôi rất thích nghe nhạc và cả đọc sách.",
+      "Tất cả đều đúng."
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 0
   },
   {
-    "Q": "Cái gì có cổ mà không có miệng?",
+    "Q": "Chọn câu đúng:",
     "Options": [
-      "Bình trà",
-      "Chai",
-      "Áo",
-      "Vòi nước"
+      "Bức tranh này thật là đẹp.",
+      "Bức tranh này thật đẹp.",
+      "Bức tranh này đẹp thật.",
+      "Cả B và C đều đúng."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Câu nào diễn đạt tốt nhất?",
+    "Options": [
+      "Phong cảnh nơi đây thật đẹp.",
+      "Phong cảnh nơi đây rất đẹp.",
+      "Phong cảnh nơi đây đẹp.",
+      "Phong cảnh nơi đây đẹp quá."
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Cái gì có tai nhưng không nghe được?",
+    "Q": "Tìm câu không mắc lỗi:",
     "Options": [
-      "Cái ghế",
-      "Mèo",
-      "Cái ấm nước",
-      "Tai nghe"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Thứ gì thuộc về bạn nhưng người khác dùng nhiều hơn?",
-    "Options": [
-      "Tên của bạn",
-      "Áo của bạn",
-      "Tiền của bạn",
-      "Giày của bạn"
+      "Gia đình em có bốn người.",
+      "Gia đình của em có bốn người.",
+      "Gia đình em gồm có bốn người.",
+      "Gia đình em là có bốn người."
     ],
     "AnswerIndex": 0
   },
   {
-    "Q": "Cái gì bạn có thể giữ mà không chạm vào?",
+    "Q": "Câu nào sau đây đúng?",
     "Options": [
-      "Bí mật",
-      "Cảm xúc",
-      "Hơi thở",
-      "Lời hứa"
+      "Em hứa sẽ cố gắng học tập.",
+      "Em xin hứa sẽ cố gắng học tập.",
+      "Em hứa sẽ cố gắng học tập thật tốt.",
+      "Cả A và C đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Thứ gì luôn đến nhưng không bao giờ tới?",
+    "Q": "Chọn câu đúng:",
     "Options": [
-      "Ngày mai",
-      "Giáng sinh",
-      "Tết",
-      "Mùa hè"
+      "Em rất thích ăn phở bò Hà Nội.",
+      "Em rất thích ăn món phở bò Hà Nội.",
+      "Em rất thích ăn phở bò của Hà Nội.",
+      "Tất cả đều đúng."
     ],
     "AnswerIndex": 0
   },
   {
-    "Q": "Thứ gì có thể bị vỡ mà không chạm vào?",
+    "Q": "Câu nào diễn đạt trong sáng nhất?",
     "Options": [
-      "Bóng bay",
-      "Kính",
-      "Vỏ trứng",
-      "Im lặng"
+      "Bầu trời hôm nay trong xanh.",
+      "Bầu trời hôm nay rất trong xanh.",
+      "Bầu trời hôm nay thật trong xanh.",
+      "Bầu trời hôm nay trong xanh quá."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Tìm câu không mắc lỗi:",
+    "Options": [
+      "Phong cảnh nơi đây hùng vĩ.",
+      "Phong cảnh nơi đây thật hùng vĩ.",
+      "Phong cảnh nơi đây rất hùng vĩ.",
+      "Tất cả đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Thứ gì luôn trước mặt bạn nhưng bạn không nhìn thấy?",
+    "Q": "Câu nào sau đây đúng?",
     "Options": [
-      "Tương lai",
-      "Âm thanh",
-      "Bóng tối",
-      "Không khí"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Thứ gì đi khắp thế giới nhưng vẫn ở một chỗ?",
-    "Options": [
-      "Mạng Internet",
-      "Ánh sáng",
-      "Gió",
-      "Tem thư"
+      "Em cảm thấy vui.",
+      "Em cảm thấy rất vui.",
+      "Em cảm thấy vui lắm.",
+      "Tất cả đều đúng."
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Bạn càng lấy đi càng để lại nhiều. Là gì?",
+    "Q": "Chọn câu đúng:",
     "Options": [
-      "Dấu chân",
-      "Cát",
-      "Tiền lẻ",
-      "Kỷ niệm"
+      "Bạn Lan là một học sinh giỏi.",
+      "Bạn Lan là học sinh giỏi.",
+      "Bạn Lan là một trong những học sinh giỏi.",
+      "Tất cả đều đúng."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Câu nào diễn đạt tốt nhất?",
+    "Options": [
+      "Chú công an đang làm nhiệm vụ.",
+      "Chú công an đang thực hiện nhiệm vụ.",
+      "Chú công an đang thi hành nhiệm vụ.",
+      "Tất cả đều đúng."
     ],
     "AnswerIndex": 0
   },
   {
-    "Q": "Cái gì có đầu và đuôi nhưng không có thân?",
+    "Q": "Tìm câu không mắc lỗi:",
     "Options": [
-      "Con rắn",
-      "Đồng xu",
-      "Sợi dây",
-      "Cá"
+      "Bà em kể chuyện cổ tích.",
+      "Bà em kể cho em nghe chuyện cổ tích.",
+      "Bà em kể chuyện cổ tích cho em nghe.",
+      "Tất cả đều đúng."
     ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Câu nào sau đây đúng?",
+    "Options": [
+      "Chiếc áo mới làm em tự tin.",
+      "Với chiếc áo mới, em tự tin.",
+      "Em tự tin với chiếc áo mới.",
+      "Tất cả đều đúng."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn câu đúng:",
+    "Options": [
+      "Hình ảnh người nông dân cho thấy sự cần cù của họ.",
+      "Qua hình ảnh người nông dân, cho thấy sự cần cù của họ.",
+      "Từ hình ảnh người nông dân, đã cho thấy sự cần cù.",
+      "Hình ảnh người nông dân đã cho thấy."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu nào diễn đạt trong sáng nhất?",
+    "Options": [
+      "Tuy nhà nghèo nhưng Lan học giỏi.",
+      "Dù nhà nghèo nhưng Lan học giỏi.",
+      "Mặc dù nhà nghèo nhưng Lan học giỏi.",
+      "Tất cả đều đúng."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Tìm câu không mắc lỗi:",
+    "Options": [
+      "Anh ấy bị ốm nên không đi học.",
+      "Anh ấy bị ốm vì vậy không đi học.",
+      "Vì bị ốm nên anh ấy không đi học.",
+      "Tất cả đều đúng."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Câu nào sau đây đúng?",
+    "Options": [
+      "Chúng ta phải yêu thương, đùm bọc nhau.",
+      "Chúng ta phải yêu thương, đùm bọc lẫn nhau.",
+      "Chúng ta phải biết yêu thương, đùm bọc lẫn nhau.",
+      "Tất cả đều đúng."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn câu đúng:",
+    "Options": [
+      "Mẹ em mua một con gà trống.",
+      "Mẹ em mua một con gà trống về nuôi.",
+      "Mẹ em mua một con gà trống để thịt.",
+      "Tất cả đều đúng."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu nào diễn đạt tốt nhất?",
+    "Options": [
+      "Anh ấy là một người lính dũng cảm.",
+      "Anh ấy là một người lính rất dũng cảm.",
+      "Anh ấy là một người lính dũng cảm nhất.",
+      "Anh ấy là một người lính dũng cảm vô cùng."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Tìm câu không mắc lỗi:",
+    "Options": [
+      "Giá cả các mặt hàng đang tăng.",
+      "Các mặt hàng đang tăng giá cả.",
+      "Giá cả đang tăng các mặt hàng.",
+      "Tăng giá cả các mặt hàng."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu nào sau đây đúng?",
+    "Options": [
+      "Bố em là công nhân.",
+      "Bố của em là một người công nhân.",
+      "Đối với em, bố em là công nhân.",
+      "Bố em hiện đang là một công nhân."
+    ],
+    "AnswerIndex": 0
+  },
+
+  // --- Dạng 4: Đếm số danh từ, động từ, tính từ (25 câu) ---
+  {
+    "Q": "Câu 'Cô giáo đang giảng bài.' có mấy DANH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Cái gì có tay nhưng không vỗ?",
-    "Options": [
-      "Robot",
-      "Đồng hồ",
-      "Búp bê",
-      "Cối xay"
-    ],
+    "Q": "Câu 'Bầu trời xanh thẳm.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Cái gì có miệng nhưng không nói?",
-    "Options": [
-      "Cái chum",
-      "Cái loa",
-      "Sông",
-      "Bình hoa"
-    ],
-    "AnswerIndex": 2
+    "Q": "Câu 'Dòng sông chảy xiết.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
   },
   {
-    "Q": "Cái gì có thể lấp đầy căn phòng mà không chiếm chỗ?",
-    "Options": [
-      "Âm nhạc",
-      "Không khí",
-      "Mùi hương",
-      "Ánh sáng"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Thứ gì chỉ được dùng khi bị vỡ?",
-    "Options": [
-      "Bóng đèn",
-      "Quả trứng",
-      "Cốc thủy tinh",
-      "Cửa kính"
-    ],
+    "Q": "Câu 'Cánh đồng lúa chín vàng.' có mấy DANH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Thứ gì có răng nhưng không cắn?",
-    "Options": [
-      "Lược",
-      "Cá sấu",
-      "Kìm",
-      "Kẹp giấy"
-    ],
+    "Q": "Câu 'Con đường làng quanh co.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 0
   },
   {
-    "Q": "Cái gì có tim nhưng không đập?",
-    "Options": [
-      "Đồng hồ",
-      "Cá",
-      "Máy bơm",
-      "Lá bài"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Cái gì luôn chạy mà không biết đi?",
-    "Options": [
-      "Thời gian",
-      "Tin tức",
-      "Nước",
-      "Gió"
-    ],
+    "Q": "Câu 'Tiếng chim hót líu lo.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 0
   },
   {
-    "Q": "Cái gì càng lấy đi càng lớn?",
-    "Options": [
-      "Cái hố",
-      "Bức tường",
-      "Bánh",
-      "Đá"
-    ],
+    "Q": "Câu 'Mặt trời mọc đỏ rực.' có mấy DANH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 0
   },
   {
-    "Q": "Chọn câu dùng 'vì vậy' đúng:",
-    "Options": [
-      "Trời mưa vì vậy, chúng em mang áo mưa.",
-      "Trời mưa vì vậy chúng em, mang áo mưa.",
-      "Trời mưa, vì vậy chúng em mang áo mưa.",
-      "Vì vậy trời mưa chúng em mang áo mưa."
-    ],
-    "AnswerIndex": 2
+    "Q": "Câu 'Làn gió mát rượi.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
   },
   {
-    "Q": "Câu nào thể hiện sự lịch sự khi nhờ vả?",
-    "Options": [
-      "Làm ngay đi!",
-      "Bạn giúp mình với nhé?",
-      "Phải làm chứ!",
-      "Sao lâu vậy?"
-    ],
+    "Q": "Câu 'Đàn cò trắng bay lượn.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Những ngôi sao lấp lánh.' có mấy DANH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Ánh trăng vàng dịu dàng.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Khi nhận quà, nên nói:",
-    "Options": [
-      "Đổi món khác được không?",
-      "Cảm ơn bạn nhiều!",
-      "Có mỗi vậy thôi à?",
-      "Đắt không?"
-    ],
+    "Q": "Câu 'Tiếng sóng vỗ rì rào.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Khu vườn xanh mướt.' có mấy DANH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Con thuyền lướt nhẹ.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Những giọt sương long lanh.' có mấy ĐỘNG TỪ?",
+    "Options": ["0", "1", "2", "3"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Cơn mưa rào bất chợt.' có mấy DANH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Cầu vồng rực rỡ.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Gia đình em sống hạnh phúc.' có mấy ĐỘNG TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Ngôi trường của em khang trang.' có mấy DANH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Bạn bè em đoàn kết.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Thầy cô giáo tận tình.' có mấy ĐỘNG TỪ?",
+    "Options": ["0", "1", "2", "3"],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Câu 'Em yêu quê hương.' có mấy DANH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Khi nhận tin chưa rõ nguồn, nên:",
-    "Options": [
-      "Bỏ qua mãi mãi",
-      "Kiểm chứng trước khi chia sẻ",
-      "Chia sẻ ngay",
-      "Thêm thắt cho hấp dẫn"
-    ],
+    "Q": "Câu 'Tổ quốc em tươi đẹp.' có mấy TÍNH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 1
   },
   {
-    "Q": "Trong bữa ăn gia đình, hành vi nào phù hợp?",
-    "Options": [
-      "Chờ mọi người rồi mới ăn",
-      "Vừa ăn vừa nói to",
-      "Đặt khuỷu tay lên bàn",
-      "Bấm điện thoại"
-    ],
+    "Q": "Câu 'Lịch sử dân tộc ta hào hùng.' có mấy ĐỘNG TỪ?",
+    "Options": ["0", "1", "2", "3"],
     "AnswerIndex": 0
   },
   {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Ghế",
-      "Đèn",
-      "Tủ",
-      "Cá"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Đèn",
-      "Ghế",
-      "Tủ",
-      "Giày"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Xe đạp",
-      "Bàn",
-      "Đèn",
-      "Tủ"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Giày",
-      "Đèn",
-      "Bàn",
-      "Ghế"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Nho",
-      "Cà rốt",
-      "Chuối",
-      "Táo"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Táo",
-      "Hành",
-      "Nho",
-      "Cam"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Táo",
-      "Khoai tây",
-      "Cam",
-      "Chuối"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Táo",
-      "Chuối",
-      "Cam",
-      "Hành"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Cá heo",
-      "Chó",
-      "Tủ",
-      "Voi"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Chó",
-      "Cá heo",
-      "Mèo",
-      "Tủ"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Chó",
-      "Voi",
-      "Bàn",
-      "Cá heo"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Mèo",
-      "Bàn",
-      "Cá heo",
-      "Chó"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Bút bi",
-      "Thước",
-      "Chảo",
-      "Tẩy"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Bàn ủi",
-      "Thước",
-      "Tẩy",
-      "Bút bi"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Bút chì",
-      "Nồi",
-      "Thước",
-      "Bút bi"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Bút chì",
-      "Chảo",
-      "Bút bi",
-      "Tẩy"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Xe máy",
-      "Ô tô",
-      "Xe đạp",
-      "Bút"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Bút",
-      "Ô tô",
-      "Tàu hỏa",
-      "Xe đạp"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Xe máy",
-      "Xe đạp",
-      "Kéo",
-      "Ô tô"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Tàu hỏa",
-      "Bút",
-      "Ô tô",
-      "Xe máy"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Tháng nào trong năm có ít nhất 28 ngày?",
-    "Options": [
-      "Chỉ tháng Hai",
-      "Tất cả các tháng",
-      "Chỉ tháng Hai năm nhuận",
-      "Không tháng nào"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì càng lau càng ướt?",
-    "Options": [
-      "Mặt bàn",
-      "Khăn tắm",
-      "Quần áo",
-      "Thảm"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì có nhiều phím nhưng không mở được ổ khóa?",
-    "Options": [
-      "Điện thoại phím cứng",
-      "Cửa",
-      "Piano",
-      "Bàn phím"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Cái gì càng dùng càng sắc?",
-    "Options": [
-      "Kéo",
-      "Bút chì",
-      "Dao",
-      "Trí tuệ"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Bạn mở cửa thấy trời mưa, không ô, không mũ mà tóc không ướt. Vì sao?",
-    "Options": [
-      "Do mưa nhẹ",
-      "Bạn hói",
-      "Do phép thuật",
-      "Do gió"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì có cổ mà không có miệng?",
-    "Options": [
-      "Bình trà",
-      "Vòi nước",
-      "Chai",
-      "Áo"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Cái gì có tai nhưng không nghe được?",
-    "Options": [
-      "Mèo",
-      "Tai nghe",
-      "Cái ấm nước",
-      "Cái ghế"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Thứ gì thuộc về bạn nhưng người khác dùng nhiều hơn?",
-    "Options": [
-      "Tiền của bạn",
-      "Áo của bạn",
-      "Giày của bạn",
-      "Tên của bạn"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Cái gì bạn có thể giữ mà không chạm vào?",
-    "Options": [
-      "Cảm xúc",
-      "Bí mật",
-      "Hơi thở",
-      "Lời hứa"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Thứ gì luôn đến nhưng không bao giờ tới?",
-    "Options": [
-      "Ngày mai",
-      "Giáng sinh",
-      "Tết",
-      "Mùa hè"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Thứ gì có thể bị vỡ mà không chạm vào?",
-    "Options": [
-      "Kính",
-      "Vỏ trứng",
-      "Bóng bay",
-      "Im lặng"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Thứ gì luôn trước mặt bạn nhưng bạn không nhìn thấy?",
-    "Options": [
-      "Không khí",
-      "Âm thanh",
-      "Tương lai",
-      "Bóng tối"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Thứ gì đi khắp thế giới nhưng vẫn ở một chỗ?",
-    "Options": [
-      "Mạng Internet",
-      "Gió",
-      "Tem thư",
-      "Ánh sáng"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Bạn càng lấy đi càng để lại nhiều. Là gì?",
-    "Options": [
-      "Dấu chân",
-      "Cát",
-      "Tiền lẻ",
-      "Kỷ niệm"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì có đầu và đuôi nhưng không có thân?",
-    "Options": [
-      "Con rắn",
-      "Đồng xu",
-      "Sợi dây",
-      "Cá"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì có tay nhưng không vỗ?",
-    "Options": [
-      "Robot",
-      "Đồng hồ",
-      "Cối xay",
-      "Búp bê"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì có miệng nhưng không nói?",
-    "Options": [
-      "Cái chum",
-      "Bình hoa",
-      "Cái loa",
-      "Sông"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Cái gì có thể lấp đầy căn phòng mà không chiếm chỗ?",
-    "Options": [
-      "Ánh sáng",
-      "Mùi hương",
-      "Âm nhạc",
-      "Không khí"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Thứ gì chỉ được dùng khi bị vỡ?",
-    "Options": [
-      "Quả trứng",
-      "Cửa kính",
-      "Bóng đèn",
-      "Cốc thủy tinh"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Thứ gì có răng nhưng không cắn?",
-    "Options": [
-      "Kìm",
-      "Kẹp giấy",
-      "Lược",
-      "Cá sấu"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Cái gì có tim nhưng không đập?",
-    "Options": [
-      "Đồng hồ",
-      "Cá",
-      "Lá bài",
-      "Máy bơm"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Cái gì luôn chạy mà không biết đi?",
-    "Options": [
-      "Nước",
-      "Tin tức",
-      "Gió",
-      "Thời gian"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Cái gì càng lấy đi càng lớn?",
-    "Options": [
-      "Bánh",
-      "Cái hố",
-      "Đá",
-      "Bức tường"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Chọn câu dùng 'vì vậy' đúng:",
-    "Options": [
-      "Trời mưa vì vậy chúng em, mang áo mưa.",
-      "Vì vậy trời mưa chúng em mang áo mưa.",
-      "Trời mưa vì vậy, chúng em mang áo mưa.",
-      "Trời mưa, vì vậy chúng em mang áo mưa."
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Câu nào thể hiện sự lịch sự khi nhờ vả?",
-    "Options": [
-      "Bạn giúp mình với nhé?",
-      "Sao lâu vậy?",
-      "Làm ngay đi!",
-      "Phải làm chứ!"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Khi nhận quà, nên nói:",
-    "Options": [
-      "Cảm ơn bạn nhiều!",
-      "Đổi món khác được không?",
-      "Đắt không?",
-      "Có mỗi vậy thôi à?"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Khi nhận tin chưa rõ nguồn, nên:",
-    "Options": [
-      "Kiểm chứng trước khi chia sẻ",
-      "Chia sẻ ngay",
-      "Bỏ qua mãi mãi",
-      "Thêm thắt cho hấp dẫn"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Trong bữa ăn gia đình, hành vi nào phù hợp?",
-    "Options": [
-      "Chờ mọi người rồi mới ăn",
-      "Bấm điện thoại",
-      "Vừa ăn vừa nói to",
-      "Đặt khuỷu tay lên bàn"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Tủ",
-      "Ghế",
-      "Đèn",
-      "Cá"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Giày",
-      "Tủ",
-      "Ghế",
-      "Đèn"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Đèn",
-      "Bàn",
-      "Tủ",
-      "Xe đạp"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Đèn",
-      "Bàn",
-      "Giày",
-      "Ghế"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Chuối",
-      "Táo",
-      "Nho",
-      "Cà rốt"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Hành",
-      "Nho",
-      "Cam",
-      "Táo"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Khoai tây",
-      "Táo",
-      "Cam",
-      "Chuối"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Táo",
-      "Cam",
-      "Chuối",
-      "Hành"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Cá heo",
-      "Chó",
-      "Voi",
-      "Tủ"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Cá heo",
-      "Chó",
-      "Tủ",
-      "Mèo"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Voi",
-      "Bàn",
-      "Cá heo",
-      "Chó"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Bàn",
-      "Mèo",
-      "Chó",
-      "Cá heo"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Tẩy",
-      "Chảo",
-      "Bút bi",
-      "Thước"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Thước",
-      "Tẩy",
-      "Bút bi",
-      "Bàn ủi"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Bút chì",
-      "Thước",
-      "Nồi",
-      "Bút bi"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Chảo",
-      "Tẩy",
-      "Bút chì",
-      "Bút bi"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Xe máy",
-      "Ô tô",
-      "Bút",
-      "Xe đạp"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Ô tô",
-      "Tàu hỏa",
-      "Bút",
-      "Xe đạp"
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Xe đạp",
-      "Xe máy",
-      "Ô tô",
-      "Kéo"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Từ nào khác nhóm?",
-    "Options": [
-      "Bút",
-      "Ô tô",
-      "Tàu hỏa",
-      "Xe máy"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Tháng nào trong năm có ít nhất 28 ngày?",
-    "Options": [
-      "Không tháng nào",
-      "Tất cả các tháng",
-      "Chỉ tháng Hai",
-      "Chỉ tháng Hai năm nhuận"
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Cái gì càng lau càng ướt?",
-    "Options": [
-      "Khăn tắm",
-      "Quần áo",
-      "Thảm",
-      "Mặt bàn"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Cái gì có nhiều phím nhưng không mở được ổ khóa?",
-    "Options": [
-      "Piano",
-      "Cửa",
-      "Điện thoại phím cứng",
-      "Bàn phím"
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Cái gì càng dùng càng sắc?",
-    "Options": [
-      "Trí tuệ",
-      "Bút chì",
-      "Dao",
-      "Kéo"
-    ],
+    "Q": "Câu 'Nhân dân ta anh hùng.' có mấy DANH TỪ?",
+    "Options": ["1", "2", "3", "4"],
     "AnswerIndex": 0
   }
 ]
