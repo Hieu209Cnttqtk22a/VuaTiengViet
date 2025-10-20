@@ -503,7 +503,7 @@
     "AnswerIndex": 2
   },
 
-  // --- Dạng 3: Sửa lỗi sai trong câu (ĐÃ SỬA LỖI) ---
+  // --- Dạng 3: Sửa lỗi sai trong câu (25 câu) ---
   {
     "Q": "Câu nào sau đây đúng về mặt ngữ pháp?",
     "Options": [

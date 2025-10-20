@@ -1092,3 +1092,32 @@
 [2025-10-20T07:47:17.8158190+07:00] INFO: Vong1 window created. Showing dialog...
 [2025-10-20T07:49:02.1966871+07:00] INFO: Vong1 closed. ReturnToMenu=False, LaunchedVong2=False
 [2025-10-20T07:49:02.2596659+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-10-20T08:13:44.4024559+07:00] INFO: LoginWindow ctor
+[2025-10-20T08:14:09.6639605+07:00] INFO: Login succeeded for admin@gmail.com
+[2025-10-20T08:14:09.6648617+07:00] INFO: UserMenuWindow ctor start
+[2025-10-20T08:14:09.6925122+07:00] INFO: InitializeComponent completed
+[2025-10-20T08:14:09.6941985+07:00] INFO: PlayerDataStore will be initialized lazily (background)
+[2025-10-20T08:14:09.6945447+07:00] INFO: UserMenuWindow ctor end
+[2025-10-20T08:14:09.6952789+07:00] INFO: PlayerDataStore created (background)
+[2025-10-20T08:14:09.7153741+07:00] INFO: Showing UserMenuWindow
+[2025-10-20T08:14:09.7678683+07:00] INFO: UserMenuWindow Activated
+[2025-10-20T08:14:09.7698902+07:00] INFO: RefreshPlayerFromStoreAsync start
+[2025-10-20T08:14:09.7883849+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
+[2025-10-20T08:14:09.7890361+07:00] INFO: RefreshPlayerFromStoreAsync end
+[2025-10-20T08:14:10.5767080+07:00] INFO: Play requested
+[2025-10-20T08:14:10.5919200+07:00] INFO: Creating Vong1 window...
+[2025-10-20T08:14:10.5955403+07:00] INFO: Vong1ViewModel ctor start
+[2025-10-20T08:14:10.5975486+07:00] INFO: V1 difficulty selected: Trung Bình
+[2025-10-20T08:14:10.6535960+07:00] INFO: V1 data loaded: easy=100 (c:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_easy.json), normal=100 (c:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_normal.json), hard=100 (c:\Users\Hieu\Documents\VuaTiengViet_save23_stable\VuaTiengViet\VuaTiengViet\Data\vong1_questions_hard.json)
+[2025-10-20T08:14:10.6555709+07:00] INFO: V1 merged pool: 299 unique
+[2025-10-20T08:14:10.6575569+07:00] INFO: V1 round built: 25 questions (dist total=25, e=15, n=8, h=2)
+[2025-10-20T08:14:10.6581304+07:00] INFO: V1 StartGame(resample=False)
+[2025-10-20T08:14:10.6597211+07:00] INFO: V1 NextQuestion called from StartGame
+[2025-10-20T08:14:10.6600038+07:00] INFO: V1 StartGame invoked
+[2025-10-20T08:14:10.6609815+07:00] INFO: Vong1 InitializeComponent start
+[2025-10-20T08:14:10.6800250+07:00] INFO: Vong1 InitializeComponent done
+[2025-10-20T08:14:10.6806565+07:00] INFO: Vong1 DataContext set
+[2025-10-20T08:14:10.6811627+07:00] INFO: Vong1 window created. Showing dialog...
+[2025-10-20T08:14:46.3526802+07:00] INFO: V1: launching Vong2 after end-round popup
+[2025-10-20T08:14:46.4095501+07:00] INFO: V1: showing Vong2 non-modally and waiting for it to render before closing V1
+[2025-10-20T08:14:46.5007590+07:00] INFO: Vong1 closed. ReturnToMenu=False, LaunchedVong2=True
