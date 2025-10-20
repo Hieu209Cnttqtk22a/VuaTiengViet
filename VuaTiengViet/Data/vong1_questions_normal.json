@@ -1,5 +1,5 @@
 [
-  // --- Dạng 1: Viết đúng chính tả (ĐÃ SỬA LỖI) ---
+  // --- Dạng 1: Viết đúng chính tả (25 câu) ---
   {
     "Q": "Từ nào sau đây viết ĐÚNG chính tả?",
     "Options": [
@@ -378,12 +378,12 @@
     "AnswerIndex": 3
   },
 
-  // --- Dạng 3: Sửa lỗi sai trong câu (25 câu) ---
+  // --- Dạng 3: Sửa lỗi sai trong câu (ĐÃ SỬA LỖI) ---
   {
     "Q": "Câu nào sau đây mắc lỗi thừa từ?",
     "Options": [
       "Em là học sinh lớp 5.",
-      "Hai anh em cậu ấy đều học giỏi.",
+      "Hai anh em cậu ấy đều học giỏi như nhau.",
       "Bố em là một người nông dân.",
       "Hoa hồng là loài hoa đẹp."
     ],
@@ -392,10 +392,10 @@
   {
     "Q": "Chọn câu đúng:",
     "Options": [
-      "Mẹ em đang nấu cơm nước.",
-      "Mẹ em đang nấu cơm.",
-      "Mẹ em đang nấu nước.",
-      "Mẹ em đang nấu cơm và nước."
+      "Mẹ em đang nấu cơm nước trong bếp.",
+      "Mẹ em đang nấu cơm trong bếp.",
+      "Món ăn này ăn rất ngon.",
+      "Món ăn này rất ngon miệng."
     ],
     "AnswerIndex": 1
   },
@@ -403,9 +403,9 @@
     "Q": "Câu nào diễn đạt trong sáng nhất?",
     "Options": [
       "Em bé có một đôi mắt rất đẹp.",
-      "Đôi mắt của em bé rất đẹp.",
+      "Đôi mắt của em bé thật là đẹp.",
       "Em bé có đôi mắt rất đẹp.",
-      "Tất cả đều đúng."
+      "Đôi mắt của em bé quả là đẹp."
     ],
     "AnswerIndex": 2
   },
@@ -415,37 +415,37 @@
       "Nhà trường tổ chức đi du lịch cho học sinh.",
       "Nhà trường tổ chức chuyến đi du lịch cho học sinh.",
       "Nhà trường tổ chức cuộc đi du lịch cho học sinh.",
-      "Nhà trường tổ chức một chuyến đi du lịch cho học sinh."
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu nào sau đây đúng?",
-    "Options": [
-      "Tôi rất thích nghe nhạc và đọc sách.",
-      "Tôi rất thích nghe nhạc cũng như đọc sách.",
-      "Tôi rất thích nghe nhạc và cả đọc sách.",
-      "Tất cả đều đúng."
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Chọn câu đúng:",
-    "Options": [
-      "Bức tranh này thật là đẹp.",
-      "Bức tranh này thật đẹp.",
-      "Bức tranh này đẹp thật.",
-      "Cả B và C đều đúng."
+      "Học sinh được nhà trường tổ chức cho đi du lịch."
     ],
     "AnswerIndex": 3
+  },
+  {
+    "Q": "Câu nào sau đây đúng về ngữ pháp?",
+    "Options": [
+      "Tôi rất thích nghe nhạc và đọc sách.",
+      "Sở thích của tôi là nghe nhạc và đọc sách.",
+      "Nghe nhạc và đọc sách là sở thích của tôi.",
+      "Tôi thích cả nghe nhạc và đọc sách."
+    ],
+    "AnswerIndex": 0
+  },
+  {
+    "Q": "Chọn câu không dùng từ thừa:",
+    "Options": [
+      "Bức tranh này thật là đẹp.",
+      "Bức tranh này đẹp tuyệt vời.",
+      "Bức tranh này đẹp thật.",
+      "Bức tranh này đẹp một cách lạ thường."
+    ],
+    "AnswerIndex": 2
   },
   {
     "Q": "Câu nào diễn đạt tốt nhất?",
     "Options": [
       "Phong cảnh nơi đây thật đẹp.",
       "Phong cảnh nơi đây rất đẹp.",
-      "Phong cảnh nơi đây đẹp.",
-      "Phong cảnh nơi đây đẹp quá."
+      "Phong cảnh ở đây thật đẹp.",
+      "Phong cảnh ở nơi đây đẹp quá."
     ],
     "AnswerIndex": 1
   },
@@ -453,21 +453,21 @@
     "Q": "Tìm câu không mắc lỗi:",
     "Options": [
       "Gia đình em có bốn người.",
-      "Gia đình của em có bốn người.",
-      "Gia đình em gồm có bốn người.",
+      "Gia đình của em thì có bốn người.",
+      "Gia đình em gồm có tất cả bốn người.",
       "Gia đình em là có bốn người."
     ],
     "AnswerIndex": 0
   },
   {
-    "Q": "Câu nào sau đây đúng?",
+    "Q": "Câu nào sau đây đúng và tự nhiên nhất?",
     "Options": [
       "Em hứa sẽ cố gắng học tập.",
       "Em xin hứa sẽ cố gắng học tập.",
       "Em hứa sẽ cố gắng học tập thật tốt.",
-      "Cả A và C đều đúng."
+      "Em xin hứa danh dự sẽ cố gắng học tập."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 2
   },
   {
     "Q": "Chọn câu đúng:",
@@ -475,7 +475,7 @@
       "Em rất thích ăn phở bò Hà Nội.",
       "Em rất thích ăn món phở bò Hà Nội.",
       "Em rất thích ăn phở bò của Hà Nội.",
-      "Tất cả đều đúng."
+      "Phở bò Hà Nội là món em rất thích ăn."
     ],
     "AnswerIndex": 0
   },
@@ -484,138 +484,138 @@
     "Options": [
       "Bầu trời hôm nay trong xanh.",
       "Bầu trời hôm nay rất trong xanh.",
-      "Bầu trời hôm nay thật trong xanh.",
-      "Bầu trời hôm nay trong xanh quá."
+      "Bầu trời hôm nay quả là trong xanh.",
+      "Bầu trời hôm nay trong xanh một cách lạ thường."
     ],
     "AnswerIndex": 0
   },
   {
     "Q": "Tìm câu không mắc lỗi:",
     "Options": [
-      "Phong cảnh nơi đây hùng vĩ.",
+      "Phong cảnh nơi đây thật hùng vĩ và đẹp đẽ.",
       "Phong cảnh nơi đây thật hùng vĩ.",
       "Phong cảnh nơi đây rất hùng vĩ.",
-      "Tất cả đều đúng."
+      "Phong cảnh nơi đây hùng vĩ biết bao."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 2
   },
   {
-    "Q": "Câu nào sau đây đúng?",
+    "Q": "Câu nào sau đây đúng nhất?",
     "Options": [
-      "Em cảm thấy vui.",
+      "Em cảm thấy niềm vui.",
       "Em cảm thấy rất vui.",
-      "Em cảm thấy vui lắm.",
-      "Tất cả đều đúng."
+      "Em cảm thấy vui sướng trong lòng.",
+      "Em có một niềm vui sướng."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
     "Q": "Chọn câu đúng:",
     "Options": [
-      "Bạn Lan là một học sinh giỏi.",
+      "Bạn Lan là một học sinh giỏi của lớp.",
       "Bạn Lan là học sinh giỏi.",
       "Bạn Lan là một trong những học sinh giỏi.",
-      "Tất cả đều đúng."
+      "Bạn Lan, một học sinh giỏi."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
-    "Q": "Câu nào diễn đạt tốt nhất?",
+    "Q": "Câu nào diễn đạt tốt nhất trong văn bản hành chính?",
     "Options": [
       "Chú công an đang làm nhiệm vụ.",
-      "Chú công an đang thực hiện nhiệm vụ.",
-      "Chú công an đang thi hành nhiệm vụ.",
-      "Tất cả đều đúng."
+      "Chú công an đang thực thi nhiệm vụ.",
+      "Chú công an đang làm việc.",
+      "Chú công an đang đứng gác."
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 1
   },
   {
     "Q": "Tìm câu không mắc lỗi:",
     "Options": [
-      "Bà em kể chuyện cổ tích.",
-      "Bà em kể cho em nghe chuyện cổ tích.",
-      "Bà em kể chuyện cổ tích cho em nghe.",
-      "Tất cả đều đúng."
+      "Bà em hay kể chuyện cổ tích.",
+      "Bà của em hay kể những chuyện cổ tích.",
+      "Bà em hay kể cho chúng em nghe chuyện cổ tích.",
+      "Những câu chuyện cổ tích hay được bà em kể lại."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 0
   },
   {
-    "Q": "Câu nào sau đây đúng?",
+    "Q": "Câu nào sau đây đúng ngữ pháp?",
     "Options": [
-      "Chiếc áo mới làm em tự tin.",
-      "Với chiếc áo mới, em tự tin.",
-      "Em tự tin với chiếc áo mới.",
-      "Tất cả đều đúng."
+      "Chiếc áo mới này làm em thấy tự tin.",
+      "Với chiếc áo mới này, nó làm em thấy tự tin.",
+      "Em thấy tự tin vì chiếc áo mới này.",
+      "Chiếc áo mới này, em rất tự tin khi mặc."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 0
   },
   {
     "Q": "Chọn câu đúng:",
     "Options": [
       "Hình ảnh người nông dân cho thấy sự cần cù của họ.",
-      "Qua hình ảnh người nông dân, cho thấy sự cần cù của họ.",
+      "Qua hình ảnh người nông dân, cho ta thấy sự cần cù.",
       "Từ hình ảnh người nông dân, đã cho thấy sự cần cù.",
-      "Hình ảnh người nông dân đã cho thấy."
+      "Hình ảnh người nông dân đã cho thấy họ rất cần cù."
     ],
     "AnswerIndex": 0
   },
   {
     "Q": "Câu nào diễn đạt trong sáng nhất?",
     "Options": [
-      "Tuy nhà nghèo nhưng Lan học giỏi.",
-      "Dù nhà nghèo nhưng Lan học giỏi.",
-      "Mặc dù nhà nghèo nhưng Lan học giỏi.",
-      "Tất cả đều đúng."
+      "Tuy nhà nghèo nhưng Lan vẫn học giỏi.",
+      "Tuy nhà nghèo, Lan vẫn học giỏi.",
+      "Mặc dù nhà nghèo nhưng bạn Lan vẫn học giỏi.",
+      "Dù nhà có nghèo nhưng Lan vẫn học rất giỏi."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
-    "Q": "Tìm câu không mắc lỗi:",
+    "Q": "Tìm câu không mắc lỗi logic:",
     "Options": [
-      "Anh ấy bị ốm nên không đi học.",
-      "Anh ấy bị ốm vì vậy không đi học.",
+      "Anh ấy bị ốm nên do đó không đi học.",
+      "Bởi vì bị ốm nên anh ấy không đi học.",
       "Vì bị ốm nên anh ấy không đi học.",
-      "Tất cả đều đúng."
+      "Do bị ốm nên vì vậy anh ấy không đi học."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 2
   },
   {
     "Q": "Câu nào sau đây đúng?",
     "Options": [
-      "Chúng ta phải yêu thương, đùm bọc nhau.",
+      "Chúng ta phải yêu thương và đùm bọc nhau.",
       "Chúng ta phải yêu thương, đùm bọc lẫn nhau.",
-      "Chúng ta phải biết yêu thương, đùm bọc lẫn nhau.",
-      "Tất cả đều đúng."
+      "Chúng ta phải biết yêu thương, đùm bọc nhau.",
+      "Tình yêu thương, đùm bọc lẫn nhau là cần thiết."
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 3
   },
   {
     "Q": "Chọn câu đúng:",
     "Options": [
+      "Mẹ em mua một con gà trống về để nuôi.",
+      "Mẹ em mua về một con gà trống.",
       "Mẹ em mua một con gà trống.",
-      "Mẹ em mua một con gà trống về nuôi.",
-      "Mẹ em mua một con gà trống để thịt.",
-      "Tất cả đều đúng."
+      "Mẹ em đã mua một con gà trống về."
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 2
   },
   {
     "Q": "Câu nào diễn đạt tốt nhất?",
     "Options": [
-      "Anh ấy là một người lính dũng cảm.",
+      "Anh ấy là một người lính rất chi dũng cảm.",
       "Anh ấy là một người lính rất dũng cảm.",
-      "Anh ấy là một người lính dũng cảm nhất.",
-      "Anh ấy là một người lính dũng cảm vô cùng."
+      "Anh ấy là một người lính dũng cảm vô cùng.",
+      "Anh ấy là một người lính thật dũng cảm."
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 1
   },
   {
     "Q": "Tìm câu không mắc lỗi:",
     "Options": [
-      "Giá cả các mặt hàng đang tăng.",
-      "Các mặt hàng đang tăng giá cả.",
-      "Giá cả đang tăng các mặt hàng.",
-      "Tăng giá cả các mặt hàng."
+      "Giá cả các mặt hàng đang leo thang.",
+      "Các mặt hàng đang leo thang giá cả.",
+      "Giá cả đang leo thang các mặt hàng.",
+      "Sự leo thang giá cả của các mặt hàng."
     ],
     "AnswerIndex": 0
   },
@@ -624,7 +624,7 @@
     "Options": [
       "Bố em là công nhân.",
       "Bố của em là một người công nhân.",
-      "Đối với em, bố em là công nhân.",
+      "Đối với em, bố em là một người công nhân.",
       "Bố em hiện đang là một công nhân."
     ],
     "AnswerIndex": 0

@@ -81,24 +81,24 @@
     "AnswerIndex": 0
   },
   {
-    "Q": "Từ 'giông bão' hay 'dông bão' là đúng?",
+    "Q": "Chọn từ viết đúng:",
     "Options": [
       "Giông bão",
       "Dông bão",
-      "Cả hai đều đúng",
-      "Cả hai đều sai"
+      "Rông bão",
+      "Giông bảo"
     ],
     "AnswerIndex": 0
   },
   {
-    "Q": "Từ nào sau đây đồng nghĩa với 'chia sẻ'?",
+    "Q": "Từ nào đồng nghĩa với 'chia sẻ' và viết đúng?",
     "Options": [
       "Chia xẻ",
       "Chia sẽ",
-      "Chia xẽ",
-      "Không có từ nào"
+      "Chia sớt",
+      "Chia xẽ"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 2
   },
   {
     "Q": "Chọn từ viết đúng:",
@@ -143,7 +143,7 @@
   {
     "Q": "Trong các từ sau, từ nào viết SAI?",
     "Options": [
-      "Ráo riết",
+      "Rao riết",
       "Giả dối",
       "Rành mạch",
       "Rõ ràng"
@@ -155,8 +155,8 @@
     "Options": [
       "Lét đét",
       "Lẹt đẹt",
-      "Lét đẹt",
-      "Lẹt đét"
+      "Léc đéc",
+      "Lạc đạc"
     ],
     "AnswerIndex": 1
   },
@@ -164,21 +164,21 @@
     "Q": "Từ nào sau đây là đúng?",
     "Options": [
       "Làm nũng",
-      "Làm nũng nịu",
-      "Nũng nịu",
-      "Cả A và C đều đúng"
+      "Làm nụng",
+      "Nàm nũng",
+      "Nàm nụng"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 0
   },
   {
-    "Q": "Từ 'lề lối' hay 'nề nếp'?",
+    "Q": "Chọn từ đúng để chỉ một thói quen tốt:",
     "Options": [
       "Lề lối",
       "Nề nếp",
-      "Cả hai đều đúng",
-      "Cả hai đều sai"
+      "Nề lối",
+      "Lề nếp"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 1
   },
   {
     "Q": "Từ nào viết đúng?",
@@ -191,24 +191,24 @@
     "AnswerIndex": 0
   },
   {
-    "Q": "Đâu là từ đúng?",
+    "Q": "Từ nào dùng để chỉ giá trị của hàng hóa?",
     "Options": [
       "Rổ giá",
       "Giá cả",
-      "Cả A và B đều đúng",
-      "Cả A và B đều sai"
+      "Dổ giá",
+      "Giá dổ"
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 1
   },
   {
     "Q": "Từ nào sau đây viết đúng?",
     "Options": [
       "Thoả thuận",
       "Thoả đáng",
-      "Thỏa mãn",
-      "Tất cả đều đúng"
+      "Thỏa hiệp",
+      "Thõa mãn"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 2
   },
   {
     "Q": "Chọn từ viết đúng:",
@@ -503,7 +503,7 @@
     "AnswerIndex": 2
   },
 
-  // --- Dạng 3: Sửa lỗi sai trong câu (25 câu) ---
+  // --- Dạng 3: Sửa lỗi sai trong câu (ĐÃ SỬA LỖI) ---
   {
     "Q": "Câu nào sau đây đúng về mặt ngữ pháp?",
     "Options": [
@@ -517,9 +517,9 @@
   {
     "Q": "Chọn câu đúng nhất:",
     "Options": [
-      "Vấn đề này cần được giải quyết một cách triệt để, tận gốc.",
+      "Vấn đề này cần giải quyết một cách triệt để, tận gốc.",
       "Đọc tác phẩm 'Tắt đèn', em rất thương xót chị Dậu.",
-      "Con đường này rất là nguy hiểm.",
+      "Con đường này thì rất là nguy hiểm.",
       "Anh ấy chạy nhanh như sóc."
     ],
     "AnswerIndex": 1
@@ -528,9 +528,9 @@
     "Q": "Câu nào dưới đây không mắc lỗi diễn đạt?",
     "Options": [
       "Vì trời mưa to nên đường rất trơn.",
-      "Em gái của em rất xinh đẹp.",
+      "Em gái của em thì rất xinh đẹp.",
       "Mọi người ai cũng phải tuân thủ luật lệ.",
-      "Sự việc đã gây ra một hậu quả không tốt."
+      "Sự việc đã gây ra một hậu quả không mấy tốt đẹp."
     ],
     "AnswerIndex": 0
   },
@@ -538,9 +538,9 @@
     "Q": "Tìm câu văn đúng:",
     "Options": [
       "Thông qua bài thơ, tác giả muốn ca ngợi vẻ đẹp quê hương.",
-      "Bộ phim này có một cái kết rất bất ngờ.",
+      "Bài thơ này có một cái kết rất bất ngờ.",
       "Cô ấy có giọng hát trong trẻo, cao vút.",
-      "Cậu bé ấy có một đôi mắt to tròn, đen láy."
+      "Cậu bé ấy có một đôi mắt to tròn và đen láy."
     ],
     "AnswerIndex": 2
   },
@@ -558,11 +558,11 @@
     "Q": "Chọn câu đúng:",
     "Options": [
       "Em xin chân thành cảm ơn sự giúp đỡ của thầy.",
-      "Em rất thích ăn phở bò và bún chả.",
+      "Em rất thích ăn phở bò và món bún chả.",
       "Bầu trời hôm nay thật trong xanh và cao.",
-      "Phong cảnh nơi đây thật đẹp đẽ và hùng vĩ."
+      "Phong cảnh nơi đây thật đẹp và hùng vĩ."
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 3
   },
   {
     "Q": "Đâu là câu không mắc lỗi lặp từ?",
@@ -577,12 +577,12 @@
   {
     "Q": "Câu nào sau đây diễn đạt tốt nhất?",
     "Options": [
-      "Với chiếc áo mới, em cảm thấy rất tự tin.",
+      "Với chiếc áo mới, em cảm thấy mình rất tự tin.",
       "Chiếc áo mới làm em cảm thấy rất tự tin.",
       "Em cảm thấy rất tự tin với chiếc áo mới.",
-      "Cả B và C"
+      "Em cảm thấy tự tin trong chiếc áo mới."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
     "Q": "Chọn câu đúng ngữ pháp:",
@@ -590,16 +590,16 @@
       "Qua hình ảnh người nông dân, cho ta thấy sự cần cù của họ.",
       "Hình ảnh người nông dân cho ta thấy sự cần cù của họ.",
       "Từ hình ảnh người nông dân, đã cho ta thấy sự cần cù.",
-      "Hình ảnh người nông dân đã cho ta thấy."
+      "Hình ảnh người nông dân, nó đã cho ta thấy sự cần cù."
     ],
     "AnswerIndex": 1
   },
   {
     "Q": "Câu nào sau đây không mắc lỗi logic?",
     "Options": [
-      "Chị Dậu rất nghèo nhưng chị rất yêu con.",
+      "Chị Dậu rất nghèo nhưng chị vẫn rất yêu con.",
       "Tuy nhà nghèo nhưng Lan vẫn học giỏi.",
-      "Dù mắt cận nhưng bạn ấy vẫn nhìn rất xa.",
+      "Dù mắt cận nhưng bạn ấy vẫn ngồi bàn cuối.",
       "Anh ấy bị ốm nên anh ấy không đi học."
     ],
     "AnswerIndex": 1
@@ -608,19 +608,19 @@
     "Q": "Chọn câu không bị thừa từ:",
     "Options": [
       "Chúng ta phải biết yêu thương, đùm bọc lẫn nhau.",
-      "Cuộc họp bàn về các vấn đề còn tồn đọng.",
-      "Mẹ em mua một con gà trống.",
+      "Cuộc họp bàn về các vấn đề còn đang tồn đọng.",
+      "Mẹ em mua một con gà trống về nuôi.",
       "Anh ấy là một người lính dũng cảm."
     ],
-    "AnswerIndex": 2
+    "AnswerIndex": 3
   },
   {
     "Q": "Đâu là câu đúng?",
     "Options": [
       "Giá cả các mặt hàng đang leo thang.",
-      "Các mặt hàng đang leo thang giá cả.",
-      "Giá cả leo thang các mặt hàng.",
-      "Leo thang giá cả các mặt hàng."
+      "Các mặt hàng đang leo thang về giá cả.",
+      "Giá cả đang leo thang của các mặt hàng.",
+      "Sự leo thang giá cả của các mặt hàng."
     ],
     "AnswerIndex": 0
   },
@@ -635,22 +635,22 @@
     "AnswerIndex": 0
   },
   {
-    "Q": "Chọn câu đúng về trật tự từ:",
+    "Q": "Câu nào đúng về cách dùng từ 'chín muồi'?",
     "Options": [
-      "Em học bài chăm chỉ để được điểm cao.",
-      "Để được điểm cao, em chăm chỉ học bài.",
-      "Em chăm chỉ học bài để được điểm cao.",
-      "Tất cả đều đúng."
+      "Quả xoài đã chín muồi.",
+      "Cơ hội đã chín muồi.",
+      "Suy nghĩ của anh ấy đã chín muồi.",
+      "Cơm đã chín muồi."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
     "Q": "Câu nào sau đây không mắc lỗi?",
     "Options": [
       "Đây là quan điểm cá nhân của riêng tôi.",
-      "Họ là những người bạn tốt.",
+      "Họ là những người bạn tốt của nhau.",
       "Hai vị giám đốc đã có buổi hội đàm với nhau.",
-      "Toàn thể các bạn học sinh chú ý."
+      "Toàn thể các bạn học sinh cần chú ý."
     ],
     "AnswerIndex": 1
   },
@@ -660,7 +660,7 @@
       "Nhờ chăm chỉ, nên bạn ấy đã tiến bộ.",
       "Nhờ chăm chỉ, bạn ấy đã tiến bộ.",
       "Vì chăm chỉ, do đó bạn ấy tiến bộ.",
-      "Bạn ấy tiến bộ là vì nhờ chăm chỉ."
+      "Bạn ấy tiến bộ là vì nhờ sự chăm chỉ."
     ],
     "AnswerIndex": 1
   },
@@ -670,7 +670,7 @@
       "Nó là một đứa trẻ ngoan.",
       "Bạn ấy là một học sinh ngoan.",
       "Thằng bé đó là một đứa trẻ ngoan.",
-      "Cả B và C đều phù hợp trong văn viết."
+      "Con bé đó là một đứa trẻ ngoan."
     ],
     "AnswerIndex": 1
   },
@@ -680,19 +680,19 @@
       "Yếu điểm của anh ấy là thiếu kinh nghiệm.",
       "Anh ấy có nhiều điểm yếu cần khắc phục.",
       "Kinh nghiệm là một yếu điểm của anh ấy.",
-      "Tất cả đều sai."
+      "Anh ấy có yếu điểm về kinh nghiệm."
     ],
     "AnswerIndex": 1
   },
   {
     "Q": "Chọn câu đúng:",
     "Options": [
-      "Cuốn sách này rất hay và bổ ích.",
+      "Cuốn sách này rất hay và rất bổ ích.",
       "Cuốn sách này vừa hay lại vừa bổ ích.",
-      "Cuốn sách này hay và bổ ích.",
-      "Tất cả đều đúng."
+      "Cuốn sách này hay và cũng bổ ích.",
+      "Cuốn sách này hay, bổ ích."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
     "Q": "Câu nào sau đây là câu đơn?",
@@ -717,20 +717,20 @@
   {
     "Q": "Chọn câu có chủ ngữ và vị ngữ phù hợp:",
     "Options": [
-      "Con mèo bắt con chuột.",
-      "Con chuột bị con mèo bắt.",
+      "Tiếng ve kêu làm mùa hè thêm rộn rã.",
+      "Mùa hè thêm rộn rã bởi vì tiếng ve kêu.",
       "Con mèo được con chuột bắt.",
-      "Cả A và B đều đúng."
+      "Tiếng ve kêu, mùa hè thêm rộn rã."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 0
   },
   {
     "Q": "Tìm câu đúng:",
     "Options": [
       "Những bức tranh của các họa sĩ được trưng bày.",
-      "Những bức tranh được trưng bày của các họa sĩ.",
-      "Của các họa sĩ những bức tranh được trưng bày.",
-      "Được trưng bày những bức tranh của các họa sĩ."
+      "Những bức tranh được trưng bày là của các họa sĩ.",
+      "Của các họa sĩ là những bức tranh được trưng bày.",
+      "Được trưng bày là những bức tranh của các họa sĩ."
     ],
     "AnswerIndex": 0
   },
@@ -747,12 +747,12 @@
   {
     "Q": "Chọn câu đúng:",
     "Options": [
-      "Em bé có một nụ cười rất tươi.",
+      "Em bé có một nụ cười rất là tươi.",
       "Em bé có nụ cười rất tươi.",
-      "Nụ cười của em bé rất tươi.",
-      "Cả B và C đều đúng."
+      "Nụ cười của em bé thì rất tươi.",
+      "Em bé cười một nụ cười rất tươi."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
 
   // --- Dạng 4: Đếm số danh từ, động từ, tính từ (25 câu) ---

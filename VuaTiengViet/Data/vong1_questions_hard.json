@@ -1,5 +1,5 @@
 [
-  // --- Dạng 1: Viết đúng chính tả (ĐÃ SỬA LỖI) ---
+  // --- Dạng 1: Viết đúng chính tả (25 câu) ---
   {
     "Q": "Từ Hán-Việt nào có nghĩa là 'ở bên cạnh xem, không tham dự vào'?",
     "Options": [
@@ -378,14 +378,14 @@
     "AnswerIndex": 1
   },
 
-  // --- Dạng 3: Sửa lỗi sai trong câu (25 câu) ---
+  // --- Dạng 3: Sửa lỗi sai trong câu (ĐÃ SỬA LỖI) ---
   {
     "Q": "Câu nào sau đây mắc lỗi logic?",
     "Options": [
       "Vì bị gãy chân, anh ấy đã không tham gia trận đấu hôm qua.",
-      "Vì bị gãy chân nên trận đấu hôm qua anh ấy không tham gia.",
+      "Vì trận đấu hôm qua bị hoãn nên anh ấy không tham gia.",
       "Trận đấu hôm qua anh ấy không tham gia vì bị gãy chân.",
-      "Anh ấy không tham gia trận đấu hôm qua vì bị gãy chân."
+      "Anh ấy bị gãy chân nên không tham gia trận đấu hôm qua."
     ],
     "AnswerIndex": 1
   },
@@ -395,7 +395,7 @@
       "Sự cố gắng của anh ấy đã mang lại những thành quả hết sức là to lớn.",
       "Sự cố gắng của anh ấy đã mang lại thành quả to lớn.",
       "Sự cố gắng của anh ấy đã mang lại những thành quả vô cùng to lớn.",
-      "Sự cố gắng của anh ấy đã mang lại thành quả rất to lớn."
+      "Thành quả anh ấy có được là nhờ sự cố gắng to lớn."
     ],
     "AnswerIndex": 1
   },
@@ -403,129 +403,129 @@
     "Q": "Câu nào dưới đây không mắc lỗi cấu trúc?",
     "Options": [
       "Qua tác phẩm, đã cho thấy tác giả là người yêu nước.",
-      "Qua tác phẩm, tác giả đã cho thấy mình là người yêu nước.",
-      "Tác phẩm đã cho thấy tác giả là người yêu nước.",
-      "Cả B và C đều đúng."
+      "Tác phẩm cho thấy tác giả là người yêu nước.",
+      "Tác giả, qua tác phẩm, đã cho thấy mình là người yêu nước.",
+      "Đọc tác phẩm, cho thấy tác giả là người yêu nước."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
     "Q": "Tìm câu văn đúng:",
     "Options": [
       "Đây là một vấn đề nan giải, khó khăn.",
       "Đây là một vấn đề nan giải.",
-      "Đây là một vấn đề khó khăn, nan giải.",
-      "Đây là một vấn đề rất nan giải và khó khăn."
+      "Đây là một vấn đề khó khăn và cũng rất nan giải.",
+      "Đây là một vấn đề rất nan giải và vô cùng khó khăn."
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Câu nào sau đây hoàn chỉnh và đúng ngữ pháp?",
+    "Q": "Câu nào sau đây hoàn chỉnh và đúng ngữ pháp nhất?",
     "Options": [
-      "Với truyền thống yêu nước, nhân dân ta đã chiến thắng kẻ thù.",
+      "Với truyền thống yêu nước của dân tộc ta đã chiến thắng kẻ thù.",
       "Truyền thống yêu nước đã giúp nhân dân ta chiến thắng kẻ thù.",
-      "Nhờ có truyền thống yêu nước, nhân dân ta đã chiến thắng kẻ thù.",
-      "Tất cả đều đúng."
+      "Nhờ có truyền thống yêu nước, nên nhân dân ta đã chiến thắng kẻ thù.",
+      "Nhân dân ta, với truyền thống yêu nước, đã chiến thắng kẻ thù."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
-    "Q": "Chọn câu đúng:",
+    "Q": "Chọn câu dùng từ 'yếu điểm' đúng nhất:",
     "Options": [
       "Anh ấy có rất nhiều yếu điểm.",
-      "Anh ấy có rất nhiều điểm yếu.",
-      "Anh ấy có rất nhiều điểm yếu, yếu điểm.",
-      "Anh ấy có rất nhiều yếu điểm, điểm yếu."
+      "Yếu điểm của kế hoạch này là thiếu kinh phí.",
+      "Yếu điểm của anh ấy là chiều cao khiêm tốn.",
+      "Thể lực là một yếu điểm lớn của anh ấy."
     ],
     "AnswerIndex": 1
   },
   {
     "Q": "Đâu là câu không mắc lỗi lặp từ?",
     "Options": [
-      "Cuốn sách này nói về những câu chuyện lịch sử.",
-      "Cuốn sách này kể về những câu chuyện lịch sử.",
-      "Cuốn sách này viết về những câu chuyện lịch sử.",
-      "Tất cả đều đúng."
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Câu nào sau đây diễn đạt tốt nhất?",
-    "Options": [
-      "Em xin phép được trình bày ý kiến của mình.",
-      "Em xin trình bày ý kiến của mình.",
-      "Em trình bày ý kiến của mình.",
-      "Sau đây, em xin trình bày ý kiến của mình."
+      "Cuốn sách này là một cuốn sách hay về lịch sử.",
+      "Cuốn sách này kể về những câu chuyện trong lịch sử.",
+      "Khi đọc cuốn sách này, tôi thấy nó rất hay.",
+      "Cuốn sách này hay ở chỗ nó viết về lịch sử."
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Chọn câu đúng ngữ pháp:",
+    "Q": "Câu nào sau đây diễn đạt trang trọng nhất?",
     "Options": [
-      "Những học sinh đạt giải trong kỳ thi vừa qua. Nhà trường đã tuyên dương.",
-      "Nhà trường đã tuyên dương những học sinh đạt giải trong kỳ thi vừa qua.",
-      "Những học sinh đạt giải trong kỳ thi vừa qua đã được nhà trường tuyên dương.",
-      "Cả B và C đều đúng."
+      "Em xin phép được trình bày ý kiến của mình.",
+      "Em xin trình bày ý kiến của mình.",
+      "Em xin trình bày ý kiến.",
+      "Sau đây, em xin trình bày ý kiến của mình."
     ],
     "AnswerIndex": 3
+  },
+  {
+    "Q": "Chọn câu đúng ngữ pháp:",
+    "Options": [
+      "Những học sinh đạt giải trong kỳ thi vừa qua, nhà trường đã tuyên dương.",
+      "Nhà trường đã tuyên dương các em học sinh đạt giải trong kỳ thi vừa qua.",
+      "Nhà trường đã tuyên dương những học sinh đạt giải trong kỳ thi vừa qua.",
+      "Trong kỳ thi vừa qua, những học sinh đạt giải đã được nhà trường tuyên dương."
+    ],
+    "AnswerIndex": 2
   },
   {
     "Q": "Câu nào sau đây không mắc lỗi logic?",
     "Options": [
-      "Mặc dù trời mưa nhưng đường không trơn.",
-      "Mặc dù trời mưa nhưng đường vẫn không trơn.",
-      "Mặc dù trời mưa nhưng đường không trơn tí nào.",
-      "Tất cả đều đúng."
+      "Mặc dù trời mưa nhưng tôi vẫn đi học đúng giờ.",
+      "Mặc dù trời mưa to, nhưng đường lại không hề trơn.",
+      "Tuy anh ấy nghèo nhưng anh ấy sống rất hạnh phúc.",
+      "Dù đêm đã khuya nhưng đèn nhà anh ấy vẫn sáng."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 0
   },
   {
     "Q": "Chọn câu không bị thừa từ:",
     "Options": [
-      "Chúng ta phải nỗ lực cố gắng hơn nữa.",
-      "Chúng ta phải nỗ lực hơn nữa.",
-      "Chúng ta phải cố gắng hơn nữa.",
-      "Cả B và C đều đúng."
+      "Chúng ta phải nỗ lực cố gắng hơn nữa trong học tập.",
+      "Chúng ta phải nỗ lực hơn nữa trong học tập.",
+      "Chúng ta phải cố gắng học tập hơn nữa.",
+      "Sự nỗ lực cố gắng là điều cần thiết trong học tập."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
     "Q": "Đâu là câu đúng?",
     "Options": [
-      "Anh ấy là một người rất tài hoa.",
-      "Anh ấy là một người tài hoa.",
-      "Anh ấy rất tài hoa.",
-      "Cả B và C đều đúng."
+      "Anh ấy là một con người rất tài hoa.",
+      "Anh ấy là một nghệ sĩ tài hoa.",
+      "Tài hoa của anh ấy là một điều hiếm có.",
+      "Anh ấy rất tài hoa và giỏi giang."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
     "Q": "Câu nào sau đây diễn đạt trong sáng nhất?",
     "Options": [
-      "Với tư cách là một người bạn, tôi khuyên anh nên cẩn thận.",
+      "Với tư cách là một người bạn, tôi thành thật khuyên anh nên cẩn thận.",
       "Là một người bạn, tôi khuyên anh nên cẩn thận.",
-      "Tôi khuyên anh nên cẩn thận với tư cách là một người bạn.",
-      "Tôi khuyên anh nên cẩn thận vì tôi là bạn của anh."
+      "Tôi khuyên anh nên cẩn thận, với tư cách là một người bạn.",
+      "Lời khuyên của tôi dành cho anh là nên cẩn thận."
     ],
     "AnswerIndex": 1
   },
   {
     "Q": "Chọn câu đúng về trật tự từ:",
     "Options": [
-      "Anh ấy đã hy sinh anh dũng.",
+      "Anh ấy đã hy sinh rất anh dũng.",
       "Anh ấy đã anh dũng hy sinh.",
-      "Anh ấy hy sinh đã anh dũng.",
-      "Anh dũng anh ấy đã hy sinh."
+      "Anh ấy đã hy sinh một cách anh dũng.",
+      "Sự hy sinh anh dũng của anh ấy được ghi nhớ."
     ],
     "AnswerIndex": 1
   },
   {
     "Q": "Câu nào sau đây không mắc lỗi?",
     "Options": [
-      "Đây là một kết quả không tiền khoáng hậu.",
-      "Đây là một thành công chưa từng có.",
+      "Đây là một kết quả vô tiền khoáng hậu chưa từng có.",
+      "Đây là một thành công chưa từng có trong lịch sử.",
       "Đây là một thành công vô tiền khoáng hậu.",
-      "Cả B và C đều đúng."
+      "Đây là một thành tích vô tiền khoáng hậu."
     ],
     "AnswerIndex": 3
   },
@@ -535,99 +535,99 @@
       "Bất kể trong hoàn cảnh nào, chúng ta cũng phải vươn lên.",
       "Trong bất kể hoàn cảnh nào, chúng ta cũng phải vươn lên.",
       "Trong bất kỳ hoàn cảnh nào, chúng ta cũng phải vươn lên.",
-      "Cả A và C đều đúng."
+      "Dù trong bất kỳ hoàn cảnh nào, chúng ta cũng phải vươn lên."
     ],
     "AnswerIndex": 2
   },
   {
-    "Q": "Chọn câu có cách diễn đạt phù hợp:",
+    "Q": "Chọn câu có cách diễn đạt phù hợp trong một bài phát biểu trang trọng:",
     "Options": [
-      "Vợ của ông ấy đã từ trần.",
-      "Phu nhân của ông ấy đã từ trần.",
-      "Bà nhà của ông ấy đã từ trần.",
-      "Cả A và B đều đúng."
+      "Vợ của ông ấy đã qua đời.",
+      "Phu nhân của ngài Bộ trưởng đã từ trần.",
+      "Bà nhà của ông ấy đã mất.",
+      "Vợ của chủ tịch đã chết."
     ],
     "AnswerIndex": 1
   },
   {
     "Q": "Câu nào không mắc lỗi dùng từ?",
     "Options": [
-      "Anh ấy là một người có linh cảm tốt.",
-      "Anh ấy là một người có trực giác tốt.",
-      "Anh ấy là một người có giác quan thứ sáu tốt.",
-      "Tất cả đều đúng."
+      "Anh ấy có một linh cảm không lành về chuyến đi.",
+      "Anh ấy có một trực giác nhạy bén.",
+      "Giác quan thứ sáu mách bảo anh ấy có điều chẳng lành.",
+      "Anh ấy có cảm giác bất an về chuyến đi."
     ],
     "AnswerIndex": 1
   },
   {
     "Q": "Chọn câu đúng:",
     "Options": [
-      "Vấn đề này rất khả thi.",
-      "Phương án này rất khả thi.",
-      "Dự án này rất khả thi.",
-      "Cả B và C đều đúng."
+      "Vấn đề này giải quyết rất khả thi.",
+      "Phương án này không khả thi.",
+      "Dự án này thực hiện rất khả thi.",
+      "Ý tưởng này có vẻ khả thi."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
   {
-    "Q": "Câu nào sau đây là câu ghép?",
+    "Q": "Câu nào sau đây là câu ghép chính phụ?",
     "Options": [
-      "Mặt trời mọc, sương tan.",
-      "Mặt trời mọc làm sương tan.",
-      "Khi mặt trời mọc, sương tan.",
-      "Cả A, B, C đều đúng."
+      "Mặt trời mọc và sương tan.",
+      "Trời càng mưa to, đường càng trơn.",
+      "Mẹ đi làm còn em ở nhà.",
+      "Sở dĩ em đến muộn là vì xe hỏng."
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 3
   },
   {
     "Q": "Câu nào mắc lỗi về quan hệ từ?",
     "Options": [
-      "Cuốn sách này về lịch sử.",
-      "Cuốn sách này viết về lịch sử.",
-      "Cuốn sách này của tôi.",
-      "Cả A và C đều đúng."
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Chọn câu có chủ ngữ và vị ngữ phù hợp:",
-    "Options": [
-      "Niềm vui của em là được điểm cao.",
-      "Được điểm cao là niềm vui của em.",
-      "Em vui vì được điểm cao.",
-      "Tất cả đều đúng."
-    ],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Tìm câu đúng:",
-    "Options": [
-      "Sự ra đi của anh ấy để lại niềm thương tiếc.",
-      "Sự ra đi của anh ấy đã để lại niềm thương tiếc.",
-      "Anh ấy ra đi để lại niềm thương tiếc.",
-      "Tất cả đều đúng."
+      "Em rất thích quyển sách về lịch sử này.",
+      "Quyển sách này viết về lịch sử Việt Nam.",
+      "Quyển sách này của tác giả nổi tiếng.",
+      "Cuốn sách được viết bằng một văn phong hấp dẫn."
     ],
     "AnswerIndex": 2
   },
   {
+    "Q": "Chọn câu có cấu trúc đúng:",
+    "Options": [
+      "Niềm vui của em khi được điểm cao.",
+      "Được điểm cao làm em rất vui.",
+      "Em vui, một niềm vui khi được điểm cao.",
+      "Khi được điểm cao, một niềm vui đến với em."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Tìm câu đúng:",
+    "Options": [
+      "Sự ra đi của anh ấy đã để lại trong chúng tôi niềm thương tiếc vô hạn.",
+      "Sự ra đi của anh ấy đã để lại niềm thương tiếc.",
+      "Anh ấy ra đi để lại niềm thương tiếc.",
+      "Anh ấy ra đi trong niềm thương tiếc của mọi người."
+    ],
+    "AnswerIndex": 3
+  },
+  {
     "Q": "Câu nào sau đây là một câu hoàn chỉnh?",
     "Options": [
-      "Trên bầu trời cao xanh.",
-      "Những cánh chim bay lượn.",
-      "Khi hoàng hôn buông xuống.",
-      "Dưới những vòm cây."
+      "Trên bầu trời cao xanh những đám mây trắng.",
+      "Những cánh chim đang bay lượn trên bầu trời.",
+      "Khi hoàng hôn dần buông xuống trên mặt biển.",
+      "Dưới những vòm cây cổ thụ rợp bóng mát."
     ],
     "AnswerIndex": 1
   },
   {
     "Q": "Chọn câu đúng:",
     "Options": [
-      "Anh ấy có một tinh thần lạc quan.",
-      "Anh ấy có tinh thần lạc quan.",
-      "Tinh thần của anh ấy rất lạc quan.",
-      "Cả B và C đều đúng."
+      "Anh ấy có một tinh thần rất chi lạc quan.",
+      "Anh ấy là người có tinh thần lạc quan.",
+      "Tinh thần lạc quan của anh ấy rất đáng ngưỡng mộ.",
+      "Tinh thần của anh ấy thì luôn lạc quan."
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 1
   },
 
   // --- Dạng 4: Đếm số danh từ, động từ, tính từ (25 câu) ---
