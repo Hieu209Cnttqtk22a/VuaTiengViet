@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\VuaTiengViet.csproj": {}
+    "C:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\VuaTiengViet.csproj": {}
   },
   "projects": {
-    "c:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\VuaTiengViet.csproj": {
+    "C:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\VuaTiengViet.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\VuaTiengViet.csproj",
+        "projectUniqueName": "C:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\VuaTiengViet.csproj",
         "projectName": "VuaTiengViet",
-        "projectPath": "c:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\VuaTiengViet.csproj",
+        "projectPath": "C:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\VuaTiengViet.csproj",
         "packagesPath": "C:\\Users\\Hieu\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\obj\\",
+        "outputPath": "C:\\Users\\Hieu\\Documents\\VuaTiengViet_save23_stable\\VuaTiengViet\\VuaTiengViet\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
