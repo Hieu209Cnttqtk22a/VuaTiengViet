@@ -243,58 +243,37 @@ namespace VuaTiengViet.Views
         {
             DebugLog.Info("Open LeaderBoard requested");
             Hide();
-            try
-            {
-                var lb = new LeaderBoard { Owner = this, WindowStartupLocation = WindowStartupLocation.CenterOwner };
-                // Match initial size to the menu window (avoid maximizing, no post-load resize to prevent flicker)
-                lb.Width = this.ActualWidth;
-                lb.Height = this.ActualHeight;
-                lb.ShowDialog();
-            }
-            catch (Exception ex)
-            {
-                // Log and show a user-friendly message instead of letting the app crash
-                DebugLog.Error("Open LeaderBoard failed", ex);
-                try { MessageBox.Show(this, $"Không thể mở Leaderboard:\n{ex.Message}", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error); } catch { }
-            }
-            finally
-            {
-                if (!WasLogout) { Show(); Activate(); RefreshPlayerFromStoreAsync(); }
-            }
+            // Dùng NavigationService gom try/catch + log, khớp kích thước với menu để giữ trải nghiệm cũ
+            NavigationService.SafeShowDialog(this, new LeaderBoard(), centerOwner: true, matchOwnerSize: true);
+            if (!WasLogout) { Show(); Activate(); RefreshPlayerFromStoreAsync(); }
         }
 
         private void OnPlayRequested()
         {
             DebugLog.Info("Play requested");
             Hide();
-            try
+            DebugLog.Info("Creating Vong1 window...");
+            var game = new Vong1 { Owner = this, WindowStartupLocation = WindowStartupLocation.CenterOwner };
+            DebugLog.Info("Vong1 window created. Showing dialog via NavigationService...");
+            if (!NavigationService.SafeShowDialog(this, game, centerOwner: true))
             {
-                DebugLog.Info("Creating Vong1 window...");
-                var game = new Vong1 { Owner = this, WindowStartupLocation = WindowStartupLocation.CenterOwner };
-                DebugLog.Info("Vong1 window created. Showing dialog...");
-                game.ShowDialog();
-                DebugLog.Info($"Vong1 closed. ReturnToMenu={game.ReturnToMenu}, LaunchedVong2={game.LaunchedVong2}");
-                if (game.LaunchedVong2)
-                {
-                    // Vong1 launched Vong2 successfully and closed itself. Keep the application running.
-                    // No further action required here; V2 owns the next UI flow.
-                }
-                else if (game.ReturnToMenu)
-                {
-                    Show(); Activate(); RefreshPlayerFromStoreAsync();
-                }
-                else
-                {
-                    // Game closed without launching V2 and didn't request return-to-menu -> terminate app
-                    Application.Current.Shutdown();
-                }
-            }
-            catch (Exception ex)
-            {
-                DebugLog.Error("Failed to start Vong1", ex);
-                try { MessageBox.Show(this, $"Không thể bắt đầu trò chơi:\n{ex.Message}", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error); } catch { }
-                // Ensure the menu is visible again
+                // Ensure the menu is visible again on failure
                 try { Show(); Activate(); RefreshPlayerFromStoreAsync(); } catch { }
+                return;
+            }
+            DebugLog.Info($"Vong1 closed. ReturnToMenu={game.ReturnToMenu}, LaunchedVong2={game.LaunchedVong2}");
+            if (game.LaunchedVong2)
+            {
+                // Vong1 launched Vong2 successfully and closed itself. Keep the application running.
+            }
+            else if (game.ReturnToMenu)
+            {
+                Show(); Activate(); RefreshPlayerFromStoreAsync();
+            }
+            else
+            {
+                // Game closed without launching V2 and didn't request return-to-menu -> terminate app
+                Application.Current.Shutdown();
             }
         }
 
@@ -303,7 +282,8 @@ namespace VuaTiengViet.Views
             DebugLog.Info("Admin panel requested");
             Hide();
             var admin = new AdminPanelWindow { Owner = this, WindowStartupLocation = WindowStartupLocation.CenterOwner };
-            admin.ShowDialog();
+            // Khớp kích thước với menu như các UI khác để tránh cảm giác full-screen
+            NavigationService.SafeShowDialog(this, admin, centerOwner: true, matchOwnerSize: true);
             if (!WasLogout) { Show(); Activate(); RefreshPlayerFromStoreAsync(); }
         }
 
@@ -313,17 +293,43 @@ namespace VuaTiengViet.Views
             DebugLog.Info("Profile requested");
             Hide();
 
-            // Truyền trực tiếp AuthUser đang đăng nhập
-            var profile = new Profile(_vm.User!);
-            profile.Owner = this;
-            profile.WindowStartupLocation = WindowStartupLocation.CenterOwner;
+            // Truyền trực tiếp AuthUser đang đăng nhập; thêm bảo vệ null để tránh crash ngoài ý muốn
+            if (_vm.User == null)
+            {
+                try { MessageBox.Show(this, "Không có thông tin người dùng để mở Hồ sơ.", "Thông báo", MessageBoxButton.OK, MessageBoxImage.Information); } catch { }
+                if (!WasLogout) { Show(); Activate(); }
+                return;
+            }
+            var profile = new Profile(_vm.User)
+            {
+                Owner = this,
+                WindowStartupLocation = WindowStartupLocation.CenterOwner
+            };
 
             // (Không bắt buộc) set session để nơi khác dùng
             Application.Current.Properties["CurrentEmail"] = _vm.User?.Email ?? _vm.Player?.Email ?? "";
 
-            profile.ShowDialog();
+            NavigationService.SafeShowDialog(this, profile, centerOwner: true);
 
             if (!WasLogout) { Show(); Activate(); RefreshPlayerFromStoreAsync(); }
+        }
+
+        protected override void OnClosed(EventArgs e)
+        {
+            base.OnClosed(e);
+            // Hủy đăng ký event để giảm nguy cơ giữ tham chiếu nếu VM bị dùng lại ở nơi khác
+            try
+            {
+                _vm.PlayRequested -= OnPlayRequested;
+                _vm.LogoutRequested -= OnLogoutRequested;
+                _vm.ExitRequested -= OnExitRequested;
+                _vm.AdminPanelRequested -= OnAdminPanelRequested;
+                _vm.LeaderBoardRequested -= OnLeaderBoardRequested;
+                _vm.DifficultyRequested -= OnDifficultyRequested;
+                _vm.ProfileRequested -= OnProfileRequested;
+                _vm.RecoveryRequested -= OnRecoveryRequested;
+            }
+            catch { }
         }
 
         // ====== Recovery ======
@@ -353,7 +359,7 @@ namespace VuaTiengViet.Views
                 }
             };
             
-            _recoveryWindow.Show();
+            NavigationService.SafeShow(_recoveryWindow);
         }
 
         private void OnLogoutRequested()

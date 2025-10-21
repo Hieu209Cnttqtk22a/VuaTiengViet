@@ -6,6 +6,8 @@ using VuaTiengViet.Services;
 using System.IO;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Configuration.Json;
+using System.Linq;
+using System.Windows.Threading;
 
 namespace VuaTiengViet
 {
@@ -16,6 +18,7 @@ namespace VuaTiengViet
     /// </summary>
     public partial class App : Application
     {
+        private DispatcherTimer? _shutdownGuardTimer;
         /// <summary>
         /// Application startup initialization.
         /// Sets up configuration, database, and user preferences for the game.
@@ -74,6 +77,36 @@ namespace VuaTiengViet
             {
                 // ignore prefs load failures
             }
+
+            // Guard: Nếu tất cả cửa sổ đều không còn hiển thị (IsVisible=false), chủ động Shutdown để
+            // tránh trường hợp còn một Window bị Hide() giữ tiến trình sống ngầm.
+            try
+            {
+                _shutdownGuardTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(1500) };
+                _shutdownGuardTimer.Tick += (_, __) =>
+                {
+                    try
+                    {
+                        bool anyVisible = this.Windows.OfType<Window>().Any(w => w.IsVisible);
+                        if (!anyVisible)
+                        {
+                            // Không còn UI nào hiển thị -> thoát hẳn ứng dụng
+                            Application.Current.Shutdown();
+                        }
+                    }
+                    catch { }
+                };
+                _shutdownGuardTimer.Start();
+            }
+            catch { }
+        }
+
+        protected override void OnExit(ExitEventArgs e)
+        {
+            try { _shutdownGuardTimer?.Stop(); } catch { }
+            base.OnExit(e);
+            // Đảm bảo kết thúc hoàn toàn tiến trình (kể cả khi có thread foreground nào đó còn sống)
+            try { Environment.Exit(0); } catch { }
         }
     }
 

@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
+using VuaTiengViet.Services;
 using System.Windows.Controls;
 using System.Windows.Data;
 using System.Windows.Documents;
@@ -33,23 +34,13 @@ namespace VuaTiengViet.Admin
 
         private void ManageUsers_Click(object sender, RoutedEventArgs e)
         {
-            // Nếu lớp bạn đặt tên khác (vd: ManageUsersWindow), sửa tên ở đây cho khớp
-            var w = new ManageUser
-            {
-                Owner = this,
-                WindowStartupLocation = WindowStartupLocation.CenterOwner
-            };
-            w.ShowDialog();
+            // Dùng NavigationService để gom try/catch + log, trung tâm theo Owner
+            NavigationService.SafeShowDialog(this, new ManageUser(), centerOwner: true);
         }
 
         private void ManageQuestions_Click(object sender, RoutedEventArgs e)
         {
-            var w = new ManageQuestions
-            {
-                Owner = this,
-                WindowStartupLocation = WindowStartupLocation.CenterOwner
-            };
-            w.ShowDialog();
+            NavigationService.SafeShowDialog(this, new ManageQuestions(), centerOwner: true);
         }
     }
 }

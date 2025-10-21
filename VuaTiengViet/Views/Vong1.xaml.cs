@@ -625,7 +625,13 @@ namespace VuaTiengViet.Views
                             catch { }
 
                             // Show V2 (non-modal). The ContentRendered handler will close V1 once visible.
-                            v2.Show();
+                            if (!VuaTiengViet.Services.NavigationService.SafeShow(v2))
+                            {
+                                MessageBox.Show(this, "Không thể mở Vòng 2.", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error);
+                                ReturnToMenu = true;
+                                Close();
+                                return;
+                            }
                         }
                         catch (Exception ex)
                         {

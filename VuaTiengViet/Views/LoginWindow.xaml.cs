@@ -2,6 +2,7 @@
 using System.Windows.Media;
 using VuaTiengViet.DomainModels;
 using VuaTiengViet.ViewModels;
+using VuaTiengViet.Services;
 
 namespace VuaTiengViet.Views
 {
@@ -43,15 +44,14 @@ namespace VuaTiengViet.Views
                     ShowSignInForm();
                 };
                 
-                _recoveryWindow.Show();
+                NavigationService.SafeShow(_recoveryWindow);
             };
 
             _vm.RegistrationSucceeded += msg =>
             {
                 // Show custom success popup
-                var popup = new SuccessPopup(msg);
-                popup.Owner = this;
-                popup.ShowDialog();
+                var popup = new SuccessPopup(msg) { Owner = this };
+                NavigationService.SafeShowDialog(this, popup, centerOwner: true);
                 
                 // Reset register form
                 _vm.ResetRegisterForm();
@@ -121,7 +121,14 @@ namespace VuaTiengViet.Views
 
             Hide();
             VuaTiengViet.Services.DebugLog.Info("Showing UserMenuWindow");
-            menu.Show();
+            // Dùng NavigationService để gom try/catch + log, tránh crash giao diện
+            if (!NavigationService.SafeShow(menu))
+            {
+                // Nếu mở menu thất bại, phục hồi UI đăng nhập
+                Show();
+                Activate();
+                return;
+            }
 
             menu.Closed += (_, __) =>
             {

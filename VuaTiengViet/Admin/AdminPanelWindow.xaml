@@ -3,9 +3,10 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     Title="Vua Tiếng Việt — Admin"
     Width="560" Height="420"
-    WindowStartupLocation="CenterOwner"
-    WindowState="Maximized"
-    ResizeMode="NoResize"
+    WindowStartupLocation="CenterScreen"
+    WindowState="Normal"
+    ResizeMode="CanResize"
+    SizeToContent="Manual"
     Background="#F8FAFC">
 
     <!-- Styles tối giản -->

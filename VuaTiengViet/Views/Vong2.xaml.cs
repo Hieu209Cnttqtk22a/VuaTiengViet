@@ -144,8 +144,8 @@ namespace VuaTiengViet.Views
                     var menuWindow = Application.Current.Windows.OfType<UserMenuWindow>().FirstOrDefault();
                     if (menuWindow != null)
                     {
-                        menuWindow.Show();
-                        menuWindow.Activate();
+                        NavigationService.SafeShow(menuWindow);
+                        try { menuWindow.Activate(); } catch { }
                     }
                     else
                     {
@@ -157,7 +157,7 @@ namespace VuaTiengViet.Views
                         if (appPlayer != null && appUser != null)
                         {
                             var newMenu = new UserMenuWindow(appUser, appPlayer);
-                            newMenu.Show();
+                            NavigationService.SafeShow(newMenu);
                         }
                         else
                         {
