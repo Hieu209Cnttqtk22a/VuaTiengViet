@@ -4,8 +4,6 @@ using System.Data;
 using System.Windows;
 using VuaTiengViet.Services;
 using System.IO;
-using Microsoft.Extensions.Configuration;
-using Microsoft.Extensions.Configuration.Json;
 using System.Linq;
 using System.Windows.Threading;
 
@@ -26,13 +24,6 @@ namespace VuaTiengViet
         protected override void OnStartup(StartupEventArgs e)
         {
             base.OnStartup(e);
-
-            // Build configuration from appsettings.json
-            var builder = new ConfigurationBuilder()
-                .SetBasePath(AppDomain.CurrentDomain.BaseDirectory)
-                .AddJsonFile("appsettings.json", optional: true, reloadOnChange: true);
-            var configuration = builder.Build();
-            this.Properties["Configuration"] = configuration;
 
             // Migrate legacy JSON save files to SQLite database if needed
             // This is a one-time conversion of user's game progress data

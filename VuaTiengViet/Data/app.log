@@ -57,3 +57,4 @@
 [2025-10-22T01:01:53.1450154+07:00] INFO: RefreshPlayerFromStoreAsync: computed rank=2 for admin@gmail.com
 [2025-10-22T01:01:53.1453395+07:00] INFO: RefreshPlayerFromStoreAsync end
 [2025-10-22T01:01:54.7622618+07:00] INFO: UserMenuWindow closed. WasLogout=False
+[2025-10-22T01:52:58.5180126+07:00] INFO: LoginWindow ctor
