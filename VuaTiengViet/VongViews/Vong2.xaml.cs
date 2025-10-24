@@ -13,8 +13,9 @@ using System.Windows.Threading;
 using VuaTiengViet.DomainModels;
 using VuaTiengViet.ViewModels;
 using VuaTiengViet.Services;
+using VuaTiengViet.Views;
 
-namespace VuaTiengViet.Views
+namespace VuaTiengViet.VongViews
 {
     public partial class Vong2 : Window
     {

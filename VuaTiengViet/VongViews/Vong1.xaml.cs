@@ -14,7 +14,7 @@ using VuaTiengViet.DomainModels;
 using VuaTiengViet.ViewModels;
 using VuaTiengViet.Services;
 
-namespace VuaTiengViet.Views
+namespace VuaTiengViet.VongViews
 {
     public partial class Vong1 : Window
     {
@@ -592,7 +592,7 @@ namespace VuaTiengViet.Views
 
                             // Show Vong2 non-modally so we don't block the animation thread or rely on modal dialogs.
                             // Do NOT set Owner = this - closing this window should not automatically close V2.
-                            var v2 = new VuaTiengViet.Views.Vong2(v2vm);
+                            var v2 = new VuaTiengViet.VongViews.Vong2(v2vm);
                             DebugLog.Info("V1: showing Vong2 non-modally and waiting for it to render before closing V1");
 
                             // Attach a one-time handler to ensure V2 has rendered content and is visible

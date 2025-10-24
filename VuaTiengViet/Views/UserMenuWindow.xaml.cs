@@ -8,6 +8,7 @@ using VuaTiengViet.Admin;
 using VuaTiengViet.DomainModels;
 using VuaTiengViet.Services;
 using VuaTiengViet.ViewModels;
+using VuaTiengViet.VongViews;
 
 namespace VuaTiengViet.Views
 {
