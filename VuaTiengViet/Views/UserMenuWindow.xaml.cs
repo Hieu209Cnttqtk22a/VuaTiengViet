@@ -3,6 +3,7 @@ using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media.Animation;
+using System.Windows.Input;
 using System.Threading.Tasks;
 using VuaTiengViet.Admin;
 using VuaTiengViet.DomainModels;
@@ -72,6 +73,22 @@ namespace VuaTiengViet.Views
             IsVisibleChanged += (_, __) => { if (IsVisible) { PlayEntranceAnimation(); } };
 
             DebugLog.Info("UserMenuWindow ctor end");
+            // Quick access: Ctrl+3 to open Vòng 3 (for testing)
+            PreviewKeyDown += (s, e) =>
+            {
+                try
+                {
+                    if ((Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control && e.Key == Key.D3)
+                    {
+                        var v3vm = new Vong3ViewModel();
+                        try { v3vm.SetPlayerProfile(pdata); } catch { }
+                        var v3 = new VongViews.Vong3(v3vm) { Owner = this, WindowStartupLocation = WindowStartupLocation.CenterOwner };
+                        NavigationService.SafeShowDialog(this, v3, centerOwner: true);
+                        e.Handled = true;
+                    }
+                }
+                catch { }
+            };
         }
 
         private void Window_Loaded(object sender, RoutedEventArgs e)

@@ -58,6 +58,7 @@ namespace VuaTiengViet.ViewModels
                 _player.UpdatedUtc = DateTime.UtcNow;
                 _playerStore.Upsert(_player);
                 RaisePlayerTexts();
+                try { System.Windows.Application.Current.Properties["PlayerProfile"] = _player; } catch { }
             }
         }
 
@@ -216,6 +217,10 @@ namespace VuaTiengViet.ViewModels
         public event Action? OnGameEnded;
         public event Action<string>? OnToast;
 
+        private List<Question> _poolEasy = new();
+        private List<Question> _poolNormal = new();
+        private List<Question> _poolHard = new();
+
         public Vong2ViewModel()
         {
             AddCharacterCommand = new RelayCommand(p => AddCharacter((CharSlot)p!));
@@ -357,6 +362,65 @@ namespace VuaTiengViet.ViewModels
             LoadQuestion();
             
             return true;
+        }
+
+        private static string QuestionKey(Question q)
+        {
+            if (q == null) return string.Empty;
+            return ($"{q.Q ?? string.Empty}|{q.Answer ?? string.Empty}|{q.AnswerIndex}").Trim();
+        }
+
+        private List<Question> GetPoolForCurrentDifficulty()
+        {
+            var diff = (_selectedDifficulty ?? "Dễ").Trim();
+            if (string.Equals(diff, "Khó", StringComparison.OrdinalIgnoreCase)) return _poolHard;
+            if (string.Equals(diff, "Trung Bình", StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(diff, "TrungBình", StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(diff, "TrungBinh", StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(diff, "Normal", StringComparison.OrdinalIgnoreCase)) return _poolNormal;
+            return _poolEasy;
+        }
+
+        public void ReshuffleCurrentQuestion()
+        {
+            if (_questions.Count == 0) return;
+            if (QuestionIndex < 0 || QuestionIndex >= _questions.Count) return;
+
+            var pool = GetPoolForCurrentDifficulty();
+            if (pool == null || pool.Count == 0) return;
+
+            var currentKey = QuestionKey(_questions[QuestionIndex]);
+            Question? next = null;
+            int guard = 0;
+            while (guard++ < 16)
+            {
+                var candidate = pool[_rng.Next(pool.Count)];
+                if (candidate == null)
+                {
+                    next = candidate;
+                    break;
+                }
+                if (!string.Equals(QuestionKey(candidate), currentKey, StringComparison.Ordinal))
+                {
+                    next = candidate;
+                    break;
+                }
+            }
+
+            if (next == null) return;
+
+            _questions[QuestionIndex] = next;
+            Answered = false;
+            CanSkip = true;
+            OnPropertyChanged(nameof(Answered));
+            OnPropertyChanged(nameof(CanSkip));
+            OnPropertyChanged(nameof(CanUseAI));
+
+            LoadQuestion();
+
+            RemainingSeconds = TotalSeconds;
+            _lastTick = DateTime.Now;
+            _timer.Stop();
         }
 
         // ===== AI Assist (replaces 50:50): costs 30 coins, pushes 1 correct char; if >60% filled then auto-skip (no points)
@@ -604,29 +668,25 @@ namespace VuaTiengViet.ViewModels
         {
             // New logic: always load all pools, then compose according to the selected difficulty
             var dataDir = PathHelpers.FindDataFolder();
-            List<Question> poolEasy = new();
-            List<Question> poolNormal = new();
-            List<Question> poolHard = new();
-
             var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
             try
             {
                 var jsonE = File.ReadAllText(Path.Combine(dataDir, "vong2_question_easy.json"));
-                poolEasy = JsonSerializer.Deserialize<List<Question>>(jsonE, options) ?? new List<Question>();
+                _poolEasy = JsonSerializer.Deserialize<List<Question>>(jsonE, options) ?? new List<Question>();
             }
-            catch { poolEasy = new List<Question>(); }
+            catch { _poolEasy = new List<Question>(); }
             try
             {
                 var jsonN = File.ReadAllText(Path.Combine(dataDir, "vong2_question_normal.json"));
-                poolNormal = JsonSerializer.Deserialize<List<Question>>(jsonN, options) ?? new List<Question>();
+                _poolNormal = JsonSerializer.Deserialize<List<Question>>(jsonN, options) ?? new List<Question>();
             }
-            catch { poolNormal = new List<Question>(); }
+            catch { _poolNormal = new List<Question>(); }
             try
             {
                 var jsonH = File.ReadAllText(Path.Combine(dataDir, "vong2_question_hard.json"));
-                poolHard = JsonSerializer.Deserialize<List<Question>>(jsonH, options) ?? new List<Question>();
+                _poolHard = JsonSerializer.Deserialize<List<Question>>(jsonH, options) ?? new List<Question>();
             }
-            catch { poolHard = new List<Question>(); }
+            catch { _poolHard = new List<Question>(); }
 
             // Target distributions (exact counts and order by blocks)
             int targetTotal, needEasy, needNormal, needHard;
@@ -667,16 +727,16 @@ namespace VuaTiengViet.ViewModels
             }
 
             var usedKeys = new HashSet<string>();
-            var easyList = TakeDistinct(poolEasy, needEasy, usedKeys);
-            var normalList = TakeDistinct(poolNormal, needNormal, usedKeys);
-            var hardList = TakeDistinct(poolHard, needHard, usedKeys);
+            var easyList = TakeDistinct(_poolEasy, needEasy, usedKeys);
+            var normalList = TakeDistinct(_poolNormal, needNormal, usedKeys);
+            var hardList = TakeDistinct(_poolHard, needHard, usedKeys);
 
             // Backfill shortages by priority Easy→Normal→Hard (for round 2 it's acceptable)
             int total = easyList.Count + normalList.Count + hardList.Count;
             if (total < targetTotal)
             {
                 int need = targetTotal - total;
-                var backfillPools = new List<List<Question>> { poolEasy, poolNormal, poolHard };
+                var backfillPools = new List<List<Question>> { _poolEasy, _poolNormal, _poolHard };
                 foreach (var p in backfillPools)
                 {
                     if (need <= 0) break;

@@ -22,6 +22,7 @@ namespace VuaTiengViet.VongViews
         private readonly Vong2ViewModel _vm;
 
         public bool ReturnToMenu { get; private set; } = false;
+    public bool LaunchedVong3 { get; private set; } = false;
 
         // FX (timer markers)
         private readonly Random _rand = new Random();
@@ -308,6 +309,7 @@ namespace VuaTiengViet.VongViews
             _isPaused = true;
 
             try { _vm.PauseTimer(); } catch { }
+            try { _vm.ReshuffleCurrentQuestion(); } catch { }
             MainLayer.IsEnabled = false;
 
             var blur = MainLayer.Effect as BlurEffect;
@@ -977,8 +979,57 @@ namespace VuaTiengViet.VongViews
                     AnswerPopup.Visibility = Visibility.Collapsed;
                     AnswerPopup.IsHitTestVisible = false;
                     _popupActive = false;
-                    ReturnToMenu = true;
-                    Close();
+
+                    var carryPlayerName = _vm?.PlayerName ?? "Guest";
+                    int carryScore = 0;
+                    try { carryScore = _vm?.Score ?? 0; } catch { carryScore = 0; }
+
+                    Dispatcher.BeginInvoke(new Action(() =>
+                    {
+                        try
+                        {
+                            DebugLog.Info("Vong2: launching Vong3 after end-round popup");
+
+                            var appPlayer = Application.Current.Properties["PlayerProfile"] as PlayerData;
+                            if (appPlayer == null)
+                            {
+                                appPlayer = new PlayerData
+                                {
+                                    Email = "guest@local",
+                                    Username = carryPlayerName
+                                };
+                            }
+
+                            var v3vm = new Vong3ViewModel();
+                            try { v3vm.SetPlayerProfile(appPlayer); } catch { }
+                            try { v3vm.SetCarryScore(carryScore); } catch { }
+
+                            var v3 = new Vong3(v3vm);
+                            EventHandler? onRendered = null;
+                            onRendered = (_, __3) =>
+                            {
+                                try { v3.ContentRendered -= onRendered; } catch { }
+                                LaunchedVong3 = true;
+                                ReturnToMenu = false;
+                                Close();
+                            };
+                            try { v3.ContentRendered += onRendered; } catch { }
+
+                            if (!NavigationService.SafeShow(v3))
+                            {
+                                ReturnToMenu = true;
+                                try { MessageBox.Show(this, "Không thể mở Vòng 3.", "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error); } catch { }
+                                Close();
+                            }
+                        }
+                        catch (Exception ex)
+                        {
+                            ReturnToMenu = true;
+                            try { DebugLog.Error("Vong2: failed to open Vong3", ex); } catch { }
+                            try { MessageBox.Show(this, "Không thể mở Vòng 3: " + ex.Message, "Lỗi", MessageBoxButton.OK, MessageBoxImage.Error); } catch { }
+                            Close();
+                        }
+                    }), DispatcherPriority.Background);
                 };
 
                 outSb.Begin();
