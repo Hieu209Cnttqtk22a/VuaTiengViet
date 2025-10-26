@@ -419,7 +419,7 @@ namespace VuaTiengViet.VongViews
 
         private void OnReplay()
         {
-            try { _vm.StartGame(); } catch { }
+            try { _vm.StartGame(resample: true); } catch { }
             ResetTimerFxForNewQuestion();
 
             var blur = MainLayer.Effect as BlurEffect;

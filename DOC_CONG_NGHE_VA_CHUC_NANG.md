@@ -121,8 +121,6 @@ Nội dung thư mục `Data/`:
 
 ### 2) Gameplay và kinh tế trong game (coins)
 
-- Mục đích: tạo trải nghiệm học tập/giải trí theo 3 vòng, có hệ số độ khó và phần thưởng.
-- Cách hoạt động chung:
   - Chọn độ khó: prefs `SelectedDifficulty` lưu trong `playerprefs.json` và `App.Properties` để dùng xuyên màn.
   - Thời gian & điểm: mỗi vòng dùng `DispatcherTimer` tick ~60 FPS, chấm điểm theo khoảng thời gian còn lại (V1: 0–20s, V2/V3: 0–30s) nhân hệ số độ khó (Dễ=1.0, Trung bình=1.2, Khó=1.5).
   - Coins & streak: cứ 3 câu liên tiếp đúng sẽ thưởng coins (V1: +5, V2: +10). Các kỹ năng trợ giúp tiêu tốn coins (trừ admin).
@@ -132,15 +130,23 @@ Nội dung thư mục `Data/`:
   - 50:50 (tối đa 5 lần/ván): ẩn 2 đáp án sai ngẫu nhiên; trừ 30 coins (admin miễn). Command: `FiftyFifty()`.
   - Skip: bỏ qua câu hiện tại (không cộng điểm), reset streak. Admin có thể `SkipToQuestion(index)` tới câu bất kỳ.
 
+  - Sinh các `CharSlot` từ `Tips` (bỏ dấu `/`), người chơi lấp đầy `AnswerSlots` theo thứ tự để tạo đáp án.
+  - AI Assist: `UseAI()` đẩy 1 ký tự đúng tiếp theo; tốn 30 coins (admin miễn); nếu tỷ lệ lấp >60% sau khi dùng sẽ auto-skip (không tính điểm); giới hạn 5 lần/ván.
+  - Undo/Skip/Reshuffle câu hiện tại đều có sẵn; admin có thể `SkipToQuestion()`.
+
+  - Xây danh sách câu hỏi theo phân phối: Dễ→TB→Khó (Easy 15/Normal 5/Hard 0 cho Dễ; 15/8/2 cho TB; 12/12/6 cho Khó), không trùng câu giữa các khối và “resample” mỗi lần chơi lại.
+  - Lưới ký tự sinh ngẫu nhiên; từ mục tiêu được chèn theo 1 trong 4 hướng (ngang/dọc/chéo). Người chơi chọn chuỗi ô liên tiếp tạo thành từ.
+  - Tip gợi ý: `ApplyTipSelection()` tự chọn 1 ô đúng kế tiếp trong đường lời giải; tốn 50 coins (admin miễn).
+
 - Vòng 2 — Xếp chữ (ViewModels/Vong2ViewModel.cs):
   - Sinh các `CharSlot` từ `Tips` (bỏ dấu `/`), người chơi lấp đầy `AnswerSlots` theo thứ tự để tạo đáp án.
   - AI Assist: `UseAI()` đẩy 1 ký tự đúng tiếp theo; tốn 30 coins (admin miễn); nếu tỷ lệ lấp >60% sau khi dùng sẽ auto-skip (không tính điểm); giới hạn 5 lần/ván.
   - Undo/Skip/Reshuffle câu hiện tại đều có sẵn; admin có thể `SkipToQuestion()`.
 
 - Vòng 3 — Tìm từ (ViewModels/Vong3ViewModel.cs):
+  - Xây danh sách câu hỏi theo phân phối: Dễ→TB→Khó (Easy 15/Normal 5/Hard 0 cho Dễ; 15/8/2 cho TB; 12/12/6 cho Khó), không trùng câu giữa các khối và “resample” mỗi lần chơi lại.
   - Lưới ký tự sinh ngẫu nhiên; từ mục tiêu được chèn theo 1 trong 4 hướng (ngang/dọc/chéo). Người chơi chọn chuỗi ô liên tiếp tạo thành từ.
-  - Tip gợi ý: `ApplyTipSelection()` tự chọn 1 ô đúng kế tiếp trong đường lời giải; tốn 50 coins (admin miễn).
-
+  - Tip gợi ý: `ApplyTipSelection()` tự chọn 1 ô đúng tiếp theo trong đường lời giải; tốn 50 coins (admin miễn).
 ### 3) Quản trị (Admin)
 
 - Mục đích: quản lý nội dung câu hỏi và người dùng.

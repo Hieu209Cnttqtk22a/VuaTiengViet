@@ -103,10 +103,15 @@ namespace VuaTiengViet.ViewModels
     public double TotalSeconds { get; private set; } = 30;
     public IReadOnlyList<double> TimerMarkers { get; } = new double[] { 5, 10, 16, 22 };
 
-        // ===== Data from JSON =====
-        private string _charPool = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-        private List<string> _answersPool = new();
-        private readonly Random _rng = new();
+    // ===== Data from JSON =====
+    private string _charPool = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    // Source pools per difficulty
+    private List<string> _poolEasy = new();
+    private List<string> _poolNormal = new();
+    private List<string> _poolHard = new();
+    // Composed per-round answers following distribution
+    private List<string> _roundAnswers = new();
+    private readonly Random _rng = new();
 
         // ===== Board =====
         public class Cell : INotifyPropertyChanged
@@ -199,38 +204,126 @@ namespace VuaTiengViet.ViewModels
             StartGame();
         }
 
-        public void StartGame()
+        public void StartGame(bool resample = false)
         {
+            if (resample || _roundAnswers.Count == 0)
+            {
+                ComposeRoundAnswers();
+            }
             Score = 0; QuestionIndex = -1; Answered = false; NextQuestion();
         }
         public void SetCarryScore(int baseScore) { if (baseScore < 0) baseScore = 0; Score = baseScore; OnPropertyChanged(nameof(Score)); OnPropertyChanged(nameof(ScoreText)); }
 
         private void LoadPools()
         {
+            // Load all pools; compose round answers separately
             var dataDir = PathHelpers.FindDataFolder();
-            string currentDifficulty = (_selectedDifficulty ?? "Dễ").Trim();
-            string diff = currentDifficulty.ToLowerInvariant();
-            string file = diff.StartsWith("kh") ? "vong3_question_hard.json" : diff.StartsWith("tr") || diff.StartsWith("no") ? "vong3_question_normal.json" : "vong3_question_easy.json";
-            try
+
+            (string chars, List<string> answers) LoadOne(string file)
             {
-                var json = File.ReadAllText(Path.Combine(dataDir, file));
-                using var doc = JsonDocument.Parse(json);
-                _charPool = doc.RootElement.GetProperty("chars").GetString() ?? _charPool;
-                _answersPool = doc.RootElement.GetProperty("questions").EnumerateArray()
-                    .Select(e => e.TryGetProperty("Answers", out var a) ? a.GetString() ?? string.Empty : string.Empty)
-                    .Where(s => !string.IsNullOrWhiteSpace(s))
-                    .Distinct(StringComparer.Ordinal)
-                    .ToList();
-            }
-            catch
-            {
-                _charPool = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-                _answersPool = new List<string> { "HELLO", "WORLD" };
+                try
+                {
+                    var json = File.ReadAllText(Path.Combine(dataDir, file));
+                    using var doc = JsonDocument.Parse(json);
+                    string chars = doc.RootElement.TryGetProperty("chars", out var ch) ? (ch.GetString() ?? string.Empty) : string.Empty;
+                    var answers = doc.RootElement.TryGetProperty("questions", out var qs)
+                        ? qs.EnumerateArray()
+                             .Select(e => e.TryGetProperty("Answers", out var a) ? a.GetString() ?? string.Empty : string.Empty)
+                             .Where(s => !string.IsNullOrWhiteSpace(s))
+                             .Select(s => Normalize(s))
+                             .Distinct(StringComparer.Ordinal)
+                             .ToList()
+                        : new List<string>();
+                    return (chars, answers);
+                }
+                catch
+                {
+                    return (string.Empty, new List<string>());
+                }
             }
 
-            // Decide number of questions per round like V2
-            TotalQuestions = currentDifficulty.StartsWith("Kh", StringComparison.OrdinalIgnoreCase) ? 30 : currentDifficulty.StartsWith("Tr", StringComparison.OrdinalIgnoreCase) || currentDifficulty.StartsWith("No", StringComparison.OrdinalIgnoreCase) ? 25 : 20;
-            if (_answersPool.Count < TotalQuestions) TotalQuestions = _answersPool.Count;
+            var (charsE, ansE) = LoadOne("vong3_question_easy.json");
+            var (charsN, ansN) = LoadOne("vong3_question_normal.json");
+            var (charsH, ansH) = LoadOne("vong3_question_hard.json");
+            _poolEasy = ansE; _poolNormal = ansN; _poolHard = ansH;
+
+            string mergedChars = new string((charsE + charsN + charsH).ToUpperInvariant().Where(char.IsLetter).Distinct().ToArray());
+            _charPool = string.IsNullOrWhiteSpace(mergedChars) ? "ABCDEFGHIJKLMNOPQRSTUVWXYZ" : mergedChars;
+
+            // Initial composition
+            ComposeRoundAnswers();
+        }
+
+        private static void ShuffleInPlace<T>(IList<T> list)
+        {
+            var rng = new Random();
+            for (int i = list.Count - 1; i > 0; i--)
+            {
+                int j = rng.Next(i + 1);
+                (list[i], list[j]) = (list[j], list[i]);
+            }
+        }
+
+        private void ComposeRoundAnswers()
+        {
+            int targetTotal, needEasy, needNormal, needHard;
+            var diff = (_selectedDifficulty ?? "Dễ").Trim();
+            if (string.Equals(diff, "Khó", StringComparison.OrdinalIgnoreCase))
+            { targetTotal = 30; needEasy = 12; needNormal = 12; needHard = 6; }
+            else if (string.Equals(diff, "Trung Bình", StringComparison.OrdinalIgnoreCase)
+                  || string.Equals(diff, "TrungBình", StringComparison.OrdinalIgnoreCase)
+                  || string.Equals(diff, "TrungBinh", StringComparison.OrdinalIgnoreCase)
+                  || string.Equals(diff, "Normal", StringComparison.OrdinalIgnoreCase))
+            { targetTotal = 25; needEasy = 15; needNormal = 8; needHard = 2; }
+            else
+            { targetTotal = 20; needEasy = 15; needNormal = 5; needHard = 0; }
+
+            List<string> TakeDistinct(List<string> src, int n, HashSet<string> used)
+            {
+                var uniq = src.Where(s => !string.IsNullOrWhiteSpace(s))
+                              .Select(Normalize)
+                              .Distinct(StringComparer.Ordinal)
+                              .ToList();
+                ShuffleInPlace(uniq);
+                var take = new List<string>();
+                foreach (var s in uniq)
+                {
+                    if (take.Count >= n) break;
+                    if (used.Add(s)) take.Add(s);
+                }
+                return take;
+            }
+
+            var usedSet = new HashSet<string>(StringComparer.Ordinal);
+            var blockEasy = TakeDistinct(_poolEasy, needEasy, usedSet);
+            var blockNormal = TakeDistinct(_poolNormal, needNormal, usedSet);
+            var blockHard = TakeDistinct(_poolHard, needHard, usedSet);
+
+            int total = blockEasy.Count + blockNormal.Count + blockHard.Count;
+            if (total < targetTotal)
+            {
+                int need = targetTotal - total;
+                var backfillOrder = new List<List<string>> { _poolEasy, _poolNormal, _poolHard };
+                foreach (var pool in backfillOrder)
+                {
+                    if (need <= 0) break;
+                    var add = TakeDistinct(pool, need, usedSet);
+                    blockHard.AddRange(add);
+                    need -= add.Count;
+                }
+            }
+
+            ShuffleInPlace(blockEasy);
+            ShuffleInPlace(blockNormal);
+            ShuffleInPlace(blockHard);
+            var ordered = new List<string>(targetTotal);
+            ordered.AddRange(blockEasy);
+            ordered.AddRange(blockNormal);
+            ordered.AddRange(blockHard);
+            if (ordered.Count > targetTotal) ordered = ordered.Take(targetTotal).ToList();
+
+            _roundAnswers = ordered;
+            TotalQuestions = _roundAnswers.Count;
             OnPropertyChanged(nameof(TotalQuestions));
         }
 
@@ -253,11 +346,10 @@ namespace VuaTiengViet.ViewModels
             _solutionCoords.Clear();
             _solutionPath.Clear();
 
-            // Pick a target word randomly (avoid repeats by rotating)
-            if (_answersPool.Count == 0) { TargetWord = ""; return; }
-            int pick = (_rng.Next(_answersPool.Count) + QuestionIndex) % _answersPool.Count;
-            TargetWord = Normalize(_answersPool[pick].Trim().ToUpperInvariant());
-            var shown = _answersPool[pick].Trim().ToUpperInvariant();
+            // Select from composed per-round list (block-distributed)
+            if (_roundAnswers.Count == 0 || QuestionIndex < 0 || QuestionIndex >= _roundAnswers.Count) { TargetWord = ""; return; }
+            var shown = (_roundAnswers[QuestionIndex] ?? string.Empty).Trim().ToUpperInvariant();
+            TargetWord = Normalize(shown);
             // Publish header text
             OnPropertyChanged(nameof(TargetWord));
             OnPropertyChanged(nameof(QuestionText));

@@ -315,8 +315,8 @@
 
                     <!-- Sign Up Form -->
                     <StackPanel x:Name="SignUpForm" Visibility="Collapsed">
-                        <!-- Full Name field -->
-                        <TextBlock Text="Full Name" FontSize="16" FontWeight="Medium" 
+            <!-- Username field -->
+            <TextBlock Text="Username" FontSize="16" FontWeight="Medium" 
                                   Foreground="#374151" Margin="0,0,0,8"/>
                         <TextBox x:Name="SignUpFullName" Style="{StaticResource InputField}" 
                                 Text="{Binding RegUserName, UpdateSourceTrigger=PropertyChanged}"/>
@@ -350,10 +350,11 @@
                                     Text="{Binding OtpCodeInput, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,8,0"
                                     MaxLength="6" 
                                     IsEnabled="{Binding IsEmailVerified, Converter={StaticResource BoolInverseConverter}}"/>
-                            <Button Grid.Column="1" Content="Xác minh" 
-                                   Style="{StaticResource PrimaryButton}" Width="100" Height="58"
-                                   Command="{Binding VerifyOtpCommand}"
-                                   IsEnabled="{Binding IsEmailVerified, Converter={StaticResource BoolInverseConverter}}"/>
+                <Button Grid.Column="1" Content="Xác minh" 
+                    Style="{StaticResource PrimaryButton}" Width="100" Height="58"
+                    Command="{Binding VerifyOtpCommand}"
+                    IsEnabled="{Binding HasOtpSent}"
+                    Opacity="{Binding HasOtpSent, Converter={StaticResource BoolToOpacityConverter}}"/>
                         </Grid>
 
                         <!-- OTP Status -->
