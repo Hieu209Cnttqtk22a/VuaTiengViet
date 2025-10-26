@@ -1,207 +1,306 @@
 # 🎯 VuaTiengViet - Game Trí Tuệ Tiếng Việt
 
 <div align="center">
-  <img src="VuaTiengViet/Assets/logo.png" alt="VuaTiengViet Logo" width="1500" height="1500"/>
+   <img src="VuaTiengViet/Assets/logo.png" alt="VuaTiengViet Logo" width="1024"/>
   
-  [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/)
-  [![WPF](https://img.shields.io/badge/WPF-Windows-0078D4?style=for-the-badge&logo=windows)](https://docs.microsoft.com/en-us/dotnet/desktop/wpf/)
-  [![Material Design](https://img.shields.io/badge/Material%20Design-UI-4285F4?style=for-the-badge&logo=material-design)](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
-  [![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite)](https://sqlite.org/)
-  [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-  [![XAML](https://img.shields.io/badge/XAML-UI-0C54C2?style=for-the-badge)](https://docs.microsoft.com/en-us/dotnet/desktop/wpf/xaml/)
+   [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/)
+   [![WPF](https://img.shields.io/badge/WPF-Windows-0078D4?style=for-the-badge&logo=windows)](https://learn.microsoft.com/dotnet/desktop/wpf/)
+   [![Material Design](https://img.shields.io/badge/Material%20Design-UI-4285F4?style=for-the-badge&logo=material-design)](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
+   [![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite)](https://sqlite.org/)
+   [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp)](https://learn.microsoft.com/dotnet/csharp/)
+   [![XAML](https://img.shields.io/badge/XAML-UI-0C54C2?style=for-the-badge)](https://learn.microsoft.com/dotnet/desktop/wpf/xaml/)
 </div>
 
-## 📋 Giới Thiệu
+## 📋 Giới thiệu
 
-**VuaTiengViet** là một ứng dụng game trí tuệ tiếng Việt được phát triển bằng WPF .NET 8.0. Game mang đến trải nghiệm học tập và giải trí thú vị thông qua các câu hỏi về tiếng Việt với nhiều mức độ khó khác nhau.
+VuaTiengViet là game trí tuệ tiếng Việt trên Windows (.NET 8 + WPF), giúp luyện tập từ vựng/khả năng ngôn ngữ qua nhiều cơ chế chơi và mức độ khó. Dữ liệu và tài khoản được lưu cục bộ (SQLite) — không thu thập dữ liệu cá nhân.
 
-> **⚠️ Lưu ý về Windows Defender**: Đây là ứng dụng giáo dục hợp pháp. Nếu Windows Defender cảnh báo, vui lòng thêm vào danh sách ngoại lệ. Ứng dụng chỉ truy cập file dữ liệu game local và không thu thập thông tin cá nhân.
+> Lưu ý Windows Defender: Đây là ứng dụng giáo dục hợp pháp. Nếu bị cảnh báo nhầm, hãy thêm thư mục build vào Exclusions (chi tiết bên dưới).
 
-## ✨ Tính Năng Chính
+## ✨ Tính năng chính
 
-### 🎮 Game Play
-- **2 Vòng Chơi Chính**: Vong1 và Vong2 với cơ chế chơi khác nhau
-- **3 Mức Độ Khó**: Easy, Normal, Hard
-- **Hệ Thống Điểm**: Tích lũy điểm cao và cạnh tranh với người chơi khác
-- **Hệ Thống Coins**: Thu thập xu để mở khóa tính năng
-- **Gợi Ý (Tips)**: Hỗ trợ người chơi khi gặp khó khăn
+### 🎮 Gameplay (3 vòng)
+- Vòng 1: Trắc nghiệm 4 đáp án, có 50:50 (tối đa 5 lần/ván, tốn 30 coins, admin miễn phí).
+- Vòng 2: Xếp ký tự theo Tips để tạo đáp án; AI Assist đẩy 1 ký tự đúng (tối đa 5 lần/ván, tốn 30 coins; >60% sẽ auto-skip câu).
+- Vòng 3: Tìm từ trên lưới ký tự theo 4 hướng; Tip bật sáng 1 ô đúng (tốn 50 coins, admin miễn phí).
 
-### 👤 Quản Lý Người Dùng
-- **Đăng Ký/Đăng Nhập**: Hệ thống xác thực người dùng an toàn
-- **Khôi Phục Mật Khẩu**: Tính năng lấy lại mật khẩu qua email (cần cấu hình SMTP)
-- **Hồ Sơ Cá Nhân**: Xem và chỉnh sửa thông tin người dùng
-- **Bảng Xếp Hạng**: Theo dõi thứ hạng và thành tích
+Chung: 3 mức độ khó (Dễ/Trung Bình/Khó) với hệ số điểm 1.0/1.2/1.5; tính điểm theo thời gian còn lại; thưởng coins mỗi 3 câu đúng liên tiếp.
 
-### 🛠️ Quản Trị Hệ Thống
-- **Admin Panel**: Giao diện quản trị dành cho admin
-- **Quản Lý Câu Hỏi**: Thêm, sửa, xóa câu hỏi theo từng vòng và độ khó
-- **Quản Lý Người Dùng**: Quản lý tài khoản người chơi
-- **Thống Kê**: Xem báo cáo và thống kê hệ thống
+### 👤 Người dùng
+- Đăng ký có OTP email (6 chữ số, hiệu lực 5 phút), đăng nhập bằng Email hoặc Username.
+- Khôi phục mật khẩu qua email (cần cấu hình SMTP).
+- Hồ sơ cá nhân (điểm cao, thứ hạng) và Bảng xếp hạng theo độ khó.
 
-## 🔒 Bảo Mật & Quyền Riêng Tư
+### 🛠️ Quản trị (Admin)
+- Màn quản trị nội dung (câu hỏi) và tài khoản; seed admin mặc định khi DB mới (email `admin@gmail.com`, mật khẩu `admin123` — hãy đổi ngay sau lần đầu đăng nhập).
 
-- **Dữ liệu local**: Tất cả dữ liệu game được lưu trữ local trong thư mục Data
-- **Không thu thập thông tin**: Ứng dụng KHÔNG gửi dữ liệu người dùng đi đâu
-- **Email tùy chọn**: Tính năng email chỉ dùng để khôi phục mật khẩu (cần cấu hình)
-- **Mã nguồn mở**: Code có thể được kiểm tra và xác minh
+## 🏗️ Công nghệ & gói NuGet
 
-## 🏗️ Kiến Trúc Kỹ Thuật
+- .NET 8 (Windows), WPF, MVVM (RelayCommand tự viết; CommunityToolkit.Mvvm đã tham chiếu sẵn).
+- UI: Material Design in XAML; Converters/Assistants tuỳ chỉnh trong `Utils/`.
+- Dữ liệu: SQLite (Microsoft.Data.Sqlite), JSON (System.Text.Json); PathHelpers định vị `Data/` thông minh.
+- Cấu hình: Microsoft.Extensions.Configuration (nạp `appsettings.json`).
+- Email: System.Net.Mail + cấu hình SMTP từ `appsettings.json`.
+- Âm thanh/Dữ liệu: NAudio, CsvHelper (sẵn sàng dùng cho hiệu ứng âm thanh, import/export câu hỏi).
 
-### Frontend
-- **Framework**: WPF (Windows Presentation Foundation)
-- **Design Pattern**: MVVM (Model-View-ViewModel)
-- **UI Framework**: Material Design in XAML
-- **Dependency Injection**: Microsoft.Extensions.DependencyInjection
-
-### Backend & Database
-- **Database**: SQLite với Microsoft.Data.Sqlite (local storage cho game saves)
-- **Data Migration**: Tự động migrate từ JSON sang SQLite cho backward compatibility
-- **Audio**: NAudio cho xử lý âm thanh
-- **JSON Processing**: Newtonsoft.Json
-
-### Libraries & Packages
+Trích từ csproj:
 ```xml
 <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
 <PackageReference Include="CsvHelper" Version="33.1.0" />
 <PackageReference Include="MaterialDesignColors" Version="5.2.1" />
 <PackageReference Include="MaterialDesignThemes" Version="5.2.1" />
 <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.0" />
+<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.9" />
+<PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.9" />
 <PackageReference Include="NAudio" Version="2.2.1" />
 <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
 ```
 
-## 📁 Cấu Trúc Project Chi Tiết
+## 📁 Cấu trúc project chi tiết
+
+### Thư mục và file chính
 
 ```
 VuaTiengViet/
-├── 📁 Admin/                           # Giao diện quản trị hệ thống
-│   ├── 🪟 AdminPanelWindow.xaml        # Cửa sổ chính admin panel
-│   ├── 📝 AdminPanelWindow.xaml.cs     # Logic admin panel
-│   ├── 🪟 ManageQuestions.xaml         # Quản lý câu hỏi
-│   ├── 📝 ManageQuestions.xaml.cs      # Logic quản lý câu hỏi
-│   ├── 🪟 ManageUser.xaml              # Quản lý người dùng
-│   └── 📝 ManageUser.xaml.cs           # Logic quản lý người dùng
-├── 📁 Assets/                          # Tài nguyên ứng dụng
-│   ├── 🖼️ logo.png                     # Logo ứng dụng
-│   └── 📄 README.md                    # Hướng dẫn assets
-├── 📁 Data/                            # Dữ liệu ứng dụng
-│   ├── 📊 player.db                    # Database SQLite chính
-│   ├── ⚙️ playerprefs.json             # Cài đặt người dùng
-│   ├── 📋 app.log                      # Log hệ thống
-│   ├── ❓ vong1_questions_easy.json    # Câu hỏi vòng 1 - dễ
-│   ├── ❓ vong1_questions_normal.json  # Câu hỏi vòng 1 - trung bình
-│   ├── ❓ vong1_questions_hard.json    # Câu hỏi vòng 1 - khó
-│   ├── ❓ vong2_question_easy.json     # Câu hỏi vòng 2 - dễ
-│   ├── ❓ vong2_question_normal.json   # Câu hỏi vòng 2 - trung bình
-│   └── ❓ vong2_question_hard.json     # Câu hỏi vòng 2 - khó
-├── 📁 DomainModels/                    # Models dữ liệu
-│   ├── 👤 AuthUser.cs                  # Model người dùng xác thực
-│   ├── 🎮 PlayerData.cs                # Dữ liệu người chơi
-│   ├── 📊 PlayerStats.cs               # Thống kê người chơi
-│   ├── ❓ Question.cs                  # Model câu hỏi
-│   └── 📧 SmtpConfig.cs                # Cấu hình email SMTP
-├── 📁 Services/                        # Business Logic & Services
-│   ├── 🔐 AuthStore.cs                 # Dịch vụ xác thực người dùng
-│   ├── 📋 DebugLog.cs                  # Hệ thống logging
-│   ├── 📂 PathHelpers.cs               # Utility đường dẫn file
-│   ├── 💾 PlayerDataStore.cs           # Lưu trữ dữ liệu người chơi
-│   ├── 🖼️ SafeBitmapExtension.cs       # Extension xử lý ảnh an toàn
-│   ├── 🗃️ SqliteMigration.cs           # Migration database
-│   └── ⚙️ UserPrefsStore.cs            # Lưu trữ cài đặt người dùng
-├── 📁 Utils/                           # Utilities & Converters
-│   ├── 🔄 BoolInverseConverter.cs       # Converter bool đảo ngược
-│   ├── 🔄 BoolToOpacityConverter.cs     # Converter bool sang opacity
-│   ├── 🔄 BoolToVisibilityInverseConverter.cs # Converter bool sang visibility
-│   ├── � FractionToWidthConverter.cs   # Converter phân số sang width
-│   ├── 🔄 HalfWidthConverter.cs         # Converter một nửa width
-│   ├── 🔒 PasswordBoxAssistant.cs       # Helper cho PasswordBox
-│   ├── ⏱️ SecondsToLeftConverter.cs     # Converter thời gian còn lại
-│   └── 🎨 TimeToColorBrushConverter.cs  # Converter thời gian sang màu
-├── �📁 ViewModels/                      # MVVM ViewModels
-│   ├── 🏗️ _base.cs                     # Base ViewModel
-│   ├── 🔐 AuthShellViewModel.cs         # ViewModel shell xác thực
-│   ├── 🏆 LeaderBoardViewModel.cs       # ViewModel bảng xếp hạng
-│   ├── 🚪 LoginViewModel.cs             # ViewModel đăng nhập/đăng ký
-│   ├── 👤 ProfileViewModel.cs           # ViewModel hồ sơ cá nhân
-│   ├── 🏠 UserMenuViewModel.cs          # ViewModel menu chính
-│   ├── 🎯 Vong1Models.cs               # ViewModels vòng 1
-│   └── 🎯 Vong2ViewModel.cs            # ViewModels vòng 2
-└── 📁 Views/                          # XAML Views & UI
-    ├── 🏆 LeaderBoard.xaml             # Giao diện bảng xếp hạng
-    ├── 📝 LeaderBoard.xaml.cs          # Logic bảng xếp hạng
-    ├── 🚪 LoginWindow.xaml             # Giao diện đăng nhập/đăng ký
-    ├── 📝 LoginWindow.xaml.cs          # Logic đăng nhập/đăng ký
-    ├── 👤 Profile.xaml                 # Giao diện hồ sơ cá nhân
-    ├── 📝 Profile.xaml.cs              # Logic hồ sơ cá nhân
-    ├── 🔑 RecoveryPassword.xaml        # Giao diện khôi phục mật khẩu
-    ├── 📝 RecoveryPassword.xaml.cs     # Logic khôi phục mật khẩu
-    ├── ✅ SuccessPopup.xaml            # Popup thông báo thành công
-    ├── 📝 SuccessPopup.xaml.cs         # Logic popup thành công
-    ├── 🏠 UserMenuWindow.xaml          # Giao diện menu chính
-    ├── 📝 UserMenuWindow.xaml.cs       # Logic menu chính
-    ├── 🎯 Vong1.xaml                   # Giao diện trò chơi vòng 1
-    ├── 📝 Vong1.xaml.cs                # Logic trò chơi vòng 1
-    ├── 🎯 Vong2.xaml                   # Giao diện trò chơi vòng 2
-    └── 📝 Vong2.xaml.cs                # Logic trò chơi vòng 2
+├── 📂 Admin/                           # Quản trị hệ thống
+│   ├── AdminPanelWindow.xaml           # Cửa sổ chính admin panel
+│   ├── AdminPanelWindow.xaml.cs        # Logic: điều hướng, quản lý menu quản trị
+│   ├── ManageQuestions.xaml            # Giao diện CRUD câu hỏi theo vòng/độ khó
+│   ├── ManageQuestions.xaml.cs         # Logic: tải/thêm/xoá/sửa câu hỏi JSON
+│   ├── ManageUser.xaml                 # Giao diện CRUD tài khoản, phân quyền admin
+│   └── ManageUser.xaml.cs              # Logic: quản lý người dùng từ DB
+│
+├── 📂 Assets/                          # Tài nguyên ứng dụng
+│   ├── logo.png                        # Logo ứng dụng (tham chiếu trong XAML)
+│   └── (các ảnh/icon khác)
+│
+├── 📂 Data/                            # Dữ liệu cục bộ (tạo tự động nếu không có)
+│   ├── player.db                       # Cơ sở dữ liệu SQLite (AuthUser, PlayerData)
+│   ├── playerprefs.json                # Cài đặt người dùng (email nhớ, độ khó, v.v.)
+│   ├── app.log                         # Nhật ký hoạt động (Info/Error)
+│   ├── vong1_questions_easy.json       # Câu trắc nghiệm vòng 1 - độ khó "Dễ"
+│   ├── vong1_questions_normal.json     # Câu trắc nghiệm vòng 1 - độ khó "Trung bình"
+│   ├── vong1_questions_hard.json       # Câu trắc nghiệm vòng 1 - độ khó "Khó"
+│   ├── vong2_question_easy.json        # Câu xếp chữ vòng 2 - độ khó "Dễ"
+│   ├── vong2_question_normal.json      # Câu xếp chữ vòng 2 - độ khó "Trung bình"
+│   ├── vong2_question_hard.json        # Câu xếp chữ vòng 2 - độ khó "Khó"
+│   ├── vong3_question_easy.json        # Câu tìm từ vòng 3 - độ khó "Dễ"
+│   ├── vong3_question_normal.json      # Câu tìm từ vòng 3 - độ khó "Trung bình"
+│   ├── vong3_question_hard.json        # Câu tìm từ vòng 3 - độ khó "Khó"
+│   └── (playerauth.json, playerdata.json - dữ liệu cũ JSON, tự động migrate sang DB)
+│
+├── 📂 DomainModels/                    # Models dữ liệu domain
+│   ├── AuthUser.cs                     # Model: người dùng (Username, Email, Password, IsAdmin)
+│   ├── PlayerData.cs                   # Model: dữ liệu người chơi (Email, Coins, điểm theo vòng/độ khó, v.v.)
+│   ├── PlayerStats.cs                  # Model: thống kê (tuỳ chọn, dự trữ)
+│   ├── Question.cs                     # Model: câu hỏi (Q, Options, AnswerIndex/Answer, Tips)
+│   └── SmtpConfig.cs                   # Cấu hình SMTP + lớp EmailOtpSender (gửi OTP/email)
+│
+├── 📂 Services/                        # Business logic, truy cập dữ liệu
+│   ├── AuthStore.cs                    # CRUD người dùng (SQLite): login, register, kiểm tra trùng, đổi mật khẩu
+│   ├── PlayerDataStore.cs              # CRUD dữ liệu người chơi: tạo/cập nhật hồ sơ, upsert điểm/coins
+│   ├── SqliteMigration.cs              # Khởi tạo DB, migrate JSON→SQLite, seed admin, đảm bảo schema
+│   ├── PathHelpers.cs                  # Định vị thư mục Data (thông minh: tìm upward từ csproj/exe)
+│   ├── UserPrefsStore.cs               # Lưu/tải cài đặt người dùng từ playerprefs.json
+│   ├── DebugLog.cs                     # Ghi log vào app.log (thread-safe, try/catch để không crash)
+│   ├── NavigationService.cs            # (tuỳ chọn) Điều hướng window
+│   └── SafeBitmapExtension.cs          # (tuỳ chọn) Xử lý ảnh an toàn trong XAML
+│
+├── 📂 Utils/                           # Converters, Assistants, Helpers cho XAML/UI
+│   ├── BoolInverseConverter.cs         # Convert: bool → !bool (ẩn/hiện nút khi NOT điều kiện)
+│   ├── BoolToOpacityConverter.cs       # Convert: bool → opacity (mờ/sáng)
+│   ├── BoolToVisibilityInverseConverter.cs # Convert: bool → Visibility.Collapsed (ngược chiều)
+│   ├── FractionToWidthConverter.cs     # Convert: double (0.0-1.0) → chiều rộng phần trăm
+│   ├── HalfWidthConverter.cs           # Convert: double → 50% chiều rộng
+│   ├── PasswordBoxAssistant.cs         # Attached behavior để bind password (WPF security)
+│   ├── SecondsToLeftConverter.cs       # Convert: int giây → "X seconds left"
+│   └── TimeToColorBrushConverter.cs    # Convert: thời gian còn lại → màu (đỏ nếu sắp hết)
+│
+├── 📂 ViewModels/                      # MVVM ViewModels (INotifyPropertyChanged)
+│   ├── _base.cs                        # Base class: ViewModelBase + RelayCommand (ICommand tự viết)
+│   ├── LoginViewModel.cs               # ViewModel đăng nhập/đăng ký/OTP/khôi phục mật khẩu
+│   │                                   # - Commands: Login, Register, SendOTP, VerifyOTP, OpenRecovery
+│   │                                   # - Properties: email, password, OTP code, verification state
+│   ├── AuthShellViewModel.cs           # (tuỳ chọn) ViewModel shell xác thực
+│   ├── UserMenuViewModel.cs            # ViewModel menu chính sau đăng nhập
+│   │                                   # - Commands: PlayVong1, PlayVong2, PlayVong3, Leaderboard, Profile, AdminPanel, Logout
+│   │                                   # - Properties: tên người chơi, rank, coins, độ khó đã chọn
+│   ├── ProfileViewModel.cs             # ViewModel hồ sơ cá nhân
+│   │                                   # - Hiển thị: email, tên, rank, điểm cao theo vòng/độ khó
+│   │                                   # - Command: đổi mật khẩu
+│   ├── LeaderBoardViewModel.cs         # ViewModel bảng xếp hạng
+│   │                                   # - Load tất cả người chơi (loại admin), sắp theo điểm, lọc độ khó
+│   │                                   # - ObservableCollection<LeaderBoardPlayerDisplay>
+│   ├── Vong1Models.cs                  # Vong1ViewModel: trắc nghiệm 4 đáp án
+│   │                                   # - Commands: Answer (chọn đáp án), FiftyFifty, Skip, ReplaceCurrentQuestion (admin)
+│   │                                   # - Logic: phân phối câu (Easy→Normal→Hard), tính điểm theo thời gian + độ khó
+│   │                                   # - Properties: câu hỏi hiện tại, đáp án, trạng thái option (Normal/Correct/Wrong/Disabled)
+│   ├── Vong2ViewModel.cs               # Vong2ViewModel: xếp ký tự thành đáp án
+│   │                                   # - Commands: AddCharacter, RemoveCharacter, Confirm, UseAI, Skip
+│   │                                   # - Logic: sinh CharSlot từ Tips, AnswerSlots để xếp
+│   │                                   # - Properties: CharSlot/AnswerSlot collections, hiển thị chuỗi xếp được
+│   ├── Vong3ViewModel.cs               # Vong3ViewModel: tìm từ trên lưới
+│   │                                   # - Commands: ConfirmAnswer, SkipCurrentQuestion, ApplyTipSelection
+│   │                                   # - Logic: sinh lưới chữ (10x10), chèn từ theo 4 hướng, xác nhận path
+│   │                                   # - Properties: grid Cells, TargetWord, SolutionPath, thời gian
+│   └── (Vong1ViewModel được khai báo trong Vong1Models.cs)
+│
+├── 📂 Views/                           # XAML Windows/UserControls (UI)
+│   ├── LoginWindow.xaml                # Cửa sổ đăng nhập/đăng ký/khôi phục (tab)
+│   ├── LoginWindow.xaml.cs             # Code-behind: tối thiểu, chủ yếu binding với LoginViewModel
+│   ├── UserMenuWindow.xaml             # Cửa sổ menu chính (nút Vong1/2/3, Leaderboard, Profile, Admin, Logout)
+│   ├── UserMenuWindow.xaml.cs          # Code-behind: điều hướng mở cửa sổ Vong/Admin
+│   ├── LeaderBoard.xaml                # Giao diện bảng xếp hạng (DataGrid hoặc ItemsControl)
+│   ├── LeaderBoard.xaml.cs             # Code-behind: tải dữ liệu, lọc theo độ khó
+│   ├── Profile.xaml                    # Giao diện hồ sơ cá nhân (hiển thị rank, thống kê)
+│   ├── Profile.xaml.cs                 # Code-behind: tải ProfileViewModel
+│   ├── RecoveryPassword.xaml           # Giao diện khôi phục mật khẩu
+│   ├── RecoveryPassword.xaml.cs        # Code-behind: sinh mật khẩu mạnh, gửi email qua SMTP
+│   ├── SuccessPopup.xaml               # Popup hiển thị thông báo thành công
+│   └── SuccessPopup.xaml.cs            # Code-behind: đơn giản (tự đóng sau timeout)
+│
+├── 📂 VongViews/                       # (Tuỳ chọn) Tách riêng UI các vòng để code sạch
+│   ├── Vong1View.xaml                  # Trắc nghiệm
+│   ├── Vong1View.xaml.cs               # Logic hiển thị nút 50:50, skip, đáp án
+│   ├── Vong2View.xaml                  # Xếp chữ
+│   ├── Vong2View.xaml.cs               # Logic drag/drop CharSlots → AnswerSlots
+│   ├── Vong3View.xaml                  # Tìm từ
+│   └── Vong3View.xaml.cs               # Logic click ô trên lưới, highlight path tìm được
+│
+├── 📄 App.xaml                         # Ứng dụng gốc: StartupUri, Resources (converters, styles)
+├── 📄 App.xaml.cs                      # Code-behind: OnStartup (migrate JSON→DB, load prefs, khởi động guard timer)
+├── 📄 AssemblyInfo.cs                  # Thông tin Assembly: version, author, description
+├── 📄 VuaTiengViet.csproj              # Project file: target framework, NuGet packages, copy appsettings.json
+├── 📄 appsettings.json                 # (Copy từ build) Cấu hình SMTP, đọc bởi SmtpConfig
+└── 📄 VuaTiengViet.csproj.user         # (Không commit) Cài đặt dự án người dùng
 ```
 
-## 🚀 Cài Đặt & Chạy
+### Mô tả chi tiết các thư mục
 
-### Yêu Cầu Hệ Thống
-- Windows 10/11
-- .NET 8.0 Runtime
-- Visual Studio 2022 (cho development)
+#### **DomainModels/**
+- Chứa entities/data transfer objects (DTOs): `AuthUser`, `PlayerData`, `Question`, `SmtpConfig`.
+- `AuthUser`: properties (Username, Email, Password, IsAdmin).
+- `PlayerData`: properties (Email, Username, Coins, HighestScore, HighestScoreEasy/Normal/Hard, CreatedUtc, UpdatedUtc).
+- `Question`: properties (Q, Options[], AnswerIndex, Tips, Answer).
+- `SmtpConfig`: static class `EmailOtpSender` để gửi OTP/email.
 
-### Cách Chạy
-**Sử dụng Visual Studio**:
-   - Mở file `VuaTiengViet.sln`
-   - Nhấn F5 để chạy
+#### **Services/**
+- **AuthStore.cs**: Quản lý xác thực.
+  - `LoadAll()` → nạp toàn bộ users từ SQLite.
+  - `TryAddUser()` → kiểm tra trùng email/username trước thêm.
+  - `TryLogin()` → xác thực bằng (Email hoặc Username) + Password.
+  - `UpdatePassword()` → đổi mật khẩu.
+  - `Register()` → đăng ký user mới (tuỳ ý IsAdmin).
+- **PlayerDataStore.cs**: Quản lý dữ liệu người chơi.
+  - `GetOrCreate()` → lấy hoặc tạo mới profile khi login.
+  - `Upsert()` → thêm/cập nhật dữ liệu người chơi (cộng coins, cập nhật điểm).
+- **SqliteMigration.cs**: Khởi tạo/nâng cấp DB.
+  - `EnsureDatabase()` → tạo bảng nếu chưa có, seed admin mặc định lần đầu.
+  - `MigrateFromJson()` → chuyển dữ liệu JSON cũ → SQLite.
+- **PathHelpers.cs**: Định vị `Data/` thích hợp (tìm upward từ base directory, hoặc tạo mới).
+- **UserPrefsStore.cs**: Lưu cài đặt người dùng (email nhớ, độ khó đã chọn) vào `playerprefs.json`.
+- **DebugLog.cs**: Ghi log toàn cầu vào `app.log` (thread-safe).
 
-## 🎯 Cách Chơi
+#### **ViewModels/**
+- **LoginViewModel**: Quản lý luồng đăng nhập/đăng ký/OTP/recovery.
+  - `LoginCommand` → xác thực, tải ProfileData, trigger `LoginSucceeded` event.
+  - `RegisterCommand` → kiểm tra OTP verified → thêm user → tạo profile.
+  - `SendOtpCommand` → sinh OTP 6 chữ số, gửi qua `EmailOtpSender`, đếm ngược 60s.
+  - `VerifyOtpCommand` → so sánh OTP nhập với `_otpSecret`.
+- **UserMenuViewModel**: Menu chính sau login.
+  - `PlayCommand` → trigger event `PlayRequested` (code-behind xử lý mở Vong1/2/3).
+  - Properties: `PlayerName`, `Rank`, `Coins`, `SelectedDifficulty`.
+- **Vong1ViewModel**: Gameplay vòng 1.
+  - Phân phối câu hỏi: Easy→Normal→Hard (tương ứng 15/5/0 cho Dễ, 15/8/2 cho TB, 12/12/6 cho Khó).
+  - `Answer(int chosen)` → tính điểm theo thời gian + độ khó multiplier.
+  - `FiftyFifty()` → ẩn 2 đáp án sai, trừ 30 coins.
+  - Timer 60 FPS cập nhật thời gian còn lại.
+- **Vong2ViewModel**: Xếp chữ.
+  - Sinh `CharSlot` từ `Tips`; người chơi kéo vào `AnswerSlots`.
+  - `UseAI()` → đẩy 1 ký tự đúng (trừ 30 coins); nếu >60% auto-skip.
+- **Vong3ViewModel**: Tìm từ.
+  - Sinh lưới, chèn từ, cho phép chọn path 4 hướng, xác nhận.
+  - `ApplyTipSelection()` → bật sáng 1 ô đúng (trừ 50 coins).
+- **LeaderBoardViewModel**: Tải/lọc/sắp xếp bảng xếp hạng.
+- **ProfileViewModel**: Hiển thị hồ sơ, cho phép đổi mật khẩu.
 
-1. **Đăng Ký/Đăng Nhập**: Tạo tài khoản hoặc đăng nhập
-2. **Chọn Vòng Chơi**: Vong1 hoặc Vong2
-3. **Chọn Độ Khó**: Easy, Normal, hoặc Hard
-4. **Trả Lời Câu Hỏi**: Chọn đáp án đúng trong thời gian quy định
-5. **Sử Dụng Gợi Ý**: Dùng coins để mua gợi ý khi cần
-6. **Xem Kết Quả**: Kiểm tra điểm số và thứ hạng
+#### **Utils/**
+- Converters XAML: Bool↔Visibility, Opacity, TimeSpan→Color, v.v.
+- PasswordBoxAssistant: Attached behavior để bind password box (WPF không cho direct binding vì bảo mật).
 
-## � Lưu Ý Bảo Mật & Khắc Phục Sự Cố
+#### **Views/**
+- XAML: UI khai báo (DataBinding tới ViewModel).
+- Code-behind: Tối thiểu; chủ yếu dùng để bắt tương tác phức tạp không thể bind (ví dụ drag/drop, click cell).
 
-### False Positive với Windows Defender
-Ứng dụng **VuaTiengViet** có thể bị Windows Defender phát hiện nhầm là phần mềm độc hại (false positive) do các yếu tố sau:
-- **Tính năng gửi email SMTP**: Ứng dụng sử dụng SMTP để gửi OTP đăng ký và khôi phục mật khẩu, có thể được coi là hành vi đáng ngờ.
-- **Truy cập database SQLite**: Ứng dụng lưu trữ dữ liệu cục bộ, có thể bị nhầm lẫn với truy cập file hệ thống.
-- **Các thư viện bên thứ ba**: Như NAudio (xử lý âm thanh) hoặc Microsoft.Data.Sqlite.
+#### **Admin/, Data/, Assets/**
+- Admin/: Giao diện quản trị CRUD.
+- Data/: Dữ liệu (DB, JSON, log).
+- Assets/: Logo và tài nguyên UI.
 
-**Quan trọng**: Đây là false positive, ứng dụng hoàn toàn an toàn và không chứa mã độc.
+## � Cài đặt & chạy
 
-### Cách Khắc Phục
-Nếu Windows Defender chặn ứng dụng:
+### Yêu cầu
+- Windows 10/11, .NET 8 Runtime, Visual Studio 2022 (dev) hoặc dùng batch.
 
-1. **Thêm ngoại lệ (Exclusions)**:
-   - Mở **Windows Security** > **Virus & threat protection** > **Manage settings**.
-   - Cuộn xuống **Exclusions** > **Add or remove exclusions**.
-   - Chọn **Add an exclusion** > **Folder** > Chọn thư mục chứa executable (ví dụ: `bin\Debug\net8.0-windows`).
+### Chạy bằng Visual Studio
+- Mở `VuaTiengViet.sln` và nhấn F5.
 
-2. **Tắt tạm thời Real-time protection** (chỉ khi cần test):
-   - Trong **Windows Security** > **Virus & threat protection** > **Manage settings**.
-   - Tắt **Real-time protection**.
-   - Chạy ứng dụng, sau đó bật lại.
+### Chạy nhanh bằng batch (tuỳ chọn)
+- Dùng `BuildAndRun.bat` (nếu có) để build/run nhanh trong môi trường Windows.
 
-3. **Ký số executable** (nâng cao):
-   - Sử dụng certificate để ký số file `.exe` (yêu cầu certificate hợp lệ).
-   - Giảm khả năng false positive từ Defender.
+## ⚙️ Cấu hình SMTP (để dùng OTP/khôi phục)
 
-Nếu vấn đề vẫn tiếp diễn, hãy kiểm tra log hệ thống hoặc liên hệ tác giả.
+Tạo file `appsettings.json` cạnh executable (được copy từ dự án khi build) với nội dung:
 
-## 👨‍💻 Tác Giả
+```json
+{
+   "Smtp": {
+      "Host": "smtp.gmail.com",
+      "Port": 587,
+      "UseSsl": true,
+      "Username": "your@gmail.com",
+      "Password": "your_16_char_app_password",
+      "FromEmail": "your@gmail.com",
+      "FromDisplay": "VuaTiengViet Support"
+   }
+}
+```
 
-- **Nguyễn Minh Hiếu 20/9** - *Developer & UI Designer*
-- **Tạ Việt Quang Khải** - *Developer & UI Designer*
+Lưu ý Gmail cần App Password 16 ký tự và FromEmail = Username.
+
+## � Cách chơi nhanh
+
+1) Đăng ký/đăng nhập (OTP email khi đăng ký lần đầu).  
+2) Chọn vòng chơi và độ khó (được nhớ trong `playerprefs.json`).  
+3) Trả lời trong thời gian quy định để tối đa điểm; dùng trợ giúp (50:50/AI/Tip) nếu có đủ coins.  
+4) Xem điểm và thứ hạng trong Leaderboard.
+
+## 💾 Dữ liệu & di trú
+
+- Dữ liệu nằm trong `Data/`: `player.db`, `playerprefs.json`, `app.log`, và các tệp câu hỏi `vong1_questions_*.json`, `vong2_question_*.json`, `vong3_question_*.json`.
+- Lần đầu chạy, nếu phát hiện `playerauth.json/playerdata.json` cũ và chưa có `player.db`, ứng dụng sẽ migrate sang SQLite tự động.
+- Mặc định tạo admin khi DB mới: `admin@gmail.com`/`admin123` (hãy đổi ngay).
+
+## 🔒 Bảo mật & quyền riêng tư
+
+- Ứng dụng chạy cục bộ; không gửi dữ liệu cá nhân ra ngoài.  
+- Email chỉ để xác minh/khôi phục, cần cấu hình SMTP hợp lệ.  
+- Windows Defender có thể cảnh báo nhầm do SMTP/ghi file: thêm thư mục build vào Exclusions:
+   - Windows Security → Virus & threat protection → Manage settings → Exclusions → Add an exclusion → Folder → chọn `bin/Debug/net8.0-windows` (hoặc thư mục phát hành).
+
+## 🧰 Khắc phục sự cố (FAQ)
+
+- Không gửi được email OTP: kiểm tra `appsettings.json`, dùng App Password 16 ký tự cho Gmail, mạng không chặn SMTP, và FromEmail=Username.
+- Không thấy dữ liệu câu hỏi: kiểm tra thư mục `Data/` có các tệp `vong*_*.json`; PathHelpers sẽ tự tìm/khởi tạo `Data/` gần `.csproj`/`.exe`.
+- Không hiện leaderboard: đảm bảo `player.db` tồn tại và có PlayerData (không hiển thị tài khoản admin).
+
+## 👨‍💻 Tác giả
+
+- Nguyễn Minh Hiếu 20/9 — Developer & UI Designer  
+- Tạ Việt Quang Khải — Developer & UI Designer
 
 ---
 
 <div align="center">
-  <b>🌟 Nếu project hữu ích, hãy cho chúng tôi một star! 🌟</b>
+   <b>🌟 Nếu project hữu ích, hãy cho chúng tôi một star! 🌟</b>
 </div>
