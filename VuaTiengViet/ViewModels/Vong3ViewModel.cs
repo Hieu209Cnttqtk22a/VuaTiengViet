@@ -559,10 +559,16 @@ namespace VuaTiengViet.ViewModels
         public Cell? ApplyTipSelection()
         {
             if (!HasTipOption)
+            {
+                OnToast?.Invoke("Chức năng gợi ý không khả dụng cho câu này hoặc đã dùng rồi.");
                 return null;
+            }
 
             if (!HasEnoughCoinsForTip)
+            {
+                OnToast?.Invoke($"Không đủ coins để dùng gợi ý (cần {TipCoinCost}).");
                 return null;
+            }
 
             if (!IsAdmin)
             {

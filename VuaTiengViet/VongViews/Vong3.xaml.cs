@@ -47,6 +47,24 @@ namespace VuaTiengViet.VongViews
 
             try { var p = Application.Current.Properties["PlayerProfile"] as PlayerData; if (p != null) _vm.SetPlayerProfile(p); } catch {}
 
+            // Thống nhất với V1/V2: subscribe OnToast từ ViewModel và hiển thị bằng in-app popup
+            try
+            {
+                _vm.OnToast += msg =>
+                {
+                    try
+                    {
+                        var info = Color.FromRgb(14, 165, 233);
+                        Dispatcher.BeginInvoke(new Action(() =>
+                        {
+                            ShowPopup(msg, info, after: () => { }, iconOverride: "ℹ");
+                        }));
+                    }
+                    catch { }
+                };
+            }
+            catch { }
+
             Loaded += (_, __) => Dispatcher.BeginInvoke(new Action(() =>
             {
                 ResetTimerFxForNewQuestion();
@@ -210,38 +228,6 @@ namespace VuaTiengViet.VongViews
         {
             if (_popupActive) return;
 
-            bool hasTipOption;
-            bool enoughCoins;
-            try
-            {
-                hasTipOption = _vm?.HasTipOption ?? false;
-            }
-            catch { hasTipOption = false; }
-
-            if (!hasTipOption)
-            {
-                int solutionLength = _vm?.SolutionPath?.Count ?? 0;
-                string unavailableMsg = solutionLength == 0
-                    ? "Chức năng gợi ý không khả dụng cho câu này."
-                    : "Bạn đã dùng gợi ý cho câu này rồi.";
-                ShowPopup(unavailableMsg, Color.FromRgb(148, 163, 184), after: () => { }, iconOverride: "ℹ");
-                return;
-            }
-
-            try
-            {
-                enoughCoins = _vm?.HasEnoughCoinsForTip ?? false;
-            }
-            catch { enoughCoins = false; }
-
-            if (!enoughCoins)
-            {
-                int cost = 0;
-                try { cost = _vm?.TipCost ?? 50; } catch { cost = 50; }
-                ShowPopup($"Không đủ coins để dùng gợi ý (cần {cost}).", Color.FromRgb(239, 68, 68), after: () => { }, iconOverride: "⚠");
-                return;
-            }
-
             string tip;
             Vong3ViewModel.Cell? hintedCell = null;
             int prevCoins = 0;
@@ -249,6 +235,7 @@ namespace VuaTiengViet.VongViews
             {
                 tip = _vm?.TipsText ?? string.Empty;
                 prevCoins = _vm?.Coins ?? 0;
+                // Gọi VM; nếu thất bại VM sẽ bắn OnToast
                 hintedCell = _vm?.ApplyTipSelection();
             }
             catch
@@ -258,12 +245,6 @@ namespace VuaTiengViet.VongViews
 
             bool applied = hintedCell != null;
 
-            if (!applied && string.IsNullOrWhiteSpace(tip))
-            {
-                ShowPopup("Chức năng gợi ý chưa khả dụng.", Color.FromRgb(148, 163, 184), after: () => { }, iconOverride: "ℹ");
-                return;
-            }
-
             if (applied)
             {
                 var hintedChar = hintedCell?.Ch.ToString() ?? "?";
@@ -271,6 +252,11 @@ namespace VuaTiengViet.VongViews
                     ? $"Đã tô sáng 1 ký tự gợi ý: '{hintedChar}'."
                     : $"{tip}\nĐã tô sáng 1 ký tự gợi ý: '{hintedChar}'.";
                 RefreshActionButtons();
+            }
+            else
+            {
+                // VM đã thông báo qua OnToast; không hiện popup phụ
+                return;
             }
 
             bool shouldResume = !_isPaused;

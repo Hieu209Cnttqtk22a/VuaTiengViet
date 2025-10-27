@@ -15,10 +15,10 @@
     "Options": [
       "Giả thuyết",
       "Dành dụm",
-      "Chẩn đoán",
+      "Chuẩn đoán",
       "Giành giật"
     ],
-    "AnswerIndex": 3
+    "AnswerIndex": 2
   },
   {
     "Q": "Trong các từ sau, từ nào viết đúng?",
@@ -66,9 +66,9 @@
       "Bắt chuyện",
       "Súc tích",
       "Lưu luyến",
-      "Trau chuốt"
+      "Trau truốt"
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 3
   },
   {
     "Q": "Tìm từ viết đúng chính tả:",
@@ -223,10 +223,10 @@
   {
     "Q": "Từ nào viết đúng?",
     "Options": [
-      "Tôn vinh",
-      "Tôn vinh",
-      "Tôn vinh",
-      "Tôn vinh"
+      "Chung thủy",
+      "Trung thủy",
+      "Chung thỉ",
+      "Trung thỉ"
     ],
     "AnswerIndex": 0
   },
@@ -246,7 +246,7 @@
       "Trăn trối",
       "Trăn trở",
       "Chăn trở",
-      "Trăn trở"
+      "Trằn trọc"
     ],
     "AnswerIndex": 2
   },
@@ -635,7 +635,7 @@
     "AnswerIndex": 0
   },
   {
-    "Q": "Câu nào đúng về cách dùng từ 'chín muồi'?",
+    "Q": "Câu nào dùng từ 'chín muồi' đúng?",
     "Options": [
       "Quả xoài đã chín muồi.",
       "Cơ hội đã chín muồi.",

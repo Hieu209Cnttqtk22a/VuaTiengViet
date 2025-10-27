@@ -188,15 +188,15 @@
       "Cổ xứy",
       "Cổ sý"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 1
   },
   {
     "Q": "Chọn từ viết đúng:",
     "Options": [
       "Lãng mạn",
       "Lãng mạng",
-      "Lãng mạn",
-      "Lãng mạng"
+      "Lảng mạn",
+      "Lảng mạng"
     ],
     "AnswerIndex": 0
   },
@@ -216,7 +216,7 @@
       "Huyên thuyên",
       "Huyên thiên",
       "Huyên thiêng",
-      "Huyên thuyên"
+      "Luyên thuyên"
     ],
     "AnswerIndex": 0
   },
@@ -245,8 +245,8 @@
     "Options": [
       "Rõ rệt",
       "Rõ dệt",
-      "Rõ rệt",
-      "Rõ dệt"
+      "Rõ rết",
+      "Rõ dết"
     ],
     "AnswerIndex": 0
   },
@@ -378,7 +378,7 @@
     "AnswerIndex": 3
   },
 
-  // --- Dạng 3: Sửa lỗi sai trong câu (ĐÃ SỬA LỖI) ---
+  // --- Dạng 3: Sửa lỗi sai trong câu ---
   {
     "Q": "Câu nào sau đây mắc lỗi thừa từ?",
     "Options": [
@@ -639,7 +639,7 @@
   {
     "Q": "Câu 'Bầu trời xanh thẳm.' có mấy TÍNH TỪ?",
     "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 1
+    "AnswerIndex": 0
   },
   {
     "Q": "Câu 'Dòng sông chảy xiết.' có mấy ĐỘNG TỪ?",
@@ -744,7 +744,7 @@
   {
     "Q": "Câu 'Tổ quốc em tươi đẹp.' có mấy TÍNH TỪ?",
     "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 1
+    "AnswerIndex": 0
   },
   {
     "Q": "Câu 'Lịch sử dân tộc ta hào hùng.' có mấy ĐỘNG TỪ?",

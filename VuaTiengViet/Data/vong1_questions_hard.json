@@ -111,12 +111,12 @@
     "AnswerIndex": 0
   },
   {
-    "Q": "Từ nào sau đây viết đúng?",
+    "Q": "Từ nào viết đúng?",
     "Options": [
       "Bôn ba",
-      "Bôn ba",
-      "Bôn ba",
-      "Bôn ba"
+      "Bôm ba",
+      "Bôn pa",
+      "Bôm pa"
     ],
     "AnswerIndex": 0
   },
@@ -125,8 +125,8 @@
     "Options": [
       "Hằng ngày",
       "Hàng ngày",
-      "Hằng ngày",
-      "Hàng ngày"
+      "Hằn ngày",
+      "Hàn ngày"
     ],
     "AnswerIndex": 0
   },
@@ -153,10 +153,10 @@
   {
     "Q": "Từ nào sau đây viết đúng?",
     "Options": [
-      "Lưu xúy",
-      "Lưu suý",
-      "Lưu xý",
-      "Lưu sý"
+      "Lưu luyến",
+      "Lưu liến",
+      "Luyến lưu",
+      "Liến lưu"
     ],
     "AnswerIndex": 0
   },
@@ -185,8 +185,8 @@
     "Options": [
       "Nhậm chức",
       "Nhiệm chức",
-      "Nhậm chức",
-      "Nhiệm chức"
+      "Nhận chức",
+      "Nhiện chức"
     ],
     "AnswerIndex": 0
   },
@@ -245,8 +245,8 @@
     "Options": [
       "Bạt mạng",
       "Bạc mạng",
-      "Bạt mạng",
-      "Bạc mạng"
+      "Bạc mệnh",
+      "Bạt mệnh"
     ],
     "AnswerIndex": 0
   },
@@ -378,16 +378,16 @@
     "AnswerIndex": 1
   },
 
-  // --- Dạng 3: Sửa lỗi sai trong câu (ĐÃ SỬA LỖI) ---
+  // --- Dạng 3: Sửa lỗi sai trong câu ---
   {
     "Q": "Câu nào sau đây mắc lỗi logic?",
     "Options": [
-      "Vì bị gãy chân, anh ấy đã không tham gia trận đấu hôm qua.",
-      "Vì trận đấu hôm qua bị hoãn nên anh ấy không tham gia.",
-      "Trận đấu hôm qua anh ấy không tham gia vì bị gãy chân.",
-      "Anh ấy bị gãy chân nên không tham gia trận đấu hôm qua."
+      "Vì chăm học, bạn ấy bị điểm kém.",
+      "Tuy chăm học, bạn ấy vẫn bị điểm kém.",
+      "Bạn ấy chăm học nhưng bị điểm kém.",
+      "Bạn ấy chăm học mà vẫn bị điểm kém."
     ],
-    "AnswerIndex": 1
+    "AnswerIndex": 0
   },
   {
     "Q": "Chọn câu đúng nhất về mặt phong cách:",
@@ -472,10 +472,10 @@
   {
     "Q": "Câu nào sau đây không mắc lỗi logic?",
     "Options": [
-      "Mặc dù trời mưa nhưng tôi vẫn đi học đúng giờ.",
-      "Mặc dù trời mưa to, nhưng đường lại không hề trơn.",
-      "Tuy anh ấy nghèo nhưng anh ấy sống rất hạnh phúc.",
-      "Dù đêm đã khuya nhưng đèn nhà anh ấy vẫn sáng."
+      "Mặc dù trời mưa, tôi vẫn đi học đúng giờ.",
+      "Vì trời mưa, tôi vẫn đi học đúng giờ.",
+      "Mặc dù trời mưa, nên tôi đi học muộn.",
+      "Trời mưa và tôi vẫn đi học đúng giờ."
     ],
     "AnswerIndex": 0
   },
@@ -552,10 +552,10 @@
   {
     "Q": "Câu nào không mắc lỗi dùng từ?",
     "Options": [
-      "Anh ấy có một linh cảm không lành về chuyến đi.",
+      "Anh ấy có một linh cảm rất nhạy bén.",
       "Anh ấy có một trực giác nhạy bén.",
-      "Giác quan thứ sáu mách bảo anh ấy có điều chẳng lành.",
-      "Anh ấy có cảm giác bất an về chuyến đi."
+      "Giác quan thứ sáu của anh ấy rất tốt.",
+      "Anh ấy có cảm giác của sự bất an."
     ],
     "AnswerIndex": 1
   },
@@ -649,7 +649,7 @@
   {
     "Q": "Câu 'Những ước mơ của tuổi trẻ chắp cánh cho tương lai.' có bao nhiêu DANH TỪ?",
     "Options": ["2", "3", "4", "5"],
-    "AnswerIndex": 2
+    "AnswerIndex": 1
   },
   {
     "Q": "Câu 'Em ước mơ trở thành một bác sĩ giỏi.' có mấy ĐỘNG TỪ?",
@@ -664,12 +664,12 @@
   {
     "Q": "Câu 'Sự hy sinh thầm lặng của các anh đã làm nên lịch sử.' có mấy DANH TỪ?",
     "Options": ["2", "3", "4", "5"],
-    "AnswerIndex": 2
+    "AnswerIndex": 1
   },
   {
     "Q": "Câu 'Lòng dũng cảm phi thường của người lính khiến kẻ thù khiếp sợ.' có mấy ĐỘNG TỪ?",
     "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
+    "AnswerIndex": 1
   },
   {
     "Q": "Câu 'Nỗi buồn mênh mang của Kiều trong đêm trăng tròn.' có mấy TÍNH TỪ?",
@@ -679,7 +679,7 @@
   {
     "Q": "Câu 'Cuộc sống thanh bình ở làng quê mang lại cho ta cảm giác yên ả.' có mấy DANH TỪ?",
     "Options": ["3", "4", "5", "6"],
-    "AnswerIndex": 2
+    "AnswerIndex": 1
   },
   {
     "Q": "Câu 'Gió thổi mạnh làm gãy cành cây to.' có mấy ĐỘNG TỪ?",
@@ -709,7 +709,7 @@
   {
     "Q": "Câu 'Chính sách mới của chính phủ đã tác động tích cực đến nền kinh tế.' có mấy DANH TỪ?",
     "Options": ["3", "4", "5", "6"],
-    "AnswerIndex": 2
+    "AnswerIndex": 0
   },
   {
     "Q": "Câu 'Công ty đang nghiên cứu phát triển một sản phẩm đột phá.' có mấy ĐỘNG TỪ?",
@@ -719,12 +719,12 @@
   {
     "Q": "Câu 'Sự kiên trì bền bỉ là chìa khóa dẫn đến thành công.' có mấy TÍNH TỪ?",
     "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 1
+    "AnswerIndex": 0
   },
   {
     "Q": "Câu 'Nền văn hóa độc đáo của Việt Nam thu hút nhiều du khách quốc tế.' có mấy DANH TỪ?",
     "Options": ["3", "4", "5", "6"],
-    "AnswerIndex": 2
+    "AnswerIndex": 0
   },
   {
     "Q": "Câu 'Chúng tôi cố gắng hoàn thành công việc đúng thời hạn.' có mấy ĐỘNG TỪ?",
@@ -739,7 +739,7 @@
   {
     "Q": "Câu 'Bản nhạc du dương của nghệ sĩ tài hoa đã chinh phục khán giả.' có mấy DANH TỪ?",
     "Options": ["3", "4", "5", "6"],
-    "AnswerIndex": 2
+    "AnswerIndex": 0
   },
   {
     "Q": "Câu 'Quyển sách này giải thích rõ ràng những khái niệm phức tạp.' có mấy ĐỘNG TỪ?",
