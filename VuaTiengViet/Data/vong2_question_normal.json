@@ -1,67 +1,502 @@
 [
   {
-    "Q": "Loài cá thân to, thường gặp trong món canh.",
-    "Tips": "Ố/Ả/C/Á/P/B",
-    "Answer": "CÁBỐP"
+    "Q": "Thiết bị dùng để giữ thức ăn tươi và làm đá.",
+    "Tips": "N/L/A/H/T/Ủ/Ạ",
+    "Answer": "TỦLẠNH"
   },
   {
-    "Q": "Bạn cùng bàn của bút chì.",
-    "Tips": "Ó/H/C/T/Ớ/Ư",
-    "Answer": "THƯỚC"
+    "Q": "Dùng để làm sạch quần áo một cách tự động.",
+    "Tips": "G/Y/B/M/Ặ/T/I/Á",
+    "Answer": "MÁYGIẶT"
   },
   {
-    "Q": "Loài cá nước ngọt, thịt ngọt, hay nướng trui.",
-    "Tips": "C/Á/C/Ó/Ã/L",
-    "Answer": "CÁLÓC"
+    "Q": "Làm phẳng quần áo bằng hơi nóng.",
+    "Tips": "C/N/I/B/Ủ/À",
+    "Answer": "BÀNỦI"
   },
   {
-    "Q": "Tính chất/đồ vật 5 ký tự – hiểu qua cảm giác hoặc công dụng.",
-    "Tips": "I/G/Ỵ/M/A/Ư",
-    "Answer": "MƯAGI"
+    "Q": "Dùng để nấu cơm hằng ngày.",
+    "Tips": "M/Ơ/C/I/K/Ồ/N",
+    "Answer": "NỒICƠM"
   },
   {
-    "Q": "Sắc đối lập với đen.",
-    "Tips": "T/N/Ắ/È/G/R",
-    "Answer": "TRẮNG"
+    "Q": "Đồ vật dùng để đựng cơm ăn.",
+    "Tips": "N/É/C/I/Á/H/T/C",
+    "Answer": "CÁICHÉN"
   },
   {
-    "Q": "Cá biển thân nhỏ, thường nấu canh.",
-    "Tips": "É/H/F/C/C/Á",
-    "Answer": "CÁCHÉ"
+    "Q": "Dụng cụ dùng để gắp thức ăn, thường đi theo cặp.",
+    "Tips": "Đ/Ũ/Đ/I/Ô/A/B",
+    "Answer": "ĐÔIĐŨA"
   },
   {
-    "Q": "Loài cá dân dã, thường kho quẹt.",
-    "Tips": "Ủ/C/R/Ô/I/Á",
-    "Answer": "CÁRÔI"
+    "Q": "Dùng để đun nước sôi pha trà.",
+    "Tips": "C/N/Ư/Ấ/Ớ/M/X",
+    "Answer": "ẤMNƯỚC"
   },
   {
-    "Q": "Vỏ chứa tinh dầu, thêm giọng chua cho món.",
-    "Tips": "P/H/H/A/C/N",
-    "Answer": "CHANH"
+    "Q": "Tạo ra gió làm mát.",
+    "Tips": "T/C/Á/Q/Ạ/U/I/B",
+    "Answer": "CÁIQUẠT"
   },
   {
-    "Q": "Vị chua ngọt từ trái cây phơi nắng.",
-    "Tips": "M/E/P/Ứ/M/T",
-    "Answer": "MỨTME"
+    "Q": "Phát ra ánh sáng khi trời tối.",
+    "Tips": "N/Đ/B/Ó/G/È/K/N",
+    "Answer": "BÓNGĐÈN"
   },
   {
-    "Q": "Cá da trơn sống sông rạch, râu dài.",
-    "Tips": "Ỹ/R/Á/C/Ê/T",
-    "Answer": "CÁTRÊ"
+    "Q": "Nơi để ngủ mỗi đêm.",
+    "Tips": "G/C/I/Ư/Ờ/N/G/Á/I/L",
+    "Answer": "CÁIGIƯỜNG"
   },
   {
-    "Q": "Chiếc bóng mát hình tam giác tròn.",
-    "Tips": "K/Á/N/L/N/Ó",
-    "Answer": "NÓNLÁ"
+    "Q": "Dùng để gối đầu khi ngủ.",
+    "Tips": "C/I/I/G/Ố/Á/L",
+    "Answer": "CÁIGỐI"
   },
   {
-    "Q": "Chiếc thuyền nhỏ chở canh qua miệng bát.",
-    "Tips": "U/N/Q/G/M/Ỗ",
-    "Answer": "MUỖNG"
+    "Q": "Dùng để quét dọn nhà cửa.",
+    "Tips": "Ổ/I/I/H/Á/C/C/O",
+    "Answer": "CÁICHỔI"
   },
   {
-    "Q": "Vỏ cong, áo vàng khi chín.",
-    "Tips": "I/U/U/H/Ố/C",
-    "Answer": "CHUỐI"
+    "Q": "Ghế dài để ngồi ở phòng khách.",
+    "Tips": "A/H/O/F/S/Ế/G/U",
+    "Answer": "GHẾSOFA"
+  },
+  {
+    "Q": "Thiết bị giải trí, xem phim, tin tức.",
+    "Tips": "I/T/V/E/I",
+    "Answer": "TIVI"
+  },
+  {
+    "Q": "Dùng để soi gương, thấy hình ảnh phản chiếu.",
+    "Tips": "Ư/N/G/G/L/Ơ",
+    "Answer": "GƯƠNG"
+  },
+  {
+    "Q": "Trái cây miền nhiệt đới, vỏ vàng khi chín, vị ngọt thơm.",
+    "Tips": "Q/X/O/U/Ả/À/I/E",
+    "Answer": "QUẢXOÀI"
+  },
+  {
+    "Q": "Trái cây có vị chua, màu da cam, nhiều vitamin C.",
+    "Tips": "C/U/Ả/Q/M/A/T",
+    "Answer": "QUẢCAM"
+  },
+  {
+    "Q": "Vỏ đỏ hoặc vàng, ruột trắng/đỏ có hạt đen nhỏ li ti.",
+    "Tips": "N/H/L/O/A/N/T/G/H/E",
+    "Answer": "THANHLONG"
+  },
+  {
+    "Q": "Vỏ xanh, ruột đỏ, nhiều nước, ăn rất mát.",
+    "Tips": "D/H/U/A/Ư/Ấ/S",
+    "Answer": "DƯAHẤU"
+  },
+  {
+    "Q": "Trái cây ruột trắng hoặc hồng, nhiều hạt cứng.",
+    "Tips": "Á/R/Ổ/T/I/I/E",
+    "Answer": "TRÁIỔI"
+  },
+  {
+    "Q": "Trái cây có gai mềm, múi vàng, rất thơm.",
+    "Tips": "T/Í/M/A",
+    "Answer": "MÍT"
+  },
+  {
+    "Q": "Trái cây có gai cứng, mùi nồng đặc trưng, vị béo ngậy.",
+    "Tips": "Ê/S/R/I/N/U/G/Ầ/B",
+    "Answer": "SẦURIÊNG"
+  },
+  {
+    "Q": "Trái tròn, vỏ nâu mỏng, ruột trắng, hạt đen.",
+    "Tips": "H/N/U/Ả/Q/Ã/N/B",
+    "Answer": "QUẢNHÃN"
+  },
+  {
+    "Q": "Trái vỏ đỏ sần sùi, ruột trắng mọng nước, ăn vào mùa hè.",
+    "Tips": "Ả/V/I/Q/U/Ả/E",
+    "Answer": "QUẢVẢI"
+  },
+  {
+    "Q": "Vỏ tím dày, ruột trắng chia múi, vị chua ngọt.",
+    "Tips": "T/N/G/C/Ụ/M/Ă/O",
+    "Answer": "MĂNGCỤT"
+  },
+  {
+    "Q": "Động vật hay bắt chuột, kêu 'meo meo'.",
+    "Tips": "N/M/È/O/C/O/P",
+    "Answer": "CONMÈO"
+  },
+  {
+    "Q": "Động vật giữ nhà, kêu 'gâu gâu'.",
+    "Tips": "C/Ó/C/N/H/O/Ê",
+    "Answer": "CONCHÓ"
+  },
+  {
+    "Q": "Động vật đẻ trứng, gáy 'ò ó o' vào buổi sáng.",
+    "Tips": "G/O/C/À/N/I",
+    "Answer": "CONGÀ"
+  },
+  {
+    "Q": "Động vật bơi giỏi, kêu 'cạc cạc'.",
+    "Tips": "Ị/T/C/N/O/V/E",
+    "Answer": "CONVỊT"
+  },
+  {
+    "Q": "Động vật kêu 'éc éc', hay gọi là 'heo'.",
+    "Tips": "N/O/L/C/Ợ/N/A",
+    "Answer": "CONLỢN"
+  },
+  {
+    "Q": "Động vật cho sữa, ăn cỏ, kêu 'bò ò'.",
+    "Tips": "N/C/O/B/Ò/I",
+    "Answer": "CONBÒ"
+  },
+  {
+    "Q": "Bạn của nhà nông, dùng để kéo cày, có sừng.",
+    "Tips": "R/Â/U/N/C/O/T/K",
+    "Answer": "CONTRÂU"
+  },
+  {
+    "Q": "Động vật to lớn, có vòi dài, sống ở Tây Nguyên.",
+    "Tips": "C/O/V/N/I/O/A",
+    "Answer": "CONVOI"
+  },
+  {
+    "Q": "Chúa tể sơn lâm, lông vằn.",
+    "Tips": "H/O/C/Ổ/N/I",
+    "Answer": "CONHỔ"
+  },
+  {
+    "Q": "Động vật leo trèo giỏi, thích ăn chuối.",
+    "Tips": "O/C/K/Ỉ/N/H/Ê",
+    "Answer": "CONKHỈ"
+  },
+  {
+    "Q": "Động vật sống dưới nước, thở bằng mang.",
+    "Tips": "C/N/C/Á/O/M",
+    "Answer": "CONCÁ"
+  },
+  {
+    "Q": "Động vật có cánh, biết bay, hót líu lo.",
+    "Tips": "C/H/I/C/M/N/O/Ê",
+    "Answer": "CONCHIM"
+  },
+  {
+    "Q": "Chứa đựng kiến thức, dùng để đọc.",
+    "Tips": "S/C/H/Q/Y/Á/Ể/N/U/L",
+    "Answer": "QUYỂNSÁCH"
+  },
+  {
+    "Q": "Dùng để ghi chép bài học.",
+    "Tips": "Q/N/Y/Ể/V/Ở/U/D",
+    "Answer": "QUYỂNVỞ"
+  },
+  {
+    "Q": "Dùng để viết hoặc vẽ, có thể tẩy được.",
+    "Tips": "H/C/B/Ì/T/Ú/A",
+    "Answer": "BÚTCHÌ"
+  },
+  {
+    "Q": "Dùng để viết, ra mực lỏng.",
+    "Tips": "M/T/Ự/C/Ú/B/E",
+    "Answer": "BÚTMỰC"
+  },
+  {
+    "Q": "Dùng để đựng bút, thước, tẩy.",
+    "Tips": "H/T/Ú/P/Ộ/B/O",
+    "Answer": "HỘPBÚT"
+  },
+  {
+    "Q": "Dùng để xóa vết bút chì.",
+    "Tips": "T/C/Ụ/Ẩ/Y/C/S",
+    "Answer": "CỤCTẨY"
+  },
+  {
+    "Q": "Dùng để kẻ đường thẳng.",
+    "Tips": "T/H/K/Ẻ/C/Ư/Ớ/L",
+    "Answer": "THƯỚCKẺ"
+  },
+  {
+    "Q": "Dụng cụ dùng để vẽ hình tròn.",
+    "Tips": "M/P/A/O/C/I",
+    "Answer": "COMPA"
+  },
+  {
+    "Q": "Dùng để mang sách vở đến trường.",
+    "Tips": "H/C/Ặ/Á/P/S/C/O",
+    "Answer": "CẶPSÁCH"
+  },
+  {
+    "Q": "Tấm bảng nhỏ học sinh dùng để viết phấn.",
+    "Tips": "N/C/O/B/G/Ả/N/A",
+    "Answer": "BẢNGCON"
+  },
+  {
+    "Q": "Món ăn truyền thống của Việt Nam, có bánh phở, thịt bò hoặc gà.",
+    "Tips": "H/Ở/P/A",
+    "Answer": "PHỞ"
+  },
+  {
+    "Q": "Ổ bánh mì kẹp thịt, pate, rau, đặc trưng của Việt Nam.",
+    "Tips": "Á/N/B/M/Ì/H/U",
+    "Answer": "BÁNHMÌ"
+  },
+  {
+    "Q": "Bánh truyền thống ngày Tết, gói lá dong, nhân đậu xanh thịt lợn.",
+    "Tips": "H/C/B/N/Ư/G/Á/N/H/Ê",
+    "Answer": "BÁNHCHƯNG"
+  },
+  {
+    "Q": "Đồ uống màu đen, vị đắng, giúp tỉnh táo.",
+    "Tips": "H/Ê/C/P/À/O",
+    "Answer": "CÀPHÊ"
+  },
+  {
+    "Q": "Đồ uống có trà, sữa và hạt trân châu.",
+    "Tips": "T/S/Ữ/R/À/A/I",
+    "Answer": "TRÀSỮA"
+  },
+  {
+    "Q": "Đồ uống vắt từ quả cam, giàu vitamin C.",
+    "Tips": "C/N/C/A/M/Ư/Ớ/O",
+    "Answer": "NƯỚCCAM"
+  },
+  {
+    "Q": "Món ăn lạnh, ngọt, nhiều vị (vani, sô cô la...).",
+    "Tips": "E/K/M/O",
+    "Answer": "KEM"
+  },
+  {
+    "Q": "Đồ ăn vặt, vị ngọt, trẻ em rất thích.",
+    "Tips": "K/O/Ẹ/A",
+    "Answer": "KẸO"
+  },
+  {
+    "Q": "Hạt dùng để nấu cơm.",
+    "Tips": "G/O/Ạ/I",
+    "Answer": "GẠO"
+  },
+  {
+    "Q": "Gia vị mặn, màu nâu, làm từ cá ủ muối.",
+    "Tips": "Ư/C/N/M/Ớ/Ắ/M/T",
+    "Answer": "NƯỚCMẮM"
+  },
+  {
+    "Q": "Người khám và chữa bệnh tại bệnh viện.",
+    "Tips": "S/Ĩ/C/B/Á/Y",
+    "Answer": "BÁCSĨ"
+  },
+  {
+    "Q": "Người dạy học ở trường (thầy/cô).",
+    "Tips": "Ê/N/V/I/O/G/Á/T/K",
+    "Answer": "GIÁOVIÊN"
+  },
+  {
+    "Q": "Người giữ gìn trật tự, an ninh xã hội.",
+    "Tips": "N/C/Ô/G/A/N/H",
+    "Answer": "CÔNGAN"
+  },
+  {
+    "Q": "Người lính cầm súng bảo vệ Tổ quốc.",
+    "Tips": "Ộ/Đ/Ộ/I/B/S/L",
+    "Answer": "BỘĐỘI"
+  },
+  {
+    "Q": "Người làm ruộng, trồng lúa, chăn nuôi.",
+    "Tips": "G/Â/D/N/Ô/N/N/Ê",
+    "Answer": "NÔNGDÂN"
+  },
+  {
+    "Q": "Người xây dựng nhà cửa, công trình.",
+    "Tips": "X/T/Â/H/Y/Ợ/A",
+    "Answer": "THỢXÂY"
+  },
+  {
+    "Q": "Người nấu ăn chuyên nghiệp trong nhà hàng.",
+    "Tips": "U/B/Đ/Ế/Ầ/P/T",
+    "Answer": "ĐẦUBẾP"
+  },
+  {
+    "Q": "Người hát trên sân khấu.",
+    "Tips": "S/A/C/Ĩ/I",
+    "Answer": "CASĨ"
+  },
+  {
+    "Q": "Người điều khiển ô tô, xe buýt, xe tải.",
+    "Tips": "X/L/Á/E/I/P",
+    "Answer": "LÁIXE"
+  },
+  {
+    "Q": "Người lái máy bay.",
+    "Tips": "H/C/P/I/Ô/N/G/T",
+    "Answer": "PHICÔNG"
+  },
+  {
+    "Q": "Trạng thái cảm xúc tích cực, hay cười.",
+    "Tips": "V/I/V/Ẻ/U/H/K",
+    "Answer": "VUIVẺ"
+  },
+  {
+    "Q": "Trạng thái cảm xúc tiêu cực, muốn khóc.",
+    "Tips": "Ã/B/N/Ồ/B/U/T/E",
+    "Answer": "BUỒNBÃ"
+  },
+  {
+    "Q": "Cảm xúc mạnh khi không hài lòng (cáu).",
+    "Tips": "Ậ/T/N/C/G/I/Ứ/A/H",
+    "Answer": "TỨCGIẬN"
+  },
+  {
+    "Q": "Cảm giác mãn nguyện, sung sướng tột độ.",
+    "Tips": "Ú/H/C/H/N/P/Ạ/O/Ê",
+    "Answer": "HẠNHPHÚC"
+  },
+  {
+    "Q": "(Ngoại hình) ưa nhìn, thu hút (thường dùng cho nữ).",
+    "Tips": "X/H/Đ/P/I/N/Ẹ/U",
+    "Answer": "XINHĐẸP"
+  },
+  {
+    "Q": "Trí óc nhanh nhạy, hiểu biết rộng.",
+    "Tips": "H/N/G/T/M/H/Ô/I/N/Y",
+    "Answer": "THÔNGMINH"
+  },
+  {
+    "Q": "Cần cù, siêng năng làm việc.",
+    "Tips": "H/C/Ă/C/Ỉ/M/H/P",
+    "Answer": "CHĂMCHỈ"
+  },
+  {
+    "Q": "Gan dạ, không sợ hãi nguy hiểm.",
+    "Tips": "M/D/N/G/C/Ả/Ũ/S",
+    "Answer": "DŨNGCẢM"
+  },
+  {
+    "Q": "Trái nghĩa với 'chậm'.",
+    "Tips": "H/N/N/A/H/G",
+    "Answer": "NHANH"
+  },
+  {
+    "Q": "Trái nghĩa với 'lạnh'.",
+    "Tips": "N/G/Ó/A/N",
+    "Answer": "NÓNG"
+  },
+  {
+    "Q": "Trái nghĩa với 'thấp'.",
+    "Tips": "C/A/O/B",
+    "Answer": "CAO"
+  },
+  {
+    "Q": "Thủ đô của Việt Nam.",
+    "Tips": "Ộ/I/N/H/À/T",
+    "Answer": "HÀNỘI"
+  },
+  {
+    "Q": "Tên gọi khác của Thành phố Hồ Chí Minh.",
+    "Tips": "S/G/N/À/I/Ò/P",
+    "Answer": "SÀIGÒN"
+  },
+  {
+    "Q": "Vịnh di sản thế giới ở Quảng Ninh, có nhiều đảo đá vôi.",
+    "Tips": "N/H/L/O/G/Ạ/V",
+    "Answer": "HẠLONG"
+  },
+  {
+    "Q": "Thành phố ngàn hoa, khí hậu mát mẻ quanh năm.",
+    "Tips": "Đ/L/T/À/Ạ/O",
+    "Answer": "ĐÀLẠT"
+  },
+  {
+    "Q": "Thành phố biển nổi tiếng ở Khánh Hòa.",
+    "Tips": "N/A/A/T/R/G/H/N/B",
+    "Answer": "NHATRANG"
+  },
+  {
+    "Q": "Tên đất nước hình chữ S.",
+    "Tips": "V/A/M/T/N/I/Ệ/S",
+    "Answer": "VIỆTNAM"
+  },
+  {
+    "Q": "Đất nước mặt trời mọc, nổi tiếng với hoa anh đào.",
+    "Tips": "T/N/B/Ả/H/Ậ/N/O",
+    "Answer": "NHẬTBẢN"
+  },
+  {
+    "Q": "Quốc gia láng giềng phía Bắc Việt Nam, có Vạn Lý Trường Thành.",
+    "Tips": "T/Ố/Q/U/C/N/U/R/G/Y",
+    "Answer": "TRUNGQUỐC"
+  },
+  {
+    "Q": "Tên gọi khác của Hoa Kỳ.",
+    "Tips": "C/N/M/Ư/Ớ/Ỹ/E",
+    "Answer": "NƯỚCMỸ"
+  },
+  {
+    "Q": "Nước rơi từ trên trời xuống.",
+    "Tips": "A/Ư/M/O",
+    "Answer": "MƯA"
+  },
+  {
+    "Q": "Ánh sáng và nhiệt từ mặt trời.",
+    "Tips": "N/G/Ắ/N/O",
+    "Answer": "NẮNG"
+  },
+  {
+    "Q": "Không khí chuyển động tạo thành.",
+    "Tips": "O/G/I/Á",
+    "Answer": "GIÓ"
+  },
+  {
+    "Q": "Dòng nước tự nhiên, chảy ra biển.",
+    "Tips": "G/S/N/Ô/A",
+    "Answer": "SÔNG"
+  },
+  {
+    "Q": "Địa hình nhô cao, ngược với 'biển'.",
+    "Tips": "Ú/I/N/A",
+    "Answer": "NÚI"
+  },
+  {
+    "Q": "Vùng nước mặn rộng lớn bao quanh lục địa.",
+    "Tips": "N/B/Ể/I/O",
+    "Answer": "BIỂN"
+  },
+  {
+    "Q": "Không gian phía trên mặt đất, màu xanh.",
+    "Tips": "B/Ờ/I/Ầ/R/U/T/Y",
+    "Answer": "BẦUTRỜI"
+  },
+  {
+    "Q": "Vệ tinh tự nhiên của Trái Đất, sáng vào ban đêm.",
+    "Tips": "T/R/Ặ/N/G/M/Ă/T/A",
+    "Answer": "MẶTTRĂNG"
+  },
+  {
+    "Q": "Ngôi sao ở trung tâm hệ mặt trời, cung cấp ánh sáng.",
+    "Tips": "T/T/R/Ờ/M/I/Ặ/O/E",
+    "Answer": "MẶTTRỜI"
+  },
+  {
+    "Q": "Những đốm sáng lấp lánh trên trời đêm.",
+    "Tips": "N/S/A/G/O/I/O/A",
+    "Answer": "NGÔISAO"
+  },
+  {
+    "Q": "Thứ luôn trôi đi, không thể lấy lại (giờ, phút, giây).",
+    "Tips": "I/T/Ờ/N/G/H/A/I/O",
+    "Answer": "THỜIGIAN"
+  },
+  {
+    "Q": "Cảm xúc gắn bó sâu sắc giữa con người.",
+    "Tips": "Ê/H/Ì/N/Y/T/U/V",
+    "Answer": "TÌNHYÊU"
+  },
+  {
+    "Q": "Trạng thái không có chiến tranh.",
+    "Tips": "H/B/A/N/H/Ò/Ì/O",
+    "Answer": "HÒABÌNH"
   }
 ]

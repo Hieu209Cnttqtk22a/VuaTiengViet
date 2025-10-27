@@ -206,7 +206,7 @@
       "Khúc khuỷu",
       "Khúc khủy",
       "Khúc khỉu",
-      "Khúc khủy"
+      "Khúc khuỷ"
     ],
     "AnswerIndex": 0
   },
@@ -340,7 +340,7 @@
   {
     "Q": "Hoàn thành câu: 'Tiền nào của ___.'",
     "Options": ["nấy", "đó", "kia", "ấy"],
-    "AnswerIndex": 3
+    "AnswerIndex": 0
   },
   {
     "Q": "Điền vào chỗ trống: 'Trèo cao ngã ___.'",
