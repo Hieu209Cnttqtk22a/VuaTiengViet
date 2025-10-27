@@ -29,9 +29,12 @@ Class: `VuaTiengViet/Services/SqliteMigration.cs`.
 Chức năng chính:
 - Đảm bảo tồn tại file DB và thư mục chứa.
 - Mở kết nối SQLite: `new SqliteConnection($"Data Source={db}")`.
-- Tạo bảng nếu chưa có:
+- Tạo bảng nếu chưa có bằng cách thực thi câu lệnh SQL qua `SqliteCommand`.
+- Phương thức: sử dụng ADO.NET với `cmd.CommandText` và `cmd.ExecuteNonQuery()` để thực thi SQL trực tiếp (không dùng ORM như Entity Framework).
 
-Bảng người dùng (đăng nhập):
+### Bảng 1: AuthUser (Người dùng và xác thực)
+Lưu thông tin đăng nhập, phân quyền admin.
+
 ```sql
 CREATE TABLE IF NOT EXISTS AuthUser (
     Id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -41,9 +44,25 @@ CREATE TABLE IF NOT EXISTS AuthUser (
     IsAdmin INTEGER NOT NULL
 );
 ```
-Định nghĩa trong mã: file `VuaTiengViet/Services/SqliteMigration.cs`, phương thức `EnsureDatabase()` (thiết lập lệnh `cmd.CommandText` và `ExecuteNonQuery()`).
 
-Bảng dữ liệu người chơi (điểm, tiến trình):
+**Cấu trúc các cột:**
+
+| Cột | Kiểu dữ liệu | Ràng buộc | Mô tả |
+|-----|-------------|-----------|-------|
+| `Id` | INTEGER | PRIMARY KEY AUTOINCREMENT | ID tự động tăng, khóa chính |
+| `Username` | TEXT | NOT NULL | Tên người dùng (hiển thị) |
+| `Email` | TEXT | NOT NULL | Email đăng nhập (unique logic) |
+| `Password` | TEXT | NOT NULL | Mật khẩu (plaintext - cần hash) |
+| `IsAdmin` | INTEGER | NOT NULL | Quyền admin: 1=admin, 0=user thường |
+
+**Ghi chú:**
+- Email dùng làm định danh chính để liên kết với `PlayerData`.
+- Mật khẩu hiện lưu plaintext, khuyến nghị hash trong tương lai.
+- `IsAdmin`: SQLite không có BOOLEAN, dùng INTEGER (1/0).
+
+### Bảng 2: PlayerData (Dữ liệu người chơi)
+Lưu điểm số, tiến trình, coins, và thời gian tạo/cập nhật.
+
 ```sql
 CREATE TABLE IF NOT EXISTS PlayerData (
     Id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -58,7 +77,41 @@ CREATE TABLE IF NOT EXISTS PlayerData (
     UpdatedUtc TEXT
 );
 ```
-Định nghĩa trong mã: file `VuaTiengViet/Services/SqliteMigration.cs`, phương thức `EnsureDatabase()` (thiết lập lệnh `cmd.CommandText` và `ExecuteNonQuery()`).
+
+**Cấu trúc các cột:**
+
+| Cột | Kiểu dữ liệu | Ràng buộc | Mô tả |
+|-----|-------------|-----------|-------|
+| `Id` | INTEGER | PRIMARY KEY AUTOINCREMENT | ID tự động tăng, khóa chính |
+| `Email` | TEXT | NOT NULL | Email người chơi (liên kết với AuthUser) |
+| `Username` | TEXT | nullable | Tên hiển thị (đồng bộ từ AuthUser) |
+| `Coins` | INTEGER | nullable | Số coins/tiền ảo trong game |
+| `HighestScore` | INTEGER | nullable | Điểm cao nhất tổng (deprecated, dùng theo độ khó) |
+| `HighestScoreEasy` | INTEGER | DEFAULT 0 | Điểm cao nhất ở độ khó Dễ |
+| `HighestScoreNormal` | INTEGER | DEFAULT 0 | Điểm cao nhất ở độ khó Trung Bình |
+| `HighestScoreHard` | INTEGER | DEFAULT 0 | Điểm cao nhất ở độ khó Khó |
+| `CreatedUtc` | TEXT | nullable | Thời gian tạo (ISO 8601 UTC) |
+| `UpdatedUtc` | TEXT | nullable | Thời gian cập nhật lần cuối (ISO 8601 UTC) |
+
+**Ghi chú:**
+- `Email` là khóa logic liên kết với `AuthUser.Email`.
+- Các cột `HighestScore*` được thêm sau bằng `ALTER TABLE` trong migration.
+- Thời gian lưu dạng TEXT theo chuẩn ISO 8601 (ví dụ: `2025-10-27T10:30:00Z`).
+
+### Cách tạo bảng trong code
+Định nghĩa trong: `VuaTiengViet/Services/SqliteMigration.cs`, phương thức `EnsureDatabase()`.
+
+**Pattern sử dụng:**
+```csharp
+using var cmd = conn.CreateCommand();
+cmd.CommandText = "CREATE TABLE IF NOT EXISTS ...";
+cmd.ExecuteNonQuery();
+```
+
+**Lý do dùng SQL trực tiếp thay vì ORM:**
+- Project sử dụng `Microsoft.Data.Sqlite` (ADO.NET provider thuần), không dùng Entity Framework Core.
+- SQL trực tiếp cho phép kiểm soát chính xác schema và migration.
+- Phù hợp với app nhỏ, schema đơn giản, không cần dependency nặng.
 
 - Bổ sung cột mới cho DB cũ (nếu thiếu) bằng `ALTER TABLE ... ADD COLUMN` trong các khối `try/catch`:
   - `HighestScoreEasy`, `HighestScoreNormal`, `HighestScoreHard`.
