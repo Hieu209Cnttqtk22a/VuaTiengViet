@@ -491,7 +491,8 @@ namespace VuaTiengViet.VongViews
             }
             else
             {
-                ShowPopup("Chưa đúng, thử lại!", Colors.IndianRed, after: () => { }, iconOverride: "fail");
+                // Auto-advance on wrong answer per new requirement
+                ShowPopup("Chưa đúng!", Colors.IndianRed, after: () => _vm.NextQuestion(), iconOverride: "fail");
             }
         }
 

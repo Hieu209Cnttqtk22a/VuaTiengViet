@@ -499,7 +499,7 @@ namespace VuaTiengViet.ViewModels
             _lastGain = 0;
             if (!TryGetOrderedSelection(out var ordered))
             {
-                ResumeTimer();
+                // Keep timer paused; caller may decide to advance or resume
                 return false;
             }
 
@@ -520,7 +520,7 @@ namespace VuaTiengViet.ViewModels
             }
             else
             {
-                ResumeTimer();
+                // Wrong answer: do not resume timer here; view will auto-advance after showing feedback
             }
             return ok;
         }

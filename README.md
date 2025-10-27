@@ -32,16 +32,54 @@ Chung: 3 mức độ khó (Dễ/Trung Bình/Khó) với hệ số điểm 1.0/1.
 - Hồ sơ cá nhân (điểm cao, thứ hạng) và Bảng xếp hạng theo độ khó.
 
 ### 🛠️ Quản trị (Admin)
-- Màn quản trị nội dung (câu hỏi) và tài khoản; seed admin mặc định khi DB mới (email `admin@gmail.com`, mật khẩu `admin123` — hãy đổi ngay sau lần đầu đăng nhập).
+- Màn quản trị nội dung: Quản lý câu hỏi cho **3 vòng chơi** (Vòng 1 & 2 trong tab riêng, Vòng 3 trong tab riêng).
+  - **Tab Vòng 1 & 2**: CRUD câu hỏi trắc nghiệm và xếp chữ (thêm/xóa/sửa câu hỏi, lưu về JSON).
+  - **Tab Vòng 3**: CRUD danh sách đáp án cho vòng tìm từ (format JSON đơn giản: `{ "chars": "...", "questions": [{"Answers": "..."}, ...] }`).
+- Màn quản trị tài khoản: Quản lý người dùng, phân quyền admin, chỉnh sửa điểm/coins.
+- Seed admin mặc định khi DB mới (email `admin@gmail.com`, mật khẩu `admin123` — **hãy đổi ngay sau lần đầu đăng nhập**).
 
 ## 🏗️ Công nghệ & gói NuGet
 
 - .NET 8 (Windows), WPF, MVVM (RelayCommand tự viết; CommunityToolkit.Mvvm đã tham chiếu sẵn).
 - UI: Material Design in XAML; Converters/Assistants tuỳ chỉnh trong `Utils/`.
-- Dữ liệu: SQLite (Microsoft.Data.Sqlite), JSON (System.Text.Json); PathHelpers định vị `Data/` thông minh.
+- Dữ liệu: 
+  - **SQLite** (Microsoft.Data.Sqlite) - Database chính lưu AuthUser, PlayerData
+  - **JSON** (System.Text.Json) - Lưu câu hỏi game và cài đặt người dùng
+  - PathHelpers định vị `Data/` thông minh
 - Cấu hình: Microsoft.Extensions.Configuration (nạp `appsettings.json`).
 - Email: System.Net.Mail + cấu hình SMTP từ `appsettings.json`.
 - Âm thanh/Dữ liệu: NAudio, CsvHelper (sẵn sàng dùng cho hiệu ứng âm thanh, import/export câu hỏi).
+
+### Database Schema (SQLite)
+
+**Bảng AuthUser** - Xác thực và phân quyền:
+```sql
+CREATE TABLE AuthUser (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    Username TEXT NOT NULL,
+    Email TEXT NOT NULL,
+    Password TEXT NOT NULL,
+    IsAdmin INTEGER NOT NULL
+);
+```
+
+**Bảng PlayerData** - Dữ liệu người chơi:
+```sql
+CREATE TABLE PlayerData (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    Email TEXT NOT NULL,
+    Username TEXT,
+    Coins INTEGER,
+    HighestScore INTEGER,
+    HighestScoreEasy INTEGER DEFAULT 0,
+    HighestScoreNormal INTEGER DEFAULT 0,
+    HighestScoreHard INTEGER DEFAULT 0,
+    CreatedUtc TEXT,
+    UpdatedUtc TEXT
+);
+```
+
+Chi tiết: xem `DOC_DATABASE.md` để biết cấu trúc đầy đủ, migration, và cách sử dụng AuthStore/PlayerDataStore.
 
 Trích từ csproj:
 ```xml
@@ -65,10 +103,12 @@ VuaTiengViet/
 ├── 📂 Admin/                           # Quản trị hệ thống
 │   ├── AdminPanelWindow.xaml           # Cửa sổ chính admin panel
 │   ├── AdminPanelWindow.xaml.cs        # Logic: điều hướng, quản lý menu quản trị
-│   ├── ManageQuestions.xaml            # Giao diện CRUD câu hỏi theo vòng/độ khó
-│   ├── ManageQuestions.xaml.cs         # Logic: tải/thêm/xoá/sửa câu hỏi JSON
+│   ├── ManageQuestions.xaml            # Giao diện CRUD câu hỏi (2 tab: Vòng 1&2, Vòng 3)
+│   ├── ManageQuestions.xaml.cs         # Logic: tải/thêm/xoá/sửa câu hỏi JSON theo vòng
+│   │                                   # - Tab 1: Vòng 1 & 2 (trắc nghiệm, xếp chữ)
+│   │                                   # - Tab 2: Vòng 3 (danh sách đáp án tìm từ)
 │   ├── ManageUser.xaml                 # Giao diện CRUD tài khoản, phân quyền admin
-│   └── ManageUser.xaml.cs              # Logic: quản lý người dùng từ DB
+│   └── ManageUser.xaml.cs              # Logic: quản lý người dùng từ DB (AuthUser, PlayerData)
 │
 ├── 📂 Assets/                          # Tài nguyên ứng dụng
 │   ├── logo.png                        # Logo ứng dụng (tham chiếu trong XAML)
@@ -100,6 +140,9 @@ VuaTiengViet/
 │   ├── AuthStore.cs                    # CRUD người dùng (SQLite): login, register, kiểm tra trùng, đổi mật khẩu
 │   ├── PlayerDataStore.cs              # CRUD dữ liệu người chơi: tạo/cập nhật hồ sơ, upsert điểm/coins
 │   ├── SqliteMigration.cs              # Khởi tạo DB, migrate JSON→SQLite, seed admin, đảm bảo schema
+│   │                                   # - EnsureDatabase(): Tạo bảng AuthUser, PlayerData nếu chưa có
+│   │                                   # - MigrateFromJson(): Chuyển dữ liệu JSON cũ sang SQLite
+│   │                                   # - NormalizeAdminAccount(): Đảm bảo có ít nhất 1 admin
 │   ├── PathHelpers.cs                  # Định vị thư mục Data (thông minh: tìm upward từ csproj/exe)
 │   ├── UserPrefsStore.cs               # Lưu/tải cài đặt người dùng từ playerprefs.json
 │   ├── DebugLog.cs                     # Ghi log vào app.log (thread-safe, try/catch để không crash)
@@ -237,16 +280,42 @@ VuaTiengViet/
 - Data/: Dữ liệu (DB, JSON, log).
 - Assets/: Logo và tài nguyên UI.
 
-## � Cài đặt & chạy
+## 🚀 Cài đặt & chạy
 
 ### Yêu cầu
-- Windows 10/11, .NET 8 Runtime, Visual Studio 2022 (dev) hoặc dùng batch.
+- Windows 10/11
+- .NET 8 Runtime
+- Visual Studio 2022 (cho development) hoặc sử dụng script build
 
-### Chạy bằng Visual Studio
-- Mở `VuaTiengViet.sln` và nhấn F5.
+### Phương pháp 1: Chạy bằng Visual Studio
+1. Mở `VuaTiengViet.sln` trong Visual Studio 2022
+2. Nhấn F5 để build và chạy
 
-### Chạy nhanh bằng batch (tuỳ chọn)
-- Dùng `BuildAndRun.bat` (nếu có) để build/run nhanh trong môi trường Windows.
+### Phương pháp 2: Chạy nhanh bằng BuildAndRun.bat
+Script tự động build và chạy project (Windows PowerShell):
+
+```batch
+# Chạy từ thư mục gốc project
+.\BuildAndRun.bat
+```
+
+**Chức năng của BuildAndRun.bat:**
+1. **[0/4]** - Tự động đóng tất cả instance VuaTiengViet.exe đang chạy (tránh conflict khi build)
+2. **[1/4]** - Clean build cũ (`dotnet clean`)
+3. **[2/4]** - Build project với configuration Release (`dotnet build`)
+4. **[3/4]** - Chạy ứng dụng từ `bin/Release/net8.0-windows/VuaTiengViet.exe`
+
+### Build thủ công
+```powershell
+# Clean project
+dotnet clean VuaTiengViet.sln --configuration Release
+
+# Build project
+dotnet build VuaTiengViet.sln --configuration Release
+
+# Run
+.\VuaTiengViet\bin\Release\net8.0-windows\VuaTiengViet.exe
+```
 
 ## ⚙️ Cấu hình SMTP (để dùng OTP/khôi phục)
 
@@ -277,9 +346,26 @@ Lưu ý Gmail cần App Password 16 ký tự và FromEmail = Username.
 
 ## 💾 Dữ liệu & di trú
 
-- Dữ liệu nằm trong `Data/`: `player.db`, `playerprefs.json`, `app.log`, và các tệp câu hỏi `vong1_questions_*.json`, `vong2_question_*.json`, `vong3_question_*.json`.
-- Lần đầu chạy, nếu phát hiện `playerauth.json/playerdata.json` cũ và chưa có `player.db`, ứng dụng sẽ migrate sang SQLite tự động.
-- Mặc định tạo admin khi DB mới: `admin@gmail.com`/`admin123` (hãy đổi ngay).
+### Cấu trúc dữ liệu
+- **Database SQLite**: `Data/player.db` - Lưu tài khoản và tiến trình người chơi
+  - Bảng `AuthUser`: Username, Email, Password (plaintext - khuyến nghị hash), IsAdmin
+  - Bảng `PlayerData`: Email, Username, Coins, điểm cao theo độ khó, thời gian tạo/cập nhật
+- **Cài đặt người dùng**: `Data/playerprefs.json` - Email nhớ, độ khó đã chọn
+- **Câu hỏi game**: 
+  - Vòng 1: `vong1_questions_easy/normal/hard.json`
+  - Vòng 2: `vong2_question_easy/normal/hard.json`
+  - Vòng 3: `vong3_question_easy/normal/hard.json`
+- **Log ứng dụng**: `Data/app.log`
+
+### Migration tự động
+- Lần đầu chạy, nếu phát hiện `playerauth.json`/`playerdata.json` cũ và chưa có `player.db`, ứng dụng sẽ **tự động migrate sang SQLite**.
+- Seed admin mặc định khi DB mới: `admin@gmail.com` / `admin123` (**hãy đổi mật khẩu ngay sau lần đầu đăng nhập**).
+
+### Backup & Restore
+- **Backup**: Sao chép toàn bộ thư mục `Data/`
+- **Restore**: Dán thư mục `Data/` vào vị trí tương ứng
+
+Chi tiết về database schema, migration, và CRUD operations: xem `DOC_DATABASE.md`
 
 ## 🔒 Bảo mật & quyền riêng tư
 
@@ -290,17 +376,60 @@ Lưu ý Gmail cần App Password 16 ký tự và FromEmail = Username.
 
 ## 🧰 Khắc phục sự cố (FAQ)
 
-- Không gửi được email OTP: kiểm tra `appsettings.json`, dùng App Password 16 ký tự cho Gmail, mạng không chặn SMTP, và FromEmail=Username.
-- Không thấy dữ liệu câu hỏi: kiểm tra thư mục `Data/` có các tệp `vong*_*.json`; PathHelpers sẽ tự tìm/khởi tạo `Data/` gần `.csproj`/`.exe`.
-- Không hiện leaderboard: đảm bảo `player.db` tồn tại và có PlayerData (không hiển thị tài khoản admin).
+### Email & OTP
+- **Không gửi được email OTP**: 
+  - Kiểm tra `appsettings.json` có đúng cú pháp
+  - Dùng App Password 16 ký tự cho Gmail (không dùng mật khẩu thường)
+  - Đảm bảo `FromEmail` = `Username` trong config SMTP
+  - Kiểm tra mạng không chặn port 587 (SMTP)
+  
+### Dữ liệu
+- **Không thấy câu hỏi**: 
+  - Kiểm tra thư mục `Data/` có các file `vong*_*.json`
+  - PathHelpers tự động tìm/tạo `Data/` gần `.csproj` hoặc `.exe`
+- **Không hiện leaderboard**: 
+  - Đảm bảo `player.db` tồn tại và có dữ liệu trong bảng `PlayerData`
+  - Tài khoản admin không hiển thị trong leaderboard (by design)
+- **Mất dữ liệu sau update**: 
+  - Backup thư mục `Data/` trước khi update
+  - Kiểm tra migration đã chạy thành công (xem `app.log`)
 
-## 👨‍💻 Tác giả
+### Build & Run
+- **BuildAndRun.bat báo lỗi**: 
+  - Đảm bảo đã cài .NET 8 SDK (`dotnet --version`)
+  - Chạy PowerShell với quyền user bình thường (không cần admin)
+  - Nếu process không đóng được, tắt thủ công VuaTiengViet.exe trong Task Manager
+- **Lỗi "File đang được sử dụng" khi build**: 
+  - BuildAndRun.bat tự động đóng các instance đang chạy
+  - Hoặc tắt thủ công tất cả VuaTiengViet.exe trước khi build
 
-- Nguyễn Minh Hiếu 20/9 — Developer & UI Designer  
-- Tạ Việt Quang Khải — Developer & UI Designer
+### Windows Defender
+- **Ứng dụng bị chặn**: Thêm exclusion cho thư mục build
+  - Windows Security → Virus & threat protection → Manage settings
+  - Exclusions → Add an exclusion → Folder
+  - Chọn `bin/Debug/net8.0-windows` hoặc `bin/Release/net8.0-windows`
+
+## � Tài liệu bổ sung
+
+- **`DOC_DATABASE.md`**: Cấu trúc database chi tiết, schema SQL, migration, CRUD operations
+- **`DOC_API_REFERENCE.md`**: API reference cho các services và ViewModels
+- **`DOC_ALGORITHMS_EXPLAINED.md`**: Giải thích thuật toán game logic
+- **`DOC_CONG_NGHE_VA_CHUC_NANG.md`**: Tài liệu tiếng Việt về công nghệ và chức năng
+- **`FUTURE_DEVELOPMENT_ROADMAP.md`**: Kế hoạch phát triển tương lai
+
+## �👨‍💻 Tác giả
+
+- **Nguyễn Minh Hiếu 20/9** — Developer & UI Designer  
+- **Tạ Việt Quang Khải** — Developer & UI Designer
+
+## 📝 License
+
+Dự án giáo dục, không thu thập dữ liệu cá nhân, chạy hoàn toàn offline (trừ tính năng email OTP/khôi phục).
 
 ---
 
 <div align="center">
    <b>🌟 Nếu project hữu ích, hãy cho chúng tôi một star! 🌟</b>
+   <br><br>
+   <sub>Phát triển với ❤️ bằng .NET 8 + WPF</sub>
 </div>
