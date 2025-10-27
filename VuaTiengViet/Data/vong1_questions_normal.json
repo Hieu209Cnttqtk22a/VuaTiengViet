@@ -1,759 +1,937 @@
 [
-  // --- Dạng 1: Viết đúng chính tả (25 câu) ---
   {
-    "Q": "Từ nào sau đây viết ĐÚNG chính tả?",
+    "Q": "\u0110\u00E2u l\u00E0 c\u00E1ch vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Sáng lạng",
-      "Xán lạn",
-      "Sán lạn",
-      "Xáng lạng"
-    ],
-    "AnswerIndex": 1
+      "Gi\u1EA3 thuy\u1EBFt",
+      "Gi\u1EA3 thi\u1EBFt",
+      "D\u1EA3 thuy\u1EBFt",
+      "D\u1EA3 thi\u1EBFt"
+    ]
   },
   {
-    "Q": "Đâu là cách viết đúng?",
+    "Q": "T\u1EEB n\u00E0o vi\u1EBFt SAI ch\u00EDnh t\u1EA3?",
     "Options": [
-      "Giả thuyết",
-      "Giả thiết",
-      "Dả thuyết",
-      "Dả thiết"
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Từ nào viết SAI chính tả?",
-    "Options": [
-      "Bác sĩ",
-      "Y sĩ",
-      "Nha sĩ",
-      "Bác sỹ"
+      "B\u00E1c s\u0129",
+      "Y s\u0129",
+      "Nha s\u0129",
+      "B\u00E1c s\u1EF9"
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Chọn từ viết đúng:",
+    "Q": "Ch\u1ECDn t\u1EEB vi\u1EBFt \u0111\u00FAng:",
     "Options": [
-      "Sửa xe",
-      "Chữa xe",
-      "Sữa xe",
-      "Chửa xe"
-    ],
-    "AnswerIndex": 0
+      "S\u1EEDa xe",
+      "Ch\u1EEFa xe",
+      "S\u1EEFa xe",
+      "Ch\u1EEDa xe"
+    ]
   },
   {
-    "Q": "Từ nào sau đây viết đúng?",
+    "Q": "T\u1EEB n\u00E0o sau \u0111\u00E2y vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Lãn công",
-      "Lãng công",
-      "Nãn công",
-      "Nãng công"
-    ],
-    "AnswerIndex": 0
+      "L\u00E3n c\u00F4ng",
+      "L\u00E3ng c\u00F4ng",
+      "N\u00E3n c\u00F4ng",
+      "N\u00E3ng c\u00F4ng"
+    ]
   },
   {
-    "Q": "Đâu là từ viết đúng để chỉ sự 'bàn bạc'?",
+    "Q": "\u0110\u00E2u l\u00E0 t\u1EEB vi\u1EBFt \u0111\u00FAng \u0111\u1EC3 ch\u1EC9 s\u1EF1 \u0027b\u00E0n b\u1EA1c\u0027?",
     "Options": [
-      "Bàng bạc",
-      "Bàn bạc",
-      "Bàn bạt",
-      "Bàng bạt"
+      "B\u00E0ng b\u1EA1c",
+      "B\u00E0n b\u1EA1c",
+      "B\u00E0n b\u1EA1t",
+      "B\u00E0ng b\u1EA1t"
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Từ nào viết đúng?",
+    "Q": "T\u1EEB n\u00E0o vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Lắp ráp",
-      "Nắp ráp",
-      "Lắp dáp",
-      "Nắp dáp"
-    ],
-    "AnswerIndex": 0
+      "L\u1EAFp r\u00E1p",
+      "N\u1EAFp r\u00E1p",
+      "L\u1EAFp d\u00E1p",
+      "N\u1EAFp d\u00E1p"
+    ]
   },
   {
-    "Q": "Chọn từ đúng trong các từ sau:",
+    "Q": "Ch\u1ECDn t\u1EEB \u0111\u00FAng trong c\u00E1c t\u1EEB sau:",
     "Options": [
-      "Nóng nảy",
-      "Nóng nải",
-      "Lóng nảy",
-      "Lóng nải"
-    ],
-    "AnswerIndex": 0
+      "N\u00F3ng n\u1EA3y",
+      "N\u00F3ng n\u1EA3i",
+      "L\u00F3ng n\u1EA3y",
+      "L\u00F3ng n\u1EA3i"
+    ]
   },
   {
-    "Q": "Từ nào sau đây viết SAI chính tả?",
+    "Q": "T\u1EEB n\u00E0o sau \u0111\u00E2y vi\u1EBFt SAI ch\u00EDnh t\u1EA3?",
     "Options": [
-      "Dịu dàng",
-      "Rì rào",
+      "D\u1ECBu d\u00E0ng",
+      "R\u00EC r\u00E0o",
       "Rung rinh",
-      "Diệu hiền"
+      "Di\u1EC7u hi\u1EC1n"
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Đâu là cách viết đúng?",
+    "Q": "\u0110\u00E2u l\u00E0 c\u00E1ch vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Huyên náo",
-      "Huyên lào",
-      "Huyền náo",
-      "Huyền lào"
-    ],
-    "AnswerIndex": 0
+      "Huy\u00EAn n\u00E1o",
+      "Huy\u00EAn l\u00E0o",
+      "Huy\u1EC1n n\u00E1o",
+      "Huy\u1EC1n l\u00E0o"
+    ]
   },
   {
-    "Q": "Từ nào sau đây viết đúng?",
+    "Q": "T\u1EEB n\u00E0o sau \u0111\u00E2y vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Nề nếp",
-      "Lề nếp",
-      "Nề nép",
-      "Lề nép"
-    ],
-    "AnswerIndex": 0
+      "N\u1EC1 n\u1EBFp",
+      "L\u1EC1 n\u1EBFp",
+      "N\u1EC1 n\u00E9p",
+      "L\u1EC1 n\u00E9p"
+    ]
   },
   {
-    "Q": "Chọn từ viết đúng:",
+    "Q": "Ch\u1ECDn t\u1EEB vi\u1EBFt \u0111\u00FAng:",
     "Options": [
-      "Rành mạch",
-      "Dành mạch",
-      "Giành mạch",
-      "Ràng mạch"
-    ],
-    "AnswerIndex": 0
+      "R\u00E0nh m\u1EA1ch",
+      "D\u00E0nh m\u1EA1ch",
+      "Gi\u00E0nh m\u1EA1ch",
+      "R\u00E0ng m\u1EA1ch"
+    ]
   },
   {
-    "Q": "Từ nào viết đúng?",
+    "Q": "T\u1EEB n\u00E0o vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Rổ rá",
-      "Dổ rá",
-      "Rổ giá",
-      "Dổ giá"
-    ],
-    "AnswerIndex": 0
+      "R\u1ED5 r\u00E1",
+      "D\u1ED5 r\u00E1",
+      "R\u1ED5 gi\u00E1",
+      "D\u1ED5 gi\u00E1"
+    ]
   },
   {
-    "Q": "Đâu là từ viết đúng?",
+    "Q": "\u0110\u00E2u l\u00E0 t\u1EEB vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Rườm rà",
-      "Dườm dà",
-      "Rườm dà",
-      "Dườm rà"
-    ],
-    "AnswerIndex": 0
+      "R\u01B0\u1EDDm r\u00E0",
+      "D\u01B0\u1EDDm d\u00E0",
+      "R\u01B0\u1EDDm d\u00E0",
+      "D\u01B0\u1EDDm r\u00E0"
+    ]
   },
   {
-    "Q": "Từ nào sau đây viết SAI?",
+    "Q": "T\u1EEB n\u00E0o sau \u0111\u00E2y vi\u1EBFt SAI?",
     "Options": [
-      "Lưu luyến",
-      "Luyến tiếc",
-      "Quyến luyến",
-      "Lưu liến"
+      "L\u01B0u luy\u1EBFn",
+      "Luy\u1EBFn ti\u1EBFc",
+      "Quy\u1EBFn luy\u1EBFn",
+      "L\u01B0u li\u1EBFn"
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Chọn từ viết đúng:",
+    "Q": "Ch\u1ECDn t\u1EEB vi\u1EBFt \u0111\u00FAng:",
     "Options": [
-      "Xuất sắc",
-      "Suất sắc",
-      "Xuất xắc",
-      "Suất xắc"
-    ],
-    "AnswerIndex": 0
+      "Xu\u1EA5t s\u1EAFc",
+      "Su\u1EA5t s\u1EAFc",
+      "Xu\u1EA5t x\u1EAFc",
+      "Su\u1EA5t x\u1EAFc"
+    ]
   },
   {
-    "Q": "Từ nào viết đúng?",
+    "Q": "T\u1EEB n\u00E0o vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Dành dụm",
-      "Giành dụm",
-      "Dành dóm",
-      "Giành dóm"
-    ],
-    "AnswerIndex": 0
+      "D\u00E0nh d\u1EE5m",
+      "Gi\u00E0nh d\u1EE5m",
+      "D\u00E0nh d\u00F3m",
+      "Gi\u00E0nh d\u00F3m"
+    ]
   },
   {
-    "Q": "Đâu là từ viết đúng?",
+    "Q": "\u0110\u00E2u l\u00E0 t\u1EEB vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Chỉn chu",
-      "Chỉnh chu",
-      "Chỉn tru",
-      "Chỉnh tru"
-    ],
-    "AnswerIndex": 0
+      "Ch\u1EC9n chu",
+      "Ch\u1EC9nh chu",
+      "Ch\u1EC9n tru",
+      "Ch\u1EC9nh tru"
+    ]
   },
   {
-    "Q": "Từ nào sau đây viết đúng?",
+    "Q": "T\u1EEB n\u00E0o sau \u0111\u00E2y vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Cổ xúy",
-      "Cổ súy",
-      "Cổ xứy",
-      "Cổ sý"
+      "C\u1ED5 x\u00FAy",
+      "C\u1ED5 s\u00FAy",
+      "C\u1ED5 x\u1EE9y",
+      "C\u1ED5 s\u00FD"
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Chọn từ viết đúng:",
+    "Q": "Ch\u1ECDn t\u1EEB vi\u1EBFt \u0111\u00FAng:",
     "Options": [
-      "Lãng mạn",
-      "Lãng mạng",
-      "Lảng mạn",
-      "Lảng mạng"
-    ],
-    "AnswerIndex": 0
+      "L\u00E3ng m\u1EA1n",
+      "L\u00E3ng m\u1EA1ng",
+      "L\u1EA3ng m\u1EA1n",
+      "L\u1EA3ng m\u1EA1ng"
+    ]
   },
   {
-    "Q": "Từ nào viết đúng?",
+    "Q": "T\u1EEB n\u00E0o vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Khúc khuỷu",
-      "Khúc khủy",
-      "Khúc khỉu",
-      "Khúc khuỷ"
-    ],
-    "AnswerIndex": 0
+      "Kh\u00FAc khu\u1EF7u",
+      "Kh\u00FAc kh\u1EE7y",
+      "Kh\u00FAc kh\u1EC9u",
+      "Kh\u00FAc khu\u1EF7"
+    ]
   },
   {
-    "Q": "Đâu là từ viết đúng?",
+    "Q": "\u0110\u00E2u l\u00E0 t\u1EEB vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Huyên thuyên",
-      "Huyên thiên",
-      "Huyên thiêng",
-      "Luyên thuyên"
-    ],
-    "AnswerIndex": 0
+      "Huy\u00EAn thuy\u00EAn",
+      "Huy\u00EAn thi\u00EAn",
+      "Huy\u00EAn thi\u00EAng",
+      "Luy\u00EAn thuy\u00EAn"
+    ]
   },
   {
-    "Q": "Từ nào sau đây viết đúng?",
+    "Q": "T\u1EEB n\u00E0o sau \u0111\u00E2y vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Vô hình trung",
-      "Vô hình chung",
-      "Vô hình chong",
-      "Vô hình trong"
-    ],
-    "AnswerIndex": 0
+      "V\u00F4 h\u00ECnh trung",
+      "V\u00F4 h\u00ECnh chung",
+      "V\u00F4 h\u00ECnh chong",
+      "V\u00F4 h\u00ECnh trong"
+    ]
   },
   {
-    "Q": "Chọn từ viết đúng:",
+    "Q": "Ch\u1ECDn t\u1EEB vi\u1EBFt \u0111\u00FAng:",
     "Options": [
-      "Dã ngoại",
-      "Giã ngoại",
-      "Dã ngọa",
-      "Giã ngọa"
-    ],
-    "AnswerIndex": 0
+      "D\u00E3 ngo\u1EA1i",
+      "Gi\u00E3 ngo\u1EA1i",
+      "D\u00E3 ng\u1ECDa",
+      "Gi\u00E3 ng\u1ECDa"
+    ]
   },
   {
-    "Q": "Từ nào viết đúng?",
+    "Q": "T\u1EEB n\u00E0o vi\u1EBFt \u0111\u00FAng?",
     "Options": [
-      "Rõ rệt",
-      "Rõ dệt",
-      "Rõ rết",
-      "Rõ dết"
-    ],
-    "AnswerIndex": 0
-  },
-
-  // --- Dạng 2: Điền từ còn thiếu (25 câu) ---
-  {
-    "Q": "Điền từ còn thiếu: 'Gieo gió gặt ___.'",
-    "Options": ["bão", "mưa", "lốc", "xoáy"],
-    "AnswerIndex": 0
+      "R\u00F5 r\u1EC7t",
+      "R\u00F5 d\u1EC7t",
+      "R\u00F5 r\u1EBFt",
+      "R\u00F5 d\u1EBFt"
+    ]
   },
   {
-    "Q": "Hoàn thành câu: 'Ăn cháo đá ___.'",
-    "Options": ["nồi", "bát", "thìa", "đũa"],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Điền vào chỗ trống: 'Cháy nhà ra mặt ___.'",
-    "Options": ["người", "hàng xóm", "chuột", "mèo"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Hoàn thành câu: 'Bút sa gà ___.'",
-    "Options": ["chạy", "bay", "chết", "sống"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Điền từ còn thiếu: 'Cái khó bó cái ___.'",
-    "Options": ["khôn", "dại", "chân", "tay"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Hoàn thành câu: 'Đứng núi này trông núi ___.'",
-    "Options": ["kia", "khác", "nọ", "cao"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Điền vào chỗ trống: 'Đời cha ăn mặn, đời con khát ___.'",
-    "Options": ["bia", "sữa", "nước", "canh"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Hoàn thành câu: 'Đầu voi đuôi ___.'",
-    "Options": ["mèo", "lợn", "hổ", "chuột"],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Điền từ còn thiếu: 'Đánh kẻ chạy đi, không ai đánh người chạy ___.'",
-    "Options": ["vào", "lại", "tới", "đến"],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Hoàn thành câu: 'Gừng càng già càng ___.'",
-    "Options": ["cay", "đắng", "ngọt", "chua"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Điền vào chỗ trống: 'Há miệng chờ ___.'",
-    "Options": ["cơm", "quà", "sung", "táo"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Hoàn thành câu: 'Khôn nhà dại ___.'",
-    "Options": ["ngõ", "đường", "sân", "chợ"],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Điền từ còn thiếu: 'Mạnh vì gạo, bạo vì ___.'",
-    "Options": ["tiền", "vàng", "đất", "súng"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Hoàn thành câu: 'Nước chảy đá ___.'",
-    "Options": ["trôi", "lở", "mòn", "vỡ"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Điền vào chỗ trống: 'Thẳng như ruột ___.'",
-    "Options": ["mèo", "lợn", "ngựa", "bò"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Hoàn thành câu: 'Thua keo này ta bày keo ___.'",
-    "Options": ["khác", "mới", "sau", "kia"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Điền từ còn thiếu: 'Thùng rỗng kêu ___.'",
-    "Options": ["vang", "to", "lớn", "nhỏ"],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Hoàn thành câu: 'Tiền nào của ___.'",
-    "Options": ["nấy", "đó", "kia", "ấy"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Điền vào chỗ trống: 'Trèo cao ngã ___.'",
-    "Options": ["nhẹ", "sấp", "ngửa", "đau"],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Hoàn thành câu: 'Vỏ quýt dày có móng tay ___.'",
-    "Options": ["dài", "cứng", "sắc", "nhọn"],
-    "AnswerIndex": 3
-  },
-  {
-    "Q": "Điền từ còn thiếu: 'Xanh vỏ đỏ ___.'",
-    "Options": ["ruột", "lòng", "tim", "gan"],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Hoàn thành câu: 'Yêu cho roi cho ___.'",
-    "Options": ["kẹo", "bánh", "vọt", "thịt"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Điền vào chỗ trống: 'An cư lạc ___.'",
-    "Options": ["thổ", "gia", "nghiệp", "tộc"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Hoàn thành câu: 'Buôn có bạn, bán có ___.'",
-    "Options": ["làng", "xã", "phường", "hội"],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Điền từ còn thiếu: 'Cá không ăn muối cá ___.'",
-    "Options": ["thối", "thiu", "hỏng", "ươn"],
-    "AnswerIndex": 3
-  },
-
-  // --- Dạng 3: Sửa lỗi sai trong câu ---
-  {
-    "Q": "Câu nào sau đây mắc lỗi thừa từ?",
+    "Q": "\u0110i\u1EC1n t\u1EEB c\u00F2n thi\u1EBFu: \u0027Gieo gi\u00F3 g\u1EB7t ___.\u0027",
     "Options": [
-      "Em là học sinh lớp 5.",
-      "Hai anh em cậu ấy đều học giỏi như nhau.",
-      "Bố em là một người nông dân.",
-      "Hoa hồng là loài hoa đẹp."
+      "b\u00E3o",
+      "m\u01B0a",
+      "l\u1ED1c",
+      "xo\u00E1y"
+    ]
+  },
+  {
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027\u0102n ch\u00E1o \u0111\u00E1 ___.\u0027",
+    "Options": [
+      "n\u1ED3i",
+      "b\u00E1t",
+      "th\u00ECa",
+      "\u0111\u0169a"
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Chọn câu đúng:",
+    "Q": "\u0110i\u1EC1n v\u00E0o ch\u1ED7 tr\u1ED1ng: \u0027Ch\u00E1y nh\u00E0 ra m\u1EB7t ___.\u0027",
     "Options": [
-      "Mẹ em đang nấu cơm nước trong bếp.",
-      "Mẹ em đang nấu cơm trong bếp.",
-      "Món ăn này ăn rất ngon.",
-      "Món ăn này rất ngon miệng."
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Câu nào diễn đạt trong sáng nhất?",
-    "Options": [
-      "Em bé có một đôi mắt rất đẹp.",
-      "Đôi mắt của em bé thật là đẹp.",
-      "Em bé có đôi mắt rất đẹp.",
-      "Đôi mắt của em bé quả là đẹp."
+      "ng\u01B0\u1EDDi",
+      "h\u00E0ng x\u00F3m",
+      "chu\u1ED9t",
+      "m\u00E8o"
     ],
     "AnswerIndex": 2
   },
   {
-    "Q": "Tìm câu không mắc lỗi:",
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027B\u00FAt sa g\u00E0 ___.\u0027",
     "Options": [
-      "Nhà trường tổ chức đi du lịch cho học sinh.",
-      "Nhà trường tổ chức chuyến đi du lịch cho học sinh.",
-      "Nhà trường tổ chức cuộc đi du lịch cho học sinh.",
-      "Học sinh được nhà trường tổ chức cho đi du lịch."
+      "ch\u1EA1y",
+      "bay",
+      "ch\u1EBFt",
+      "s\u1ED1ng"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "\u0110i\u1EC1n t\u1EEB c\u00F2n thi\u1EBFu: \u0027C\u00E1i kh\u00F3 b\u00F3 c\u00E1i ___.\u0027",
+    "Options": [
+      "kh\u00F4n",
+      "d\u1EA1i",
+      "ch\u00E2n",
+      "tay"
+    ]
+  },
+  {
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027\u0110\u1EE9ng n\u00FAi n\u00E0y tr\u00F4ng n\u00FAi ___.\u0027",
+    "Options": [
+      "kia",
+      "kh\u00E1c",
+      "n\u1ECD",
+      "cao"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "\u0110i\u1EC1n v\u00E0o ch\u1ED7 tr\u1ED1ng: \u0027\u0110\u1EDDi cha \u0103n m\u1EB7n, \u0111\u1EDDi con kh\u00E1t ___.\u0027",
+    "Options": [
+      "bia",
+      "s\u1EEFa",
+      "n\u01B0\u1EDBc",
+      "canh"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027\u0110\u1EA7u voi \u0111u\u00F4i ___.\u0027",
+    "Options": [
+      "m\u00E8o",
+      "l\u1EE3n",
+      "h\u1ED5",
+      "chu\u1ED9t"
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Câu nào sau đây đúng về ngữ pháp?",
+    "Q": "\u0110i\u1EC1n t\u1EEB c\u00F2n thi\u1EBFu: \u0027\u0110\u00E1nh k\u1EBB ch\u1EA1y \u0111i, kh\u00F4ng ai \u0111\u00E1nh ng\u01B0\u1EDDi ch\u1EA1y ___.\u0027",
     "Options": [
-      "Tôi rất thích nghe nhạc và đọc sách.",
-      "Sở thích của tôi là nghe nhạc và đọc sách.",
-      "Nghe nhạc và đọc sách là sở thích của tôi.",
-      "Tôi thích cả nghe nhạc và đọc sách."
+      "v\u00E0o",
+      "l\u1EA1i",
+      "t\u1EDBi",
+      "\u0111\u1EBFn"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 1
   },
   {
-    "Q": "Chọn câu không dùng từ thừa:",
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027G\u1EEBng c\u00E0ng gi\u00E0 c\u00E0ng ___.\u0027",
     "Options": [
-      "Bức tranh này thật là đẹp.",
-      "Bức tranh này đẹp tuyệt vời.",
-      "Bức tranh này đẹp thật.",
-      "Bức tranh này đẹp một cách lạ thường."
+      "cay",
+      "\u0111\u1EAFng",
+      "ng\u1ECDt",
+      "chua"
+    ]
+  },
+  {
+    "Q": "\u0110i\u1EC1n v\u00E0o ch\u1ED7 tr\u1ED1ng: \u0027H\u00E1 mi\u1EC7ng ch\u1EDD ___.\u0027",
+    "Options": [
+      "c\u01A1m",
+      "qu\u00E0",
+      "sung",
+      "t\u00E1o"
     ],
     "AnswerIndex": 2
   },
   {
-    "Q": "Câu nào diễn đạt tốt nhất?",
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027Kh\u00F4n nh\u00E0 d\u1EA1i ___.\u0027",
     "Options": [
-      "Phong cảnh nơi đây thật đẹp.",
-      "Phong cảnh nơi đây rất đẹp.",
-      "Phong cảnh ở đây thật đẹp.",
-      "Phong cảnh ở nơi đây đẹp quá."
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Tìm câu không mắc lỗi:",
-    "Options": [
-      "Gia đình em có bốn người.",
-      "Gia đình của em thì có bốn người.",
-      "Gia đình em gồm có tất cả bốn người.",
-      "Gia đình em là có bốn người."
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu nào sau đây đúng và tự nhiên nhất?",
-    "Options": [
-      "Em hứa sẽ cố gắng học tập.",
-      "Em xin hứa sẽ cố gắng học tập.",
-      "Em hứa sẽ cố gắng học tập thật tốt.",
-      "Em xin hứa danh dự sẽ cố gắng học tập."
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Chọn câu đúng:",
-    "Options": [
-      "Em rất thích ăn phở bò Hà Nội.",
-      "Em rất thích ăn món phở bò Hà Nội.",
-      "Em rất thích ăn phở bò của Hà Nội.",
-      "Phở bò Hà Nội là món em rất thích ăn."
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu nào diễn đạt trong sáng nhất?",
-    "Options": [
-      "Bầu trời hôm nay trong xanh.",
-      "Bầu trời hôm nay rất trong xanh.",
-      "Bầu trời hôm nay quả là trong xanh.",
-      "Bầu trời hôm nay trong xanh một cách lạ thường."
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Tìm câu không mắc lỗi:",
-    "Options": [
-      "Phong cảnh nơi đây thật hùng vĩ và đẹp đẽ.",
-      "Phong cảnh nơi đây thật hùng vĩ.",
-      "Phong cảnh nơi đây rất hùng vĩ.",
-      "Phong cảnh nơi đây hùng vĩ biết bao."
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Câu nào sau đây đúng nhất?",
-    "Options": [
-      "Em cảm thấy niềm vui.",
-      "Em cảm thấy rất vui.",
-      "Em cảm thấy vui sướng trong lòng.",
-      "Em có một niềm vui sướng."
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Chọn câu đúng:",
-    "Options": [
-      "Bạn Lan là một học sinh giỏi của lớp.",
-      "Bạn Lan là học sinh giỏi.",
-      "Bạn Lan là một trong những học sinh giỏi.",
-      "Bạn Lan, một học sinh giỏi."
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Câu nào diễn đạt tốt nhất trong văn bản hành chính?",
-    "Options": [
-      "Chú công an đang làm nhiệm vụ.",
-      "Chú công an đang thực thi nhiệm vụ.",
-      "Chú công an đang làm việc.",
-      "Chú công an đang đứng gác."
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Tìm câu không mắc lỗi:",
-    "Options": [
-      "Bà em hay kể chuyện cổ tích.",
-      "Bà của em hay kể những chuyện cổ tích.",
-      "Bà em hay kể cho chúng em nghe chuyện cổ tích.",
-      "Những câu chuyện cổ tích hay được bà em kể lại."
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu nào sau đây đúng ngữ pháp?",
-    "Options": [
-      "Chiếc áo mới này làm em thấy tự tin.",
-      "Với chiếc áo mới này, nó làm em thấy tự tin.",
-      "Em thấy tự tin vì chiếc áo mới này.",
-      "Chiếc áo mới này, em rất tự tin khi mặc."
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Chọn câu đúng:",
-    "Options": [
-      "Hình ảnh người nông dân cho thấy sự cần cù của họ.",
-      "Qua hình ảnh người nông dân, cho ta thấy sự cần cù.",
-      "Từ hình ảnh người nông dân, đã cho thấy sự cần cù.",
-      "Hình ảnh người nông dân đã cho thấy họ rất cần cù."
-    ],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu nào diễn đạt trong sáng nhất?",
-    "Options": [
-      "Tuy nhà nghèo nhưng Lan vẫn học giỏi.",
-      "Tuy nhà nghèo, Lan vẫn học giỏi.",
-      "Mặc dù nhà nghèo nhưng bạn Lan vẫn học giỏi.",
-      "Dù nhà có nghèo nhưng Lan vẫn học rất giỏi."
-    ],
-    "AnswerIndex": 1
-  },
-  {
-    "Q": "Tìm câu không mắc lỗi logic:",
-    "Options": [
-      "Anh ấy bị ốm nên do đó không đi học.",
-      "Bởi vì bị ốm nên anh ấy không đi học.",
-      "Vì bị ốm nên anh ấy không đi học.",
-      "Do bị ốm nên vì vậy anh ấy không đi học."
-    ],
-    "AnswerIndex": 2
-  },
-  {
-    "Q": "Câu nào sau đây đúng?",
-    "Options": [
-      "Chúng ta phải yêu thương và đùm bọc nhau.",
-      "Chúng ta phải yêu thương, đùm bọc lẫn nhau.",
-      "Chúng ta phải biết yêu thương, đùm bọc nhau.",
-      "Tình yêu thương, đùm bọc lẫn nhau là cần thiết."
+      "ng\u00F5",
+      "\u0111\u01B0\u1EDDng",
+      "s\u00E2n",
+      "ch\u1EE3"
     ],
     "AnswerIndex": 3
   },
   {
-    "Q": "Chọn câu đúng:",
+    "Q": "\u0110i\u1EC1n t\u1EEB c\u00F2n thi\u1EBFu: \u0027M\u1EA1nh v\u00EC g\u1EA1o, b\u1EA1o v\u00EC ___.\u0027",
     "Options": [
-      "Mẹ em mua một con gà trống về để nuôi.",
-      "Mẹ em mua về một con gà trống.",
-      "Mẹ em mua một con gà trống.",
-      "Mẹ em đã mua một con gà trống về."
+      "ti\u1EC1n",
+      "v\u00E0ng",
+      "\u0111\u1EA5t",
+      "s\u00FAng"
+    ]
+  },
+  {
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027N\u01B0\u1EDBc ch\u1EA3y \u0111\u00E1 ___.\u0027",
+    "Options": [
+      "tr\u00F4i",
+      "l\u1EDF",
+      "m\u00F2n",
+      "v\u1EE1"
     ],
     "AnswerIndex": 2
   },
   {
-    "Q": "Câu nào diễn đạt tốt nhất?",
+    "Q": "\u0110i\u1EC1n v\u00E0o ch\u1ED7 tr\u1ED1ng: \u0027Th\u1EB3ng nh\u01B0 ru\u1ED9t ___.\u0027",
     "Options": [
-      "Anh ấy là một người lính rất chi dũng cảm.",
-      "Anh ấy là một người lính rất dũng cảm.",
-      "Anh ấy là một người lính dũng cảm vô cùng.",
-      "Anh ấy là một người lính thật dũng cảm."
+      "m\u00E8o",
+      "l\u1EE3n",
+      "ng\u1EF1a",
+      "b\u00F2"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027Thua keo n\u00E0y ta b\u00E0y keo ___.\u0027",
+    "Options": [
+      "kh\u00E1c",
+      "m\u1EDBi",
+      "sau",
+      "kia"
+    ]
+  },
+  {
+    "Q": "\u0110i\u1EC1n t\u1EEB c\u00F2n thi\u1EBFu: \u0027Th\u00F9ng r\u1ED7ng k\u00EAu ___.\u0027",
+    "Options": [
+      "vang",
+      "to",
+      "l\u1EDBn",
+      "nh\u1ECF"
     ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Tìm câu không mắc lỗi:",
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027Ti\u1EC1n n\u00E0o c\u1EE7a ___.\u0027",
     "Options": [
-      "Giá cả các mặt hàng đang leo thang.",
-      "Các mặt hàng đang leo thang giá cả.",
-      "Giá cả đang leo thang các mặt hàng.",
-      "Sự leo thang giá cả của các mặt hàng."
-    ],
-    "AnswerIndex": 0
+      "n\u1EA5y",
+      "\u0111\u00F3",
+      "kia",
+      "\u1EA5y"
+    ]
   },
   {
-    "Q": "Câu nào sau đây đúng?",
+    "Q": "\u0110i\u1EC1n v\u00E0o ch\u1ED7 tr\u1ED1ng: \u0027Tr\u00E8o cao ng\u00E3 ___.\u0027",
     "Options": [
-      "Bố em là công nhân.",
-      "Bố của em là một người công nhân.",
-      "Đối với em, bố em là một người công nhân.",
-      "Bố em hiện đang là một công nhân."
+      "nh\u1EB9",
+      "s\u1EA5p",
+      "ng\u1EEDa",
+      "\u0111au"
     ],
-    "AnswerIndex": 0
+    "AnswerIndex": 3
   },
-
-  // --- Dạng 4: Đếm số danh từ, động từ, tính từ (25 câu) ---
   {
-    "Q": "Câu 'Cô giáo đang giảng bài.' có mấy DANH TỪ?",
-    "Options": ["1", "2", "3", "4"],
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027V\u1ECF qu\u00FDt d\u00E0y c\u00F3 m\u00F3ng tay ___.\u0027",
+    "Options": [
+      "d\u00E0i",
+      "c\u1EE9ng",
+      "s\u1EAFc",
+      "nh\u1ECDn"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "\u0110i\u1EC1n t\u1EEB c\u00F2n thi\u1EBFu: \u0027Xanh v\u1ECF \u0111\u1ECF ___.\u0027",
+    "Options": [
+      "ru\u1ED9t",
+      "l\u00F2ng",
+      "tim",
+      "gan"
+    ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Câu 'Bầu trời xanh thẳm.' có mấy TÍNH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027Y\u00EAu cho roi cho ___.\u0027",
+    "Options": [
+      "k\u1EB9o",
+      "b\u00E1nh",
+      "v\u1ECDt",
+      "th\u1ECBt"
+    ],
+    "AnswerIndex": 2
   },
   {
-    "Q": "Câu 'Dòng sông chảy xiết.' có mấy ĐỘNG TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
+    "Q": "\u0110i\u1EC1n v\u00E0o ch\u1ED7 tr\u1ED1ng: \u0027An c\u01B0 l\u1EA1c ___.\u0027",
+    "Options": [
+      "th\u1ED5",
+      "gia",
+      "nghi\u1EC7p",
+      "t\u1ED9c"
+    ],
+    "AnswerIndex": 2
   },
   {
-    "Q": "Câu 'Cánh đồng lúa chín vàng.' có mấy DANH TỪ?",
-    "Options": ["1", "2", "3", "4"],
+    "Q": "Ho\u00E0n th\u00E0nh c\u00E2u: \u0027Bu\u00F4n c\u00F3 b\u1EA1n, b\u00E1n c\u00F3 ___.\u0027",
+    "Options": [
+      "l\u00E0ng",
+      "x\u00E3",
+      "ph\u01B0\u1EDDng",
+      "h\u1ED9i"
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "\u0110i\u1EC1n t\u1EEB c\u00F2n thi\u1EBFu: \u0027C\u00E1 kh\u00F4ng \u0103n mu\u1ED1i c\u00E1 ___.\u0027",
+    "Options": [
+      "th\u1ED1i",
+      "thiu",
+      "h\u1ECFng",
+      "\u01B0\u01A1n"
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "C\u00E2u n\u00E0o sau \u0111\u00E2y m\u1EAFc l\u1ED7i th\u1EEBa t\u1EEB?",
+    "Options": [
+      "Em l\u00E0 h\u1ECDc sinh l\u1EDBp 5.",
+      "Hai anh em c\u1EADu \u1EA5y \u0111\u1EC1u h\u1ECDc gi\u1ECFi nh\u01B0 nhau.",
+      "B\u1ED1 em l\u00E0 m\u1ED9t ng\u01B0\u1EDDi n\u00F4ng d\u00E2n.",
+      "Hoa h\u1ED3ng l\u00E0 lo\u00E0i hoa \u0111\u1EB9p."
+    ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Câu 'Con đường làng quanh co.' có mấy TÍNH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Tiếng chim hót líu lo.' có mấy ĐỘNG TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Mặt trời mọc đỏ rực.' có mấy DANH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Làn gió mát rượi.' có mấy TÍNH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Đàn cò trắng bay lượn.' có mấy ĐỘNG TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Những ngôi sao lấp lánh.' có mấy DANH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Ánh trăng vàng dịu dàng.' có mấy TÍNH TỪ?",
-    "Options": ["1", "2", "3", "4"],
+    "Q": "Ch\u1ECDn c\u00E2u \u0111\u00FAng:",
+    "Options": [
+      "M\u1EB9 em \u0111ang n\u1EA5u c\u01A1m n\u01B0\u1EDBc trong b\u1EBFp.",
+      "M\u1EB9 em \u0111ang n\u1EA5u c\u01A1m trong b\u1EBFp.",
+      "M\u00F3n \u0103n n\u00E0y \u0103n r\u1EA5t ngon.",
+      "M\u00F3n \u0103n n\u00E0y r\u1EA5t ngon mi\u1EC7ng."
+    ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Câu 'Tiếng sóng vỗ rì rào.' có mấy ĐỘNG TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
+    "Q": "C\u00E2u n\u00E0o di\u1EC5n \u0111\u1EA1t trong s\u00E1ng nh\u1EA5t?",
+    "Options": [
+      "Em b\u00E9 c\u00F3 m\u1ED9t \u0111\u00F4i m\u1EAFt r\u1EA5t \u0111\u1EB9p.",
+      "\u0110\u00F4i m\u1EAFt c\u1EE7a em b\u00E9 th\u1EADt l\u00E0 \u0111\u1EB9p.",
+      "Em b\u00E9 c\u00F3 \u0111\u00F4i m\u1EAFt r\u1EA5t \u0111\u1EB9p.",
+      "\u0110\u00F4i m\u1EAFt c\u1EE7a em b\u00E9 qu\u1EA3 l\u00E0 \u0111\u1EB9p."
+    ],
+    "AnswerIndex": 2
   },
   {
-    "Q": "Câu 'Khu vườn xanh mướt.' có mấy DANH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
+    "Q": "T\u00ECm c\u00E2u kh\u00F4ng m\u1EAFc l\u1ED7i:",
+    "Options": [
+      "Nh\u00E0 tr\u01B0\u1EDDng t\u1ED5 ch\u1EE9c \u0111i du l\u1ECBch cho h\u1ECDc sinh.",
+      "Nh\u00E0 tr\u01B0\u1EDDng t\u1ED5 ch\u1EE9c chuy\u1EBFn \u0111i du l\u1ECBch cho h\u1ECDc sinh.",
+      "Nh\u00E0 tr\u01B0\u1EDDng t\u1ED5 ch\u1EE9c cu\u1ED9c \u0111i du l\u1ECBch cho h\u1ECDc sinh.",
+      "H\u1ECDc sinh \u0111\u01B0\u1EE3c nh\u00E0 tr\u01B0\u1EDDng t\u1ED5 ch\u1EE9c cho \u0111i du l\u1ECBch."
+    ],
+    "AnswerIndex": 3
   },
   {
-    "Q": "Câu 'Con thuyền lướt nhẹ.' có mấy TÍNH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
+    "Q": "C\u00E2u n\u00E0o sau \u0111\u00E2y \u0111\u00FAng v\u1EC1 ng\u1EEF ph\u00E1p?",
+    "Options": [
+      "T\u00F4i r\u1EA5t th\u00EDch nghe nh\u1EA1c v\u00E0 \u0111\u1ECDc s\u00E1ch.",
+      "S\u1EDF th\u00EDch c\u1EE7a t\u00F4i l\u00E0 nghe nh\u1EA1c v\u00E0 \u0111\u1ECDc s\u00E1ch.",
+      "Nghe nh\u1EA1c v\u00E0 \u0111\u1ECDc s\u00E1ch l\u00E0 s\u1EDF th\u00EDch c\u1EE7a t\u00F4i.",
+      "T\u00F4i th\u00EDch c\u1EA3 nghe nh\u1EA1c v\u00E0 \u0111\u1ECDc s\u00E1ch."
+    ]
   },
   {
-    "Q": "Câu 'Những giọt sương long lanh.' có mấy ĐỘNG TỪ?",
-    "Options": ["0", "1", "2", "3"],
-    "AnswerIndex": 0
+    "Q": "Ch\u1ECDn c\u00E2u kh\u00F4ng d\u00F9ng t\u1EEB th\u1EEBa:",
+    "Options": [
+      "B\u1EE9c tranh n\u00E0y th\u1EADt l\u00E0 \u0111\u1EB9p.",
+      "B\u1EE9c tranh n\u00E0y \u0111\u1EB9p tuy\u1EC7t v\u1EDDi.",
+      "B\u1EE9c tranh n\u00E0y \u0111\u1EB9p th\u1EADt.",
+      "B\u1EE9c tranh n\u00E0y \u0111\u1EB9p m\u1ED9t c\u00E1ch l\u1EA1 th\u01B0\u1EDDng."
+    ],
+    "AnswerIndex": 2
   },
   {
-    "Q": "Câu 'Cơn mưa rào bất chợt.' có mấy DANH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Cầu vồng rực rỡ.' có mấy TÍNH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Gia đình em sống hạnh phúc.' có mấy ĐỘNG TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Ngôi trường của em khang trang.' có mấy DANH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Bạn bè em đoàn kết.' có mấy TÍNH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Thầy cô giáo tận tình.' có mấy ĐỘNG TỪ?",
-    "Options": ["0", "1", "2", "3"],
-    "AnswerIndex": 0
-  },
-  {
-    "Q": "Câu 'Em yêu quê hương.' có mấy DANH TỪ?",
-    "Options": ["1", "2", "3", "4"],
+    "Q": "C\u00E2u n\u00E0o di\u1EC5n \u0111\u1EA1t t\u1ED1t nh\u1EA5t?",
+    "Options": [
+      "Phong c\u1EA3nh n\u01A1i \u0111\u00E2y th\u1EADt \u0111\u1EB9p.",
+      "Phong c\u1EA3nh n\u01A1i \u0111\u00E2y r\u1EA5t \u0111\u1EB9p.",
+      "Phong c\u1EA3nh \u1EDF \u0111\u00E2y th\u1EADt \u0111\u1EB9p.",
+      "Phong c\u1EA3nh \u1EDF n\u01A1i \u0111\u00E2y \u0111\u1EB9p qu\u00E1."
+    ],
     "AnswerIndex": 1
   },
   {
-    "Q": "Câu 'Tổ quốc em tươi đẹp.' có mấy TÍNH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
+    "Q": "T\u00ECm c\u00E2u kh\u00F4ng m\u1EAFc l\u1ED7i:",
+    "Options": [
+      "Gia \u0111\u00ECnh em c\u00F3 b\u1ED1n ng\u01B0\u1EDDi.",
+      "Gia \u0111\u00ECnh c\u1EE7a em th\u00EC c\u00F3 b\u1ED1n ng\u01B0\u1EDDi.",
+      "Gia \u0111\u00ECnh em g\u1ED3m c\u00F3 t\u1EA5t c\u1EA3 b\u1ED1n ng\u01B0\u1EDDi.",
+      "Gia \u0111\u00ECnh em l\u00E0 c\u00F3 b\u1ED1n ng\u01B0\u1EDDi."
+    ]
   },
   {
-    "Q": "Câu 'Lịch sử dân tộc ta hào hùng.' có mấy ĐỘNG TỪ?",
-    "Options": ["0", "1", "2", "3"],
-    "AnswerIndex": 0
+    "Q": "C\u00E2u n\u00E0o sau \u0111\u00E2y \u0111\u00FAng v\u00E0 t\u1EF1 nhi\u00EAn nh\u1EA5t?",
+    "Options": [
+      "Em h\u1EE9a s\u1EBD c\u1ED1 g\u1EAFng h\u1ECDc t\u1EADp.",
+      "Em xin h\u1EE9a s\u1EBD c\u1ED1 g\u1EAFng h\u1ECDc t\u1EADp.",
+      "Em h\u1EE9a s\u1EBD c\u1ED1 g\u1EAFng h\u1ECDc t\u1EADp th\u1EADt t\u1ED1t.",
+      "Em xin h\u1EE9a danh d\u1EF1 s\u1EBD c\u1ED1 g\u1EAFng h\u1ECDc t\u1EADp."
+    ],
+    "AnswerIndex": 2
   },
   {
-    "Q": "Câu 'Nhân dân ta anh hùng.' có mấy DANH TỪ?",
-    "Options": ["1", "2", "3", "4"],
-    "AnswerIndex": 0
+    "Q": "Ch\u1ECDn c\u00E2u \u0111\u00FAng:",
+    "Options": [
+      "Em r\u1EA5t th\u00EDch \u0103n ph\u1EDF b\u00F2 H\u00E0 N\u1ED9i.",
+      "Em r\u1EA5t th\u00EDch \u0103n m\u00F3n ph\u1EDF b\u00F2 H\u00E0 N\u1ED9i.",
+      "Em r\u1EA5t th\u00EDch \u0103n ph\u1EDF b\u00F2 c\u1EE7a H\u00E0 N\u1ED9i.",
+      "Ph\u1EDF b\u00F2 H\u00E0 N\u1ED9i l\u00E0 m\u00F3n em r\u1EA5t th\u00EDch \u0103n."
+    ]
+  },
+  {
+    "Q": "C\u00E2u n\u00E0o di\u1EC5n \u0111\u1EA1t trong s\u00E1ng nh\u1EA5t?",
+    "Options": [
+      "B\u1EA7u tr\u1EDDi h\u00F4m nay trong xanh.",
+      "B\u1EA7u tr\u1EDDi h\u00F4m nay r\u1EA5t trong xanh.",
+      "B\u1EA7u tr\u1EDDi h\u00F4m nay qu\u1EA3 l\u00E0 trong xanh.",
+      "B\u1EA7u tr\u1EDDi h\u00F4m nay trong xanh m\u1ED9t c\u00E1ch l\u1EA1 th\u01B0\u1EDDng."
+    ]
+  },
+  {
+    "Q": "T\u00ECm c\u00E2u kh\u00F4ng m\u1EAFc l\u1ED7i:",
+    "Options": [
+      "Phong c\u1EA3nh n\u01A1i \u0111\u00E2y th\u1EADt h\u00F9ng v\u0129 v\u00E0 \u0111\u1EB9p \u0111\u1EBD.",
+      "Phong c\u1EA3nh n\u01A1i \u0111\u00E2y th\u1EADt h\u00F9ng v\u0129.",
+      "Phong c\u1EA3nh n\u01A1i \u0111\u00E2y r\u1EA5t h\u00F9ng v\u0129.",
+      "Phong c\u1EA3nh n\u01A1i \u0111\u00E2y h\u00F9ng v\u0129 bi\u1EBFt bao."
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "C\u00E2u n\u00E0o sau \u0111\u00E2y \u0111\u00FAng nh\u1EA5t?",
+    "Options": [
+      "Em c\u1EA3m th\u1EA5y ni\u1EC1m vui.",
+      "Em c\u1EA3m th\u1EA5y r\u1EA5t vui.",
+      "Em c\u1EA3m th\u1EA5y vui s\u01B0\u1EDBng trong l\u00F2ng.",
+      "Em c\u00F3 m\u1ED9t ni\u1EC1m vui s\u01B0\u1EDBng."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "Ch\u1ECDn c\u00E2u \u0111\u00FAng:",
+    "Options": [
+      "B\u1EA1n Lan l\u00E0 m\u1ED9t h\u1ECDc sinh gi\u1ECFi c\u1EE7a l\u1EDBp.",
+      "B\u1EA1n Lan l\u00E0 h\u1ECDc sinh gi\u1ECFi.",
+      "B\u1EA1n Lan l\u00E0 m\u1ED9t trong nh\u1EEFng h\u1ECDc sinh gi\u1ECFi.",
+      "B\u1EA1n Lan, m\u1ED9t h\u1ECDc sinh gi\u1ECFi."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "C\u00E2u n\u00E0o di\u1EC5n \u0111\u1EA1t t\u1ED1t nh\u1EA5t trong v\u0103n b\u1EA3n h\u00E0nh ch\u00EDnh?",
+    "Options": [
+      "Ch\u00FA c\u00F4ng an \u0111ang l\u00E0m nhi\u1EC7m v\u1EE5.",
+      "Ch\u00FA c\u00F4ng an \u0111ang th\u1EF1c thi nhi\u1EC7m v\u1EE5.",
+      "Ch\u00FA c\u00F4ng an \u0111ang l\u00E0m vi\u1EC7c.",
+      "Ch\u00FA c\u00F4ng an \u0111ang \u0111\u1EE9ng g\u00E1c."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "T\u00ECm c\u00E2u kh\u00F4ng m\u1EAFc l\u1ED7i:",
+    "Options": [
+      "B\u00E0 em hay k\u1EC3 chuy\u1EC7n c\u1ED5 t\u00EDch.",
+      "B\u00E0 c\u1EE7a em hay k\u1EC3 nh\u1EEFng chuy\u1EC7n c\u1ED5 t\u00EDch.",
+      "B\u00E0 em hay k\u1EC3 cho ch\u00FAng em nghe chuy\u1EC7n c\u1ED5 t\u00EDch.",
+      "Nh\u1EEFng c\u00E2u chuy\u1EC7n c\u1ED5 t\u00EDch hay \u0111\u01B0\u1EE3c b\u00E0 em k\u1EC3 l\u1EA1i."
+    ]
+  },
+  {
+    "Q": "C\u00E2u n\u00E0o sau \u0111\u00E2y \u0111\u00FAng ng\u1EEF ph\u00E1p?",
+    "Options": [
+      "Chi\u1EBFc \u00E1o m\u1EDBi n\u00E0y l\u00E0m em th\u1EA5y t\u1EF1 tin.",
+      "V\u1EDBi chi\u1EBFc \u00E1o m\u1EDBi n\u00E0y, n\u00F3 l\u00E0m em th\u1EA5y t\u1EF1 tin.",
+      "Em th\u1EA5y t\u1EF1 tin v\u00EC chi\u1EBFc \u00E1o m\u1EDBi n\u00E0y.",
+      "Chi\u1EBFc \u00E1o m\u1EDBi n\u00E0y, em r\u1EA5t t\u1EF1 tin khi m\u1EB7c."
+    ]
+  },
+  {
+    "Q": "Ch\u1ECDn c\u00E2u \u0111\u00FAng:",
+    "Options": [
+      "H\u00ECnh \u1EA3nh ng\u01B0\u1EDDi n\u00F4ng d\u00E2n cho th\u1EA5y s\u1EF1 c\u1EA7n c\u00F9 c\u1EE7a h\u1ECD.",
+      "Qua h\u00ECnh \u1EA3nh ng\u01B0\u1EDDi n\u00F4ng d\u00E2n, cho ta th\u1EA5y s\u1EF1 c\u1EA7n c\u00F9.",
+      "T\u1EEB h\u00ECnh \u1EA3nh ng\u01B0\u1EDDi n\u00F4ng d\u00E2n, \u0111\u00E3 cho th\u1EA5y s\u1EF1 c\u1EA7n c\u00F9.",
+      "H\u00ECnh \u1EA3nh ng\u01B0\u1EDDi n\u00F4ng d\u00E2n \u0111\u00E3 cho th\u1EA5y h\u1ECD r\u1EA5t c\u1EA7n c\u00F9."
+    ]
+  },
+  {
+    "Q": "C\u00E2u n\u00E0o di\u1EC5n \u0111\u1EA1t trong s\u00E1ng nh\u1EA5t?",
+    "Options": [
+      "Tuy nh\u00E0 ngh\u00E8o nh\u01B0ng Lan v\u1EABn h\u1ECDc gi\u1ECFi.",
+      "Tuy nh\u00E0 ngh\u00E8o, Lan v\u1EABn h\u1ECDc gi\u1ECFi.",
+      "M\u1EB7c d\u00F9 nh\u00E0 ngh\u00E8o nh\u01B0ng b\u1EA1n Lan v\u1EABn h\u1ECDc gi\u1ECFi.",
+      "D\u00F9 nh\u00E0 c\u00F3 ngh\u00E8o nh\u01B0ng Lan v\u1EABn h\u1ECDc r\u1EA5t gi\u1ECFi."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "T\u00ECm c\u00E2u kh\u00F4ng m\u1EAFc l\u1ED7i logic:",
+    "Options": [
+      "Anh \u1EA5y b\u1ECB \u1ED1m n\u00EAn do \u0111\u00F3 kh\u00F4ng \u0111i h\u1ECDc.",
+      "B\u1EDFi v\u00EC b\u1ECB \u1ED1m n\u00EAn anh \u1EA5y kh\u00F4ng \u0111i h\u1ECDc.",
+      "V\u00EC b\u1ECB \u1ED1m n\u00EAn anh \u1EA5y kh\u00F4ng \u0111i h\u1ECDc.",
+      "Do b\u1ECB \u1ED1m n\u00EAn v\u00EC v\u1EADy anh \u1EA5y kh\u00F4ng \u0111i h\u1ECDc."
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "C\u00E2u n\u00E0o sau \u0111\u00E2y \u0111\u00FAng?",
+    "Options": [
+      "Ch\u00FAng ta ph\u1EA3i y\u00EAu th\u01B0\u01A1ng v\u00E0 \u0111\u00F9m b\u1ECDc nhau.",
+      "Ch\u00FAng ta ph\u1EA3i y\u00EAu th\u01B0\u01A1ng, \u0111\u00F9m b\u1ECDc l\u1EABn nhau.",
+      "Ch\u00FAng ta ph\u1EA3i bi\u1EBFt y\u00EAu th\u01B0\u01A1ng, \u0111\u00F9m b\u1ECDc nhau.",
+      "T\u00ECnh y\u00EAu th\u01B0\u01A1ng, \u0111\u00F9m b\u1ECDc l\u1EABn nhau l\u00E0 c\u1EA7n thi\u1EBFt."
+    ],
+    "AnswerIndex": 3
+  },
+  {
+    "Q": "Ch\u1ECDn c\u00E2u \u0111\u00FAng:",
+    "Options": [
+      "M\u1EB9 em mua m\u1ED9t con g\u00E0 tr\u1ED1ng v\u1EC1 \u0111\u1EC3 nu\u00F4i.",
+      "M\u1EB9 em mua v\u1EC1 m\u1ED9t con g\u00E0 tr\u1ED1ng.",
+      "M\u1EB9 em mua m\u1ED9t con g\u00E0 tr\u1ED1ng.",
+      "M\u1EB9 em \u0111\u00E3 mua m\u1ED9t con g\u00E0 tr\u1ED1ng v\u1EC1."
+    ],
+    "AnswerIndex": 2
+  },
+  {
+    "Q": "C\u00E2u n\u00E0o di\u1EC5n \u0111\u1EA1t t\u1ED1t nh\u1EA5t?",
+    "Options": [
+      "Anh \u1EA5y l\u00E0 m\u1ED9t ng\u01B0\u1EDDi l\u00EDnh r\u1EA5t chi d\u0169ng c\u1EA3m.",
+      "Anh \u1EA5y l\u00E0 m\u1ED9t ng\u01B0\u1EDDi l\u00EDnh r\u1EA5t d\u0169ng c\u1EA3m.",
+      "Anh \u1EA5y l\u00E0 m\u1ED9t ng\u01B0\u1EDDi l\u00EDnh d\u0169ng c\u1EA3m v\u00F4 c\u00F9ng.",
+      "Anh \u1EA5y l\u00E0 m\u1ED9t ng\u01B0\u1EDDi l\u00EDnh th\u1EADt d\u0169ng c\u1EA3m."
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "T\u00ECm c\u00E2u kh\u00F4ng m\u1EAFc l\u1ED7i:",
+    "Options": [
+      "Gi\u00E1 c\u1EA3 c\u00E1c m\u1EB7t h\u00E0ng \u0111ang leo thang.",
+      "C\u00E1c m\u1EB7t h\u00E0ng \u0111ang leo thang gi\u00E1 c\u1EA3.",
+      "Gi\u00E1 c\u1EA3 \u0111ang leo thang c\u00E1c m\u1EB7t h\u00E0ng.",
+      "S\u1EF1 leo thang gi\u00E1 c\u1EA3 c\u1EE7a c\u00E1c m\u1EB7t h\u00E0ng."
+    ]
+  },
+  {
+    "Q": "C\u00E2u n\u00E0o sau \u0111\u00E2y \u0111\u00FAng?",
+    "Options": [
+      "B\u1ED1 em l\u00E0 c\u00F4ng nh\u00E2n.",
+      "B\u1ED1 c\u1EE7a em l\u00E0 m\u1ED9t ng\u01B0\u1EDDi c\u00F4ng nh\u00E2n.",
+      "\u0110\u1ED1i v\u1EDBi em, b\u1ED1 em l\u00E0 m\u1ED9t ng\u01B0\u1EDDi c\u00F4ng nh\u00E2n.",
+      "B\u1ED1 em hi\u1EC7n \u0111ang l\u00E0 m\u1ED9t c\u00F4ng nh\u00E2n."
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027C\u00F4 gi\u00E1o \u0111ang gi\u1EA3ng b\u00E0i.\u0027 c\u00F3 m\u1EA5y DANH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "C\u00E2u \u0027B\u1EA7u tr\u1EDDi xanh th\u1EB3m.\u0027 c\u00F3 m\u1EA5y T\u00CDNH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027D\u00F2ng s\u00F4ng ch\u1EA3y xi\u1EBFt.\u0027 c\u00F3 m\u1EA5y \u0110\u1ED8NG T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027C\u00E1nh \u0111\u1ED3ng l\u00FAa ch\u00EDn v\u00E0ng.\u0027 c\u00F3 m\u1EA5y DANH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "C\u00E2u \u0027Con \u0111\u01B0\u1EDDng l\u00E0ng quanh co.\u0027 c\u00F3 m\u1EA5y T\u00CDNH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Ti\u1EBFng chim h\u00F3t l\u00EDu lo.\u0027 c\u00F3 m\u1EA5y \u0110\u1ED8NG T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027M\u1EB7t tr\u1EDDi m\u1ECDc \u0111\u1ECF r\u1EF1c.\u0027 c\u00F3 m\u1EA5y DANH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027L\u00E0n gi\u00F3 m\u00E1t r\u01B0\u1EE3i.\u0027 c\u00F3 m\u1EA5y T\u00CDNH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027\u0110\u00E0n c\u00F2 tr\u1EAFng bay l\u01B0\u1EE3n.\u0027 c\u00F3 m\u1EA5y \u0110\u1ED8NG T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Nh\u1EEFng ng\u00F4i sao l\u1EA5p l\u00E1nh.\u0027 c\u00F3 m\u1EA5y DANH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027\u00C1nh tr\u0103ng v\u00E0ng d\u1ECBu d\u00E0ng.\u0027 c\u00F3 m\u1EA5y T\u00CDNH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "C\u00E2u \u0027Ti\u1EBFng s\u00F3ng v\u1ED7 r\u00EC r\u00E0o.\u0027 c\u00F3 m\u1EA5y \u0110\u1ED8NG T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Khu v\u01B0\u1EDDn xanh m\u01B0\u1EDBt.\u0027 c\u00F3 m\u1EA5y DANH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Con thuy\u1EC1n l\u01B0\u1EDBt nh\u1EB9.\u0027 c\u00F3 m\u1EA5y T\u00CDNH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Nh\u1EEFng gi\u1ECDt s\u01B0\u01A1ng long lanh.\u0027 c\u00F3 m\u1EA5y \u0110\u1ED8NG T\u1EEA?",
+    "Options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027C\u01A1n m\u01B0a r\u00E0o b\u1EA5t ch\u1EE3t.\u0027 c\u00F3 m\u1EA5y DANH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027C\u1EA7u v\u1ED3ng r\u1EF1c r\u1EE1.\u0027 c\u00F3 m\u1EA5y T\u00CDNH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Gia \u0111\u00ECnh em s\u1ED1ng h\u1EA1nh ph\u00FAc.\u0027 c\u00F3 m\u1EA5y \u0110\u1ED8NG T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Ng\u00F4i tr\u01B0\u1EDDng c\u1EE7a em khang trang.\u0027 c\u00F3 m\u1EA5y DANH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027B\u1EA1n b\u00E8 em \u0111o\u00E0n k\u1EBFt.\u0027 c\u00F3 m\u1EA5y T\u00CDNH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Th\u1EA7y c\u00F4 gi\u00E1o t\u1EADn t\u00ECnh.\u0027 c\u00F3 m\u1EA5y \u0110\u1ED8NG T\u1EEA?",
+    "Options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Em y\u00EAu qu\u00EA h\u01B0\u01A1ng.\u0027 c\u00F3 m\u1EA5y DANH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "AnswerIndex": 1
+  },
+  {
+    "Q": "C\u00E2u \u0027T\u1ED5 qu\u1ED1c em t\u01B0\u01A1i \u0111\u1EB9p.\u0027 c\u00F3 m\u1EA5y T\u00CDNH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027L\u1ECBch s\u1EED d\u00E2n t\u1ED9c ta h\u00E0o h\u00F9ng.\u0027 c\u00F3 m\u1EA5y \u0110\u1ED8NG T\u1EEA?",
+    "Options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "Q": "C\u00E2u \u0027Nh\u00E2n d\u00E2n ta anh h\u00F9ng.\u0027 c\u00F3 m\u1EA5y DANH T\u1EEA?",
+    "Options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
   }
 ]

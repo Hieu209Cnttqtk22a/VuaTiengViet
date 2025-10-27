@@ -1,502 +1,497 @@
 [
   {
-    "Q": "Thiết bị dùng để giữ thức ăn tươi và làm đá.",
-    "Tips": "N/L/A/H/T/Ủ/Ạ",
-    "Answer": "TỦLẠNH"
+    "Q": "D\u00F9ng \u0111\u1EC3 l\u00E0m s\u1EA1ch qu\u1EA7n \u00E1o m\u1ED9t c\u00E1ch t\u1EF1 \u0111\u1ED9ng.",
+    "Tips": "G/Y/B/M/\u1EB6/T/I/\u00C1",
+    "Answer": "M\u00C1YGI\u1EB6T"
   },
   {
-    "Q": "Dùng để làm sạch quần áo một cách tự động.",
-    "Tips": "G/Y/B/M/Ặ/T/I/Á",
-    "Answer": "MÁYGIẶT"
+    "Q": "L\u00E0m ph\u1EB3ng qu\u1EA7n \u00E1o b\u1EB1ng h\u01A1i n\u00F3ng.",
+    "Tips": "C/N/I/B/\u1EE6/\u00C0",
+    "Answer": "B\u00C0N\u1EE6I"
   },
   {
-    "Q": "Làm phẳng quần áo bằng hơi nóng.",
-    "Tips": "C/N/I/B/Ủ/À",
-    "Answer": "BÀNỦI"
+    "Q": "D\u00F9ng \u0111\u1EC3 n\u1EA5u c\u01A1m h\u1EB1ng ng\u00E0y.",
+    "Tips": "M/\u01A0/C/I/K/\u1ED2/N",
+    "Answer": "N\u1ED2IC\u01A0M"
   },
   {
-    "Q": "Dùng để nấu cơm hằng ngày.",
-    "Tips": "M/Ơ/C/I/K/Ồ/N",
-    "Answer": "NỒICƠM"
+    "Q": "\u0110\u1ED3 v\u1EADt d\u00F9ng \u0111\u1EC3 \u0111\u1EF1ng c\u01A1m \u0103n.",
+    "Tips": "N/\u00C9/C/I/\u00C1/H/T/C",
+    "Answer": "C\u00C1ICH\u00C9N"
   },
   {
-    "Q": "Đồ vật dùng để đựng cơm ăn.",
-    "Tips": "N/É/C/I/Á/H/T/C",
-    "Answer": "CÁICHÉN"
+    "Q": "D\u1EE5ng c\u1EE5 d\u00F9ng \u0111\u1EC3 g\u1EAFp th\u1EE9c \u0103n, th\u01B0\u1EDDng \u0111i theo c\u1EB7p.",
+    "Tips": "\u0110/\u0168/\u0110/I/\u00D4/A/B",
+    "Answer": "\u0110\u00D4I\u0110\u0168A"
   },
   {
-    "Q": "Dụng cụ dùng để gắp thức ăn, thường đi theo cặp.",
-    "Tips": "Đ/Ũ/Đ/I/Ô/A/B",
-    "Answer": "ĐÔIĐŨA"
+    "Q": "D\u00F9ng \u0111\u1EC3 \u0111un n\u01B0\u1EDBc s\u00F4i pha tr\u00E0.",
+    "Tips": "C/N/\u01AF/\u1EA4/\u1EDA/M/X",
+    "Answer": "\u1EA4MN\u01AF\u1EDAC"
   },
   {
-    "Q": "Dùng để đun nước sôi pha trà.",
-    "Tips": "C/N/Ư/Ấ/Ớ/M/X",
-    "Answer": "ẤMNƯỚC"
+    "Q": "T\u1EA1o ra gi\u00F3 l\u00E0m m\u00E1t.",
+    "Tips": "T/C/\u00C1/Q/\u1EA0/U/I/B",
+    "Answer": "C\u00C1IQU\u1EA0T"
   },
   {
-    "Q": "Tạo ra gió làm mát.",
-    "Tips": "T/C/Á/Q/Ạ/U/I/B",
-    "Answer": "CÁIQUẠT"
+    "Q": "Ph\u00E1t ra \u00E1nh s\u00E1ng khi tr\u1EDDi t\u1ED1i.",
+    "Tips": "N/\u0110/B/\u00D3/G/\u00C8/K/N",
+    "Answer": "B\u00D3NG\u0110\u00C8N"
   },
   {
-    "Q": "Phát ra ánh sáng khi trời tối.",
-    "Tips": "N/Đ/B/Ó/G/È/K/N",
-    "Answer": "BÓNGĐÈN"
+    "Q": "N\u01A1i \u0111\u1EC3 ng\u1EE7 m\u1ED7i \u0111\u00EAm.",
+    "Tips": "G/C/I/\u01AF/\u1EDC/N/G/\u00C1/I/L",
+    "Answer": "C\u00C1IGI\u01AF\u1EDCNG"
   },
   {
-    "Q": "Nơi để ngủ mỗi đêm.",
-    "Tips": "G/C/I/Ư/Ờ/N/G/Á/I/L",
-    "Answer": "CÁIGIƯỜNG"
+    "Q": "D\u00F9ng \u0111\u1EC3 g\u1ED1i \u0111\u1EA7u khi ng\u1EE7.",
+    "Tips": "C/I/I/G/\u1ED0/\u00C1/L",
+    "Answer": "C\u00C1IG\u1ED0I"
   },
   {
-    "Q": "Dùng để gối đầu khi ngủ.",
-    "Tips": "C/I/I/G/Ố/Á/L",
-    "Answer": "CÁIGỐI"
+    "Q": "D\u00F9ng \u0111\u1EC3 qu\u00E9t d\u1ECDn nh\u00E0 c\u1EEDa.",
+    "Tips": "\u1ED4/I/I/H/\u00C1/C/C/O",
+    "Answer": "C\u00C1ICH\u1ED4I"
   },
   {
-    "Q": "Dùng để quét dọn nhà cửa.",
-    "Tips": "Ổ/I/I/H/Á/C/C/O",
-    "Answer": "CÁICHỔI"
+    "Q": "Gh\u1EBF d\u00E0i \u0111\u1EC3 ng\u1ED3i \u1EDF ph\u00F2ng kh\u00E1ch.",
+    "Tips": "A/H/O/F/S/\u1EBE/G/U",
+    "Answer": "GH\u1EBESOFA"
   },
   {
-    "Q": "Ghế dài để ngồi ở phòng khách.",
-    "Tips": "A/H/O/F/S/Ế/G/U",
-    "Answer": "GHẾSOFA"
-  },
-  {
-    "Q": "Thiết bị giải trí, xem phim, tin tức.",
+    "Q": "Thi\u1EBFt b\u1ECB gi\u1EA3i tr\u00ED, xem phim, tin t\u1EE9c.",
     "Tips": "I/T/V/E/I",
     "Answer": "TIVI"
   },
   {
-    "Q": "Dùng để soi gương, thấy hình ảnh phản chiếu.",
-    "Tips": "Ư/N/G/G/L/Ơ",
-    "Answer": "GƯƠNG"
+    "Q": "D\u00F9ng \u0111\u1EC3 soi g\u01B0\u01A1ng, th\u1EA5y h\u00ECnh \u1EA3nh ph\u1EA3n chi\u1EBFu.",
+    "Tips": "\u01AF/N/G/G/L/\u01A0",
+    "Answer": "G\u01AF\u01A0NG"
   },
   {
-    "Q": "Trái cây miền nhiệt đới, vỏ vàng khi chín, vị ngọt thơm.",
-    "Tips": "Q/X/O/U/Ả/À/I/E",
-    "Answer": "QUẢXOÀI"
+    "Q": "Tr\u00E1i c\u00E2y mi\u1EC1n nhi\u1EC7t \u0111\u1EDBi, v\u1ECF v\u00E0ng khi ch\u00EDn, v\u1ECB ng\u1ECDt th\u01A1m.",
+    "Tips": "Q/X/O/U/\u1EA2/\u00C0/I/E",
+    "Answer": "QU\u1EA2XO\u00C0I"
   },
   {
-    "Q": "Trái cây có vị chua, màu da cam, nhiều vitamin C.",
-    "Tips": "C/U/Ả/Q/M/A/T",
-    "Answer": "QUẢCAM"
+    "Q": "Tr\u00E1i c\u00E2y c\u00F3 v\u1ECB chua, m\u00E0u da cam, nhi\u1EC1u vitamin C.",
+    "Tips": "C/U/\u1EA2/Q/M/A/T",
+    "Answer": "QU\u1EA2CAM"
   },
   {
-    "Q": "Vỏ đỏ hoặc vàng, ruột trắng/đỏ có hạt đen nhỏ li ti.",
+    "Q": "V\u1ECF \u0111\u1ECF ho\u1EB7c v\u00E0ng, ru\u1ED9t tr\u1EAFng/\u0111\u1ECF c\u00F3 h\u1EA1t \u0111en nh\u1ECF li ti.",
     "Tips": "N/H/L/O/A/N/T/G/H/E",
     "Answer": "THANHLONG"
   },
   {
-    "Q": "Vỏ xanh, ruột đỏ, nhiều nước, ăn rất mát.",
-    "Tips": "D/H/U/A/Ư/Ấ/S",
-    "Answer": "DƯAHẤU"
+    "Q": "V\u1ECF xanh, ru\u1ED9t \u0111\u1ECF, nhi\u1EC1u n\u01B0\u1EDBc, \u0103n r\u1EA5t m\u00E1t.",
+    "Tips": "D/H/U/A/\u01AF/\u1EA4/S",
+    "Answer": "D\u01AFAH\u1EA4U"
   },
   {
-    "Q": "Trái cây ruột trắng hoặc hồng, nhiều hạt cứng.",
-    "Tips": "Á/R/Ổ/T/I/I/E",
-    "Answer": "TRÁIỔI"
+    "Q": "Tr\u00E1i c\u00E2y ru\u1ED9t tr\u1EAFng ho\u1EB7c h\u1ED3ng, nhi\u1EC1u h\u1EA1t c\u1EE9ng.",
+    "Tips": "\u00C1/R/\u1ED4/T/I/I/E",
+    "Answer": "TR\u00C1I\u1ED4I"
   },
   {
-    "Q": "Trái cây có gai mềm, múi vàng, rất thơm.",
-    "Tips": "T/Í/M/A",
-    "Answer": "MÍT"
+    "Q": "Tr\u00E1i c\u00E2y c\u00F3 gai m\u1EC1m, m\u00FAi v\u00E0ng, r\u1EA5t th\u01A1m.",
+    "Tips": "T/\u00CD/M/A",
+    "Answer": "M\u00CDT"
   },
   {
-    "Q": "Trái cây có gai cứng, mùi nồng đặc trưng, vị béo ngậy.",
-    "Tips": "Ê/S/R/I/N/U/G/Ầ/B",
-    "Answer": "SẦURIÊNG"
+    "Q": "Tr\u00E1i c\u00E2y c\u00F3 gai c\u1EE9ng, m\u00F9i n\u1ED3ng \u0111\u1EB7c tr\u01B0ng, v\u1ECB b\u00E9o ng\u1EADy.",
+    "Tips": "\u00CA/S/R/I/N/U/G/\u1EA6/B",
+    "Answer": "S\u1EA6URI\u00CANG"
   },
   {
-    "Q": "Trái tròn, vỏ nâu mỏng, ruột trắng, hạt đen.",
-    "Tips": "H/N/U/Ả/Q/Ã/N/B",
-    "Answer": "QUẢNHÃN"
+    "Q": "Tr\u00E1i tr\u00F2n, v\u1ECF n\u00E2u m\u1ECFng, ru\u1ED9t tr\u1EAFng, h\u1EA1t \u0111en.",
+    "Tips": "H/N/U/\u1EA2/Q/\u00C3/N/B",
+    "Answer": "QU\u1EA2NH\u00C3N"
   },
   {
-    "Q": "Trái vỏ đỏ sần sùi, ruột trắng mọng nước, ăn vào mùa hè.",
-    "Tips": "Ả/V/I/Q/U/Ả/E",
-    "Answer": "QUẢVẢI"
+    "Q": "Tr\u00E1i v\u1ECF \u0111\u1ECF s\u1EA7n s\u00F9i, ru\u1ED9t tr\u1EAFng m\u1ECDng n\u01B0\u1EDBc, \u0103n v\u00E0o m\u00F9a h\u00E8.",
+    "Tips": "\u1EA2/V/I/Q/U/\u1EA2/E",
+    "Answer": "QU\u1EA2V\u1EA2I"
   },
   {
-    "Q": "Vỏ tím dày, ruột trắng chia múi, vị chua ngọt.",
-    "Tips": "T/N/G/C/Ụ/M/Ă/O",
-    "Answer": "MĂNGCỤT"
+    "Q": "V\u1ECF t\u00EDm d\u00E0y, ru\u1ED9t tr\u1EAFng chia m\u00FAi, v\u1ECB chua ng\u1ECDt.",
+    "Tips": "T/N/G/C/\u1EE4/M/\u0102/O",
+    "Answer": "M\u0102NGC\u1EE4T"
   },
   {
-    "Q": "Động vật hay bắt chuột, kêu 'meo meo'.",
-    "Tips": "N/M/È/O/C/O/P",
-    "Answer": "CONMÈO"
+    "Q": "\u0110\u1ED9ng v\u1EADt hay b\u1EAFt chu\u1ED9t, k\u00EAu \u0027meo meo\u0027.",
+    "Tips": "N/M/\u00C8/O/C/O/P",
+    "Answer": "CONM\u00C8O"
   },
   {
-    "Q": "Động vật giữ nhà, kêu 'gâu gâu'.",
-    "Tips": "C/Ó/C/N/H/O/Ê",
-    "Answer": "CONCHÓ"
+    "Q": "\u0110\u1ED9ng v\u1EADt gi\u1EEF nh\u00E0, k\u00EAu \u0027g\u00E2u g\u00E2u\u0027.",
+    "Tips": "C/\u00D3/C/N/H/O/\u00CA",
+    "Answer": "CONCH\u00D3"
   },
   {
-    "Q": "Động vật đẻ trứng, gáy 'ò ó o' vào buổi sáng.",
-    "Tips": "G/O/C/À/N/I",
-    "Answer": "CONGÀ"
+    "Q": "\u0110\u1ED9ng v\u1EADt \u0111\u1EBB tr\u1EE9ng, g\u00E1y \u0027\u00F2 \u00F3 o\u0027 v\u00E0o bu\u1ED5i s\u00E1ng.",
+    "Tips": "G/O/C/\u00C0/N/I",
+    "Answer": "CONG\u00C0"
   },
   {
-    "Q": "Động vật bơi giỏi, kêu 'cạc cạc'.",
-    "Tips": "Ị/T/C/N/O/V/E",
-    "Answer": "CONVỊT"
+    "Q": "\u0110\u1ED9ng v\u1EADt b\u01A1i gi\u1ECFi, k\u00EAu \u0027c\u1EA1c c\u1EA1c\u0027.",
+    "Tips": "\u1ECA/T/C/N/O/V/E",
+    "Answer": "CONV\u1ECAT"
   },
   {
-    "Q": "Động vật kêu 'éc éc', hay gọi là 'heo'.",
-    "Tips": "N/O/L/C/Ợ/N/A",
-    "Answer": "CONLỢN"
+    "Q": "\u0110\u1ED9ng v\u1EADt k\u00EAu \u0027\u00E9c \u00E9c\u0027, hay g\u1ECDi l\u00E0 \u0027heo\u0027.",
+    "Tips": "N/O/L/C/\u1EE2/N/A",
+    "Answer": "CONL\u1EE2N"
   },
   {
-    "Q": "Động vật cho sữa, ăn cỏ, kêu 'bò ò'.",
-    "Tips": "N/C/O/B/Ò/I",
-    "Answer": "CONBÒ"
+    "Q": "\u0110\u1ED9ng v\u1EADt cho s\u1EEFa, \u0103n c\u1ECF, k\u00EAu \u0027b\u00F2 \u00F2\u0027.",
+    "Tips": "N/C/O/B/\u00D2/I",
+    "Answer": "CONB\u00D2"
   },
   {
-    "Q": "Bạn của nhà nông, dùng để kéo cày, có sừng.",
-    "Tips": "R/Â/U/N/C/O/T/K",
-    "Answer": "CONTRÂU"
+    "Q": "B\u1EA1n c\u1EE7a nh\u00E0 n\u00F4ng, d\u00F9ng \u0111\u1EC3 k\u00E9o c\u00E0y, c\u00F3 s\u1EEBng.",
+    "Tips": "R/\u00C2/U/N/C/O/T/K",
+    "Answer": "CONTR\u00C2U"
   },
   {
-    "Q": "Động vật to lớn, có vòi dài, sống ở Tây Nguyên.",
+    "Q": "\u0110\u1ED9ng v\u1EADt to l\u1EDBn, c\u00F3 v\u00F2i d\u00E0i, s\u1ED1ng \u1EDF T\u00E2y Nguy\u00EAn.",
     "Tips": "C/O/V/N/I/O/A",
     "Answer": "CONVOI"
   },
   {
-    "Q": "Chúa tể sơn lâm, lông vằn.",
-    "Tips": "H/O/C/Ổ/N/I",
-    "Answer": "CONHỔ"
+    "Q": "Ch\u00FAa t\u1EC3 s\u01A1n l\u00E2m, l\u00F4ng v\u1EB1n.",
+    "Tips": "H/O/C/\u1ED4/N/I",
+    "Answer": "CONH\u1ED4"
   },
   {
-    "Q": "Động vật leo trèo giỏi, thích ăn chuối.",
-    "Tips": "O/C/K/Ỉ/N/H/Ê",
-    "Answer": "CONKHỈ"
+    "Q": "\u0110\u1ED9ng v\u1EADt leo tr\u00E8o gi\u1ECFi, th\u00EDch \u0103n chu\u1ED1i.",
+    "Tips": "O/C/K/\u1EC8/N/H/\u00CA",
+    "Answer": "CONKH\u1EC8"
   },
   {
-    "Q": "Động vật sống dưới nước, thở bằng mang.",
-    "Tips": "C/N/C/Á/O/M",
-    "Answer": "CONCÁ"
+    "Q": "\u0110\u1ED9ng v\u1EADt s\u1ED1ng d\u01B0\u1EDBi n\u01B0\u1EDBc, th\u1EDF b\u1EB1ng mang.",
+    "Tips": "C/N/C/\u00C1/O/M",
+    "Answer": "CONC\u00C1"
   },
   {
-    "Q": "Động vật có cánh, biết bay, hót líu lo.",
-    "Tips": "C/H/I/C/M/N/O/Ê",
+    "Q": "\u0110\u1ED9ng v\u1EADt c\u00F3 c\u00E1nh, bi\u1EBFt bay, h\u00F3t l\u00EDu lo.",
+    "Tips": "C/H/I/C/M/N/O/\u00CA",
     "Answer": "CONCHIM"
   },
   {
-    "Q": "Chứa đựng kiến thức, dùng để đọc.",
-    "Tips": "S/C/H/Q/Y/Á/Ể/N/U/L",
-    "Answer": "QUYỂNSÁCH"
+    "Q": "Ch\u1EE9a \u0111\u1EF1ng ki\u1EBFn th\u1EE9c, d\u00F9ng \u0111\u1EC3 \u0111\u1ECDc.",
+    "Tips": "S/C/H/Q/Y/\u00C1/\u1EC2/N/U/L",
+    "Answer": "QUY\u1EC2NS\u00C1CH"
   },
   {
-    "Q": "Dùng để ghi chép bài học.",
-    "Tips": "Q/N/Y/Ể/V/Ở/U/D",
-    "Answer": "QUYỂNVỞ"
+    "Q": "D\u00F9ng \u0111\u1EC3 ghi ch\u00E9p b\u00E0i h\u1ECDc.",
+    "Tips": "Q/N/Y/\u1EC2/V/\u1EDE/U/D",
+    "Answer": "QUY\u1EC2NV\u1EDE"
   },
   {
-    "Q": "Dùng để viết hoặc vẽ, có thể tẩy được.",
-    "Tips": "H/C/B/Ì/T/Ú/A",
-    "Answer": "BÚTCHÌ"
+    "Q": "D\u00F9ng \u0111\u1EC3 vi\u1EBFt ho\u1EB7c v\u1EBD, c\u00F3 th\u1EC3 t\u1EA9y \u0111\u01B0\u1EE3c.",
+    "Tips": "H/C/B/\u00CC/T/\u00DA/A",
+    "Answer": "B\u00DATCH\u00CC"
   },
   {
-    "Q": "Dùng để viết, ra mực lỏng.",
-    "Tips": "M/T/Ự/C/Ú/B/E",
-    "Answer": "BÚTMỰC"
+    "Q": "D\u00F9ng \u0111\u1EC3 vi\u1EBFt, ra m\u1EF1c l\u1ECFng.",
+    "Tips": "M/T/\u1EF0/C/\u00DA/B/E",
+    "Answer": "B\u00DATM\u1EF0C"
   },
   {
-    "Q": "Dùng để đựng bút, thước, tẩy.",
-    "Tips": "H/T/Ú/P/Ộ/B/O",
-    "Answer": "HỘPBÚT"
+    "Q": "D\u00F9ng \u0111\u1EC3 \u0111\u1EF1ng b\u00FAt, th\u01B0\u1EDBc, t\u1EA9y.",
+    "Tips": "H/T/\u00DA/P/\u1ED8/B/O",
+    "Answer": "H\u1ED8PB\u00DAT"
   },
   {
-    "Q": "Dùng để xóa vết bút chì.",
-    "Tips": "T/C/Ụ/Ẩ/Y/C/S",
-    "Answer": "CỤCTẨY"
+    "Q": "D\u00F9ng \u0111\u1EC3 x\u00F3a v\u1EBFt b\u00FAt ch\u00EC.",
+    "Tips": "T/C/\u1EE4/\u1EA8/Y/C/S",
+    "Answer": "C\u1EE4CT\u1EA8Y"
   },
   {
-    "Q": "Dùng để kẻ đường thẳng.",
-    "Tips": "T/H/K/Ẻ/C/Ư/Ớ/L",
-    "Answer": "THƯỚCKẺ"
+    "Q": "D\u00F9ng \u0111\u1EC3 k\u1EBB \u0111\u01B0\u1EDDng th\u1EB3ng.",
+    "Tips": "T/H/K/\u1EBA/C/\u01AF/\u1EDA/L",
+    "Answer": "TH\u01AF\u1EDACK\u1EBA"
   },
   {
-    "Q": "Dụng cụ dùng để vẽ hình tròn.",
+    "Q": "D\u1EE5ng c\u1EE5 d\u00F9ng \u0111\u1EC3 v\u1EBD h\u00ECnh tr\u00F2n.",
     "Tips": "M/P/A/O/C/I",
     "Answer": "COMPA"
   },
   {
-    "Q": "Dùng để mang sách vở đến trường.",
-    "Tips": "H/C/Ặ/Á/P/S/C/O",
-    "Answer": "CẶPSÁCH"
+    "Q": "D\u00F9ng \u0111\u1EC3 mang s\u00E1ch v\u1EDF \u0111\u1EBFn tr\u01B0\u1EDDng.",
+    "Tips": "H/C/\u1EB6/\u00C1/P/S/C/O",
+    "Answer": "C\u1EB6PS\u00C1CH"
   },
   {
-    "Q": "Tấm bảng nhỏ học sinh dùng để viết phấn.",
-    "Tips": "N/C/O/B/G/Ả/N/A",
-    "Answer": "BẢNGCON"
+    "Q": "T\u1EA5m b\u1EA3ng nh\u1ECF h\u1ECDc sinh d\u00F9ng \u0111\u1EC3 vi\u1EBFt ph\u1EA5n.",
+    "Tips": "N/C/O/B/G/\u1EA2/N/A",
+    "Answer": "B\u1EA2NGCON"
   },
   {
-    "Q": "Món ăn truyền thống của Việt Nam, có bánh phở, thịt bò hoặc gà.",
-    "Tips": "H/Ở/P/A",
-    "Answer": "PHỞ"
+    "Q": "M\u00F3n \u0103n truy\u1EC1n th\u1ED1ng c\u1EE7a Vi\u1EC7t Nam, c\u00F3 b\u00E1nh ph\u1EDF, th\u1ECBt b\u00F2 ho\u1EB7c g\u00E0.",
+    "Tips": "H/\u1EDE/P/A",
+    "Answer": "PH\u1EDE"
   },
   {
-    "Q": "Ổ bánh mì kẹp thịt, pate, rau, đặc trưng của Việt Nam.",
-    "Tips": "Á/N/B/M/Ì/H/U",
-    "Answer": "BÁNHMÌ"
+    "Q": "\u1ED4 b\u00E1nh m\u00EC k\u1EB9p th\u1ECBt, pate, rau, \u0111\u1EB7c tr\u01B0ng c\u1EE7a Vi\u1EC7t Nam.",
+    "Tips": "\u00C1/N/B/M/\u00CC/H/U",
+    "Answer": "B\u00C1NHM\u00CC"
   },
   {
-    "Q": "Bánh truyền thống ngày Tết, gói lá dong, nhân đậu xanh thịt lợn.",
-    "Tips": "H/C/B/N/Ư/G/Á/N/H/Ê",
-    "Answer": "BÁNHCHƯNG"
+    "Q": "B\u00E1nh truy\u1EC1n th\u1ED1ng ng\u00E0y T\u1EBFt, g\u00F3i l\u00E1 dong, nh\u00E2n \u0111\u1EADu xanh th\u1ECBt l\u1EE3n.",
+    "Tips": "H/C/B/N/\u01AF/G/\u00C1/N/H/\u00CA",
+    "Answer": "B\u00C1NHCH\u01AFNG"
   },
   {
-    "Q": "Đồ uống màu đen, vị đắng, giúp tỉnh táo.",
-    "Tips": "H/Ê/C/P/À/O",
-    "Answer": "CÀPHÊ"
+    "Q": "\u0110\u1ED3 u\u1ED1ng m\u00E0u \u0111en, v\u1ECB \u0111\u1EAFng, gi\u00FAp t\u1EC9nh t\u00E1o.",
+    "Tips": "H/\u00CA/C/P/\u00C0/O",
+    "Answer": "C\u00C0PH\u00CA"
   },
   {
-    "Q": "Đồ uống có trà, sữa và hạt trân châu.",
-    "Tips": "T/S/Ữ/R/À/A/I",
-    "Answer": "TRÀSỮA"
+    "Q": "\u0110\u1ED3 u\u1ED1ng c\u00F3 tr\u00E0, s\u1EEFa v\u00E0 h\u1EA1t tr\u00E2n ch\u00E2u.",
+    "Tips": "T/S/\u1EEE/R/\u00C0/A/I",
+    "Answer": "TR\u00C0S\u1EEEA"
   },
   {
-    "Q": "Đồ uống vắt từ quả cam, giàu vitamin C.",
-    "Tips": "C/N/C/A/M/Ư/Ớ/O",
-    "Answer": "NƯỚCCAM"
+    "Q": "\u0110\u1ED3 u\u1ED1ng v\u1EAFt t\u1EEB qu\u1EA3 cam, gi\u00E0u vitamin C.",
+    "Tips": "C/N/C/A/M/\u01AF/\u1EDA/O",
+    "Answer": "N\u01AF\u1EDACCAM"
   },
   {
-    "Q": "Món ăn lạnh, ngọt, nhiều vị (vani, sô cô la...).",
+    "Q": "M\u00F3n \u0103n l\u1EA1nh, ng\u1ECDt, nhi\u1EC1u v\u1ECB (vani, s\u00F4 c\u00F4 la...).",
     "Tips": "E/K/M/O",
     "Answer": "KEM"
   },
   {
-    "Q": "Đồ ăn vặt, vị ngọt, trẻ em rất thích.",
-    "Tips": "K/O/Ẹ/A",
-    "Answer": "KẸO"
+    "Q": "\u0110\u1ED3 \u0103n v\u1EB7t, v\u1ECB ng\u1ECDt, tr\u1EBB em r\u1EA5t th\u00EDch.",
+    "Tips": "K/O/\u1EB8/A",
+    "Answer": "K\u1EB8O"
   },
   {
-    "Q": "Hạt dùng để nấu cơm.",
-    "Tips": "G/O/Ạ/I",
-    "Answer": "GẠO"
+    "Q": "H\u1EA1t d\u00F9ng \u0111\u1EC3 n\u1EA5u c\u01A1m.",
+    "Tips": "G/O/\u1EA0/I",
+    "Answer": "G\u1EA0O"
   },
   {
-    "Q": "Gia vị mặn, màu nâu, làm từ cá ủ muối.",
-    "Tips": "Ư/C/N/M/Ớ/Ắ/M/T",
-    "Answer": "NƯỚCMẮM"
+    "Q": "Gia v\u1ECB m\u1EB7n, m\u00E0u n\u00E2u, l\u00E0m t\u1EEB c\u00E1 \u1EE7 mu\u1ED1i.",
+    "Tips": "\u01AF/C/N/M/\u1EDA/\u1EAE/M/T",
+    "Answer": "N\u01AF\u1EDACM\u1EAEM"
   },
   {
-    "Q": "Người khám và chữa bệnh tại bệnh viện.",
-    "Tips": "S/Ĩ/C/B/Á/Y",
-    "Answer": "BÁCSĨ"
+    "Q": "Ng\u01B0\u1EDDi kh\u00E1m v\u00E0 ch\u1EEFa b\u1EC7nh t\u1EA1i b\u1EC7nh vi\u1EC7n.",
+    "Tips": "S/\u0128/C/B/\u00C1/Y",
+    "Answer": "B\u00C1CS\u0128"
   },
   {
-    "Q": "Người dạy học ở trường (thầy/cô).",
-    "Tips": "Ê/N/V/I/O/G/Á/T/K",
-    "Answer": "GIÁOVIÊN"
+    "Q": "Ng\u01B0\u1EDDi d\u1EA1y h\u1ECDc \u1EDF tr\u01B0\u1EDDng (th\u1EA7y/c\u00F4).",
+    "Tips": "\u00CA/N/V/I/O/G/\u00C1/T/K",
+    "Answer": "GI\u00C1OVI\u00CAN"
   },
   {
-    "Q": "Người giữ gìn trật tự, an ninh xã hội.",
-    "Tips": "N/C/Ô/G/A/N/H",
-    "Answer": "CÔNGAN"
+    "Q": "Ng\u01B0\u1EDDi gi\u1EEF g\u00ECn tr\u1EADt t\u1EF1, an ninh x\u00E3 h\u1ED9i.",
+    "Tips": "N/C/\u00D4/G/A/N/H",
+    "Answer": "C\u00D4NGAN"
   },
   {
-    "Q": "Người lính cầm súng bảo vệ Tổ quốc.",
-    "Tips": "Ộ/Đ/Ộ/I/B/S/L",
-    "Answer": "BỘĐỘI"
+    "Q": "Ng\u01B0\u1EDDi l\u00EDnh c\u1EA7m s\u00FAng b\u1EA3o v\u1EC7 T\u1ED5 qu\u1ED1c.",
+    "Tips": "\u1ED8/\u0110/\u1ED8/I/B/S/L",
+    "Answer": "B\u1ED8\u0110\u1ED8I"
   },
   {
-    "Q": "Người làm ruộng, trồng lúa, chăn nuôi.",
-    "Tips": "G/Â/D/N/Ô/N/N/Ê",
-    "Answer": "NÔNGDÂN"
+    "Q": "Ng\u01B0\u1EDDi l\u00E0m ru\u1ED9ng, tr\u1ED3ng l\u00FAa, ch\u0103n nu\u00F4i.",
+    "Tips": "G/\u00C2/D/N/\u00D4/N/N/\u00CA",
+    "Answer": "N\u00D4NGD\u00C2N"
   },
   {
-    "Q": "Người xây dựng nhà cửa, công trình.",
-    "Tips": "X/T/Â/H/Y/Ợ/A",
-    "Answer": "THỢXÂY"
+    "Q": "Ng\u01B0\u1EDDi x\u00E2y d\u1EF1ng nh\u00E0 c\u1EEDa, c\u00F4ng tr\u00ECnh.",
+    "Tips": "X/T/\u00C2/H/Y/\u1EE2/A",
+    "Answer": "TH\u1EE2X\u00C2Y"
   },
   {
-    "Q": "Người nấu ăn chuyên nghiệp trong nhà hàng.",
-    "Tips": "U/B/Đ/Ế/Ầ/P/T",
-    "Answer": "ĐẦUBẾP"
+    "Q": "Ng\u01B0\u1EDDi n\u1EA5u \u0103n chuy\u00EAn nghi\u1EC7p trong nh\u00E0 h\u00E0ng.",
+    "Tips": "U/B/\u0110/\u1EBE/\u1EA6/P/T",
+    "Answer": "\u0110\u1EA6UB\u1EBEP"
   },
   {
-    "Q": "Người hát trên sân khấu.",
-    "Tips": "S/A/C/Ĩ/I",
-    "Answer": "CASĨ"
+    "Q": "Ng\u01B0\u1EDDi h\u00E1t tr\u00EAn s\u00E2n kh\u1EA5u.",
+    "Tips": "S/A/C/\u0128/I",
+    "Answer": "CAS\u0128"
   },
   {
-    "Q": "Người điều khiển ô tô, xe buýt, xe tải.",
-    "Tips": "X/L/Á/E/I/P",
-    "Answer": "LÁIXE"
+    "Q": "Ng\u01B0\u1EDDi \u0111i\u1EC1u khi\u1EC3n \u00F4 t\u00F4, xe bu\u00FDt, xe t\u1EA3i.",
+    "Tips": "X/L/\u00C1/E/I/P",
+    "Answer": "L\u00C1IXE"
   },
   {
-    "Q": "Người lái máy bay.",
-    "Tips": "H/C/P/I/Ô/N/G/T",
-    "Answer": "PHICÔNG"
+    "Q": "Ng\u01B0\u1EDDi l\u00E1i m\u00E1y bay.",
+    "Tips": "H/C/P/I/\u00D4/N/G/T",
+    "Answer": "PHIC\u00D4NG"
   },
   {
-    "Q": "Trạng thái cảm xúc tích cực, hay cười.",
-    "Tips": "V/I/V/Ẻ/U/H/K",
-    "Answer": "VUIVẺ"
+    "Q": "Tr\u1EA1ng th\u00E1i c\u1EA3m x\u00FAc t\u00EDch c\u1EF1c, hay c\u01B0\u1EDDi.",
+    "Tips": "V/I/V/\u1EBA/U/H/K",
+    "Answer": "VUIV\u1EBA"
   },
   {
-    "Q": "Trạng thái cảm xúc tiêu cực, muốn khóc.",
-    "Tips": "Ã/B/N/Ồ/B/U/T/E",
-    "Answer": "BUỒNBÃ"
+    "Q": "Tr\u1EA1ng th\u00E1i c\u1EA3m x\u00FAc ti\u00EAu c\u1EF1c, mu\u1ED1n kh\u00F3c.",
+    "Tips": "\u00C3/B/N/\u1ED2/B/U/T/E",
+    "Answer": "BU\u1ED2NB\u00C3"
   },
   {
-    "Q": "Cảm xúc mạnh khi không hài lòng (cáu).",
-    "Tips": "Ậ/T/N/C/G/I/Ứ/A/H",
-    "Answer": "TỨCGIẬN"
+    "Q": "C\u1EA3m x\u00FAc m\u1EA1nh khi kh\u00F4ng h\u00E0i l\u00F2ng (c\u00E1u).",
+    "Tips": "\u1EAC/T/N/C/G/I/\u1EE8/A/H",
+    "Answer": "T\u1EE8CGI\u1EACN"
   },
   {
-    "Q": "Cảm giác mãn nguyện, sung sướng tột độ.",
-    "Tips": "Ú/H/C/H/N/P/Ạ/O/Ê",
-    "Answer": "HẠNHPHÚC"
+    "Q": "C\u1EA3m gi\u00E1c m\u00E3n nguy\u1EC7n, sung s\u01B0\u1EDBng t\u1ED9t \u0111\u1ED9.",
+    "Tips": "\u00DA/H/C/H/N/P/\u1EA0/O/\u00CA",
+    "Answer": "H\u1EA0NHPH\u00DAC"
   },
   {
-    "Q": "(Ngoại hình) ưa nhìn, thu hút (thường dùng cho nữ).",
-    "Tips": "X/H/Đ/P/I/N/Ẹ/U",
-    "Answer": "XINHĐẸP"
+    "Q": "(Ngo\u1EA1i h\u00ECnh) \u01B0a nh\u00ECn, thu h\u00FAt (th\u01B0\u1EDDng d\u00F9ng cho n\u1EEF).",
+    "Tips": "X/H/\u0110/P/I/N/\u1EB8/U",
+    "Answer": "XINH\u0110\u1EB8P"
   },
   {
-    "Q": "Trí óc nhanh nhạy, hiểu biết rộng.",
-    "Tips": "H/N/G/T/M/H/Ô/I/N/Y",
-    "Answer": "THÔNGMINH"
+    "Q": "Tr\u00ED \u00F3c nhanh nh\u1EA1y, hi\u1EC3u bi\u1EBFt r\u1ED9ng.",
+    "Tips": "H/N/G/T/M/H/\u00D4/I/N/Y",
+    "Answer": "TH\u00D4NGMINH"
   },
   {
-    "Q": "Cần cù, siêng năng làm việc.",
-    "Tips": "H/C/Ă/C/Ỉ/M/H/P",
-    "Answer": "CHĂMCHỈ"
+    "Q": "C\u1EA7n c\u00F9, si\u00EAng n\u0103ng l\u00E0m vi\u1EC7c.",
+    "Tips": "H/C/\u0102/C/\u1EC8/M/H/P",
+    "Answer": "CH\u0102MCH\u1EC8"
   },
   {
-    "Q": "Gan dạ, không sợ hãi nguy hiểm.",
-    "Tips": "M/D/N/G/C/Ả/Ũ/S",
-    "Answer": "DŨNGCẢM"
+    "Q": "Gan d\u1EA1, kh\u00F4ng s\u1EE3 h\u00E3i nguy hi\u1EC3m.",
+    "Tips": "M/D/N/G/C/\u1EA2/\u0168/S",
+    "Answer": "D\u0168NGC\u1EA2M"
   },
   {
-    "Q": "Trái nghĩa với 'chậm'.",
+    "Q": "Tr\u00E1i ngh\u0129a v\u1EDBi \u0027ch\u1EADm\u0027.",
     "Tips": "H/N/N/A/H/G",
     "Answer": "NHANH"
   },
   {
-    "Q": "Trái nghĩa với 'lạnh'.",
-    "Tips": "N/G/Ó/A/N",
-    "Answer": "NÓNG"
+    "Q": "Tr\u00E1i ngh\u0129a v\u1EDBi \u0027l\u1EA1nh\u0027.",
+    "Tips": "N/G/\u00D3/A/N",
+    "Answer": "N\u00D3NG"
   },
   {
-    "Q": "Trái nghĩa với 'thấp'.",
+    "Q": "Tr\u00E1i ngh\u0129a v\u1EDBi \u0027th\u1EA5p\u0027.",
     "Tips": "C/A/O/B",
     "Answer": "CAO"
   },
   {
-    "Q": "Thủ đô của Việt Nam.",
-    "Tips": "Ộ/I/N/H/À/T",
-    "Answer": "HÀNỘI"
+    "Q": "Th\u1EE7 \u0111\u00F4 c\u1EE7a Vi\u1EC7t Nam.",
+    "Tips": "\u1ED8/I/N/H/\u00C0/T",
+    "Answer": "H\u00C0N\u1ED8I"
   },
   {
-    "Q": "Tên gọi khác của Thành phố Hồ Chí Minh.",
-    "Tips": "S/G/N/À/I/Ò/P",
-    "Answer": "SÀIGÒN"
+    "Q": "T\u00EAn g\u1ECDi kh\u00E1c c\u1EE7a Th\u00E0nh ph\u1ED1 H\u1ED3 Ch\u00ED Minh.",
+    "Tips": "S/G/N/\u00C0/I/\u00D2/P",
+    "Answer": "S\u00C0IG\u00D2N"
   },
   {
-    "Q": "Vịnh di sản thế giới ở Quảng Ninh, có nhiều đảo đá vôi.",
-    "Tips": "N/H/L/O/G/Ạ/V",
-    "Answer": "HẠLONG"
+    "Q": "V\u1ECBnh di s\u1EA3n th\u1EBF gi\u1EDBi \u1EDF Qu\u1EA3ng Ninh, c\u00F3 nhi\u1EC1u \u0111\u1EA3o \u0111\u00E1 v\u00F4i.",
+    "Tips": "N/H/L/O/G/\u1EA0/V",
+    "Answer": "H\u1EA0LONG"
   },
   {
-    "Q": "Thành phố ngàn hoa, khí hậu mát mẻ quanh năm.",
-    "Tips": "Đ/L/T/À/Ạ/O",
-    "Answer": "ĐÀLẠT"
+    "Q": "Th\u00E0nh ph\u1ED1 ng\u00E0n hoa, kh\u00ED h\u1EADu m\u00E1t m\u1EBB quanh n\u0103m.",
+    "Tips": "\u0110/L/T/\u00C0/\u1EA0/O",
+    "Answer": "\u0110\u00C0L\u1EA0T"
   },
   {
-    "Q": "Thành phố biển nổi tiếng ở Khánh Hòa.",
+    "Q": "Th\u00E0nh ph\u1ED1 bi\u1EC3n n\u1ED5i ti\u1EBFng \u1EDF Kh\u00E1nh H\u00F2a.",
     "Tips": "N/A/A/T/R/G/H/N/B",
     "Answer": "NHATRANG"
   },
   {
-    "Q": "Tên đất nước hình chữ S.",
-    "Tips": "V/A/M/T/N/I/Ệ/S",
-    "Answer": "VIỆTNAM"
+    "Q": "T\u00EAn \u0111\u1EA5t n\u01B0\u1EDBc h\u00ECnh ch\u1EEF S.",
+    "Tips": "V/A/M/T/N/I/\u1EC6/S",
+    "Answer": "VI\u1EC6TNAM"
   },
   {
-    "Q": "Đất nước mặt trời mọc, nổi tiếng với hoa anh đào.",
-    "Tips": "T/N/B/Ả/H/Ậ/N/O",
-    "Answer": "NHẬTBẢN"
+    "Q": "\u0110\u1EA5t n\u01B0\u1EDBc m\u1EB7t tr\u1EDDi m\u1ECDc, n\u1ED5i ti\u1EBFng v\u1EDBi hoa anh \u0111\u00E0o.",
+    "Tips": "T/N/B/\u1EA2/H/\u1EAC/N/O",
+    "Answer": "NH\u1EACTB\u1EA2N"
   },
   {
-    "Q": "Quốc gia láng giềng phía Bắc Việt Nam, có Vạn Lý Trường Thành.",
-    "Tips": "T/Ố/Q/U/C/N/U/R/G/Y",
-    "Answer": "TRUNGQUỐC"
+    "Q": "Qu\u1ED1c gia l\u00E1ng gi\u1EC1ng ph\u00EDa B\u1EAFc Vi\u1EC7t Nam, c\u00F3 V\u1EA1n L\u00FD Tr\u01B0\u1EDDng Th\u00E0nh.",
+    "Tips": "T/\u1ED0/Q/U/C/N/U/R/G/Y",
+    "Answer": "TRUNGQU\u1ED0C"
   },
   {
-    "Q": "Tên gọi khác của Hoa Kỳ.",
-    "Tips": "C/N/M/Ư/Ớ/Ỹ/E",
-    "Answer": "NƯỚCMỸ"
+    "Q": "T\u00EAn g\u1ECDi kh\u00E1c c\u1EE7a Hoa K\u1EF3.",
+    "Tips": "C/N/M/\u01AF/\u1EDA/\u1EF8/E",
+    "Answer": "N\u01AF\u1EDACM\u1EF8"
   },
   {
-    "Q": "Nước rơi từ trên trời xuống.",
-    "Tips": "A/Ư/M/O",
-    "Answer": "MƯA"
+    "Q": "N\u01B0\u1EDBc r\u01A1i t\u1EEB tr\u00EAn tr\u1EDDi xu\u1ED1ng.",
+    "Tips": "A/\u01AF/M/O",
+    "Answer": "M\u01AFA"
   },
   {
-    "Q": "Ánh sáng và nhiệt từ mặt trời.",
-    "Tips": "N/G/Ắ/N/O",
-    "Answer": "NẮNG"
+    "Q": "\u00C1nh s\u00E1ng v\u00E0 nhi\u1EC7t t\u1EEB m\u1EB7t tr\u1EDDi.",
+    "Tips": "N/G/\u1EAE/N/O",
+    "Answer": "N\u1EAENG"
   },
   {
-    "Q": "Không khí chuyển động tạo thành.",
-    "Tips": "O/G/I/Á",
-    "Answer": "GIÓ"
+    "Q": "Kh\u00F4ng kh\u00ED chuy\u1EC3n \u0111\u1ED9ng t\u1EA1o th\u00E0nh.",
+    "Tips": "O/G/I/\u00C1",
+    "Answer": "GI\u00D3"
   },
   {
-    "Q": "Dòng nước tự nhiên, chảy ra biển.",
-    "Tips": "G/S/N/Ô/A",
-    "Answer": "SÔNG"
+    "Q": "D\u00F2ng n\u01B0\u1EDBc t\u1EF1 nhi\u00EAn, ch\u1EA3y ra bi\u1EC3n.",
+    "Tips": "G/S/N/\u00D4/A",
+    "Answer": "S\u00D4NG"
   },
   {
-    "Q": "Địa hình nhô cao, ngược với 'biển'.",
-    "Tips": "Ú/I/N/A",
-    "Answer": "NÚI"
+    "Q": "\u0110\u1ECBa h\u00ECnh nh\u00F4 cao, ng\u01B0\u1EE3c v\u1EDBi \u0027bi\u1EC3n\u0027.",
+    "Tips": "\u00DA/I/N/A",
+    "Answer": "N\u00DAI"
   },
   {
-    "Q": "Vùng nước mặn rộng lớn bao quanh lục địa.",
-    "Tips": "N/B/Ể/I/O",
-    "Answer": "BIỂN"
+    "Q": "V\u00F9ng n\u01B0\u1EDBc m\u1EB7n r\u1ED9ng l\u1EDBn bao quanh l\u1EE5c \u0111\u1ECBa.",
+    "Tips": "N/B/\u1EC2/I/O",
+    "Answer": "BI\u1EC2N"
   },
   {
-    "Q": "Không gian phía trên mặt đất, màu xanh.",
-    "Tips": "B/Ờ/I/Ầ/R/U/T/Y",
-    "Answer": "BẦUTRỜI"
+    "Q": "Kh\u00F4ng gian ph\u00EDa tr\u00EAn m\u1EB7t \u0111\u1EA5t, m\u00E0u xanh.",
+    "Tips": "B/\u1EDC/I/\u1EA6/R/U/T/Y",
+    "Answer": "B\u1EA6UTR\u1EDCI"
   },
   {
-    "Q": "Vệ tinh tự nhiên của Trái Đất, sáng vào ban đêm.",
-    "Tips": "T/R/Ặ/N/G/M/Ă/T/A",
-    "Answer": "MẶTTRĂNG"
+    "Q": "V\u1EC7 tinh t\u1EF1 nhi\u00EAn c\u1EE7a Tr\u00E1i \u0110\u1EA5t, s\u00E1ng v\u00E0o ban \u0111\u00EAm.",
+    "Tips": "T/R/\u1EB6/N/G/M/\u0102/T/A",
+    "Answer": "M\u1EB6TTR\u0102NG"
   },
   {
-    "Q": "Ngôi sao ở trung tâm hệ mặt trời, cung cấp ánh sáng.",
-    "Tips": "T/T/R/Ờ/M/I/Ặ/O/E",
-    "Answer": "MẶTTRỜI"
+    "Q": "Ng\u00F4i sao \u1EDF trung t\u00E2m h\u1EC7 m\u1EB7t tr\u1EDDi, cung c\u1EA5p \u00E1nh s\u00E1ng.",
+    "Tips": "T/T/R/\u1EDC/M/I/\u1EB6/O/E",
+    "Answer": "M\u1EB6TTR\u1EDCI"
   },
   {
-    "Q": "Những đốm sáng lấp lánh trên trời đêm.",
+    "Q": "Nh\u1EEFng \u0111\u1ED1m s\u00E1ng l\u1EA5p l\u00E1nh tr\u00EAn tr\u1EDDi \u0111\u00EAm.",
     "Tips": "N/S/A/G/O/I/O/A",
-    "Answer": "NGÔISAO"
+    "Answer": "NG\u00D4ISAO"
   },
   {
-    "Q": "Thứ luôn trôi đi, không thể lấy lại (giờ, phút, giây).",
-    "Tips": "I/T/Ờ/N/G/H/A/I/O",
-    "Answer": "THỜIGIAN"
+    "Q": "Th\u1EE9 lu\u00F4n tr\u00F4i \u0111i, kh\u00F4ng th\u1EC3 l\u1EA5y l\u1EA1i (gi\u1EDD, ph\u00FAt, gi\u00E2y).",
+    "Tips": "I/T/\u1EDC/N/G/H/A/I/O",
+    "Answer": "TH\u1EDCIGIAN"
   },
   {
-    "Q": "Cảm xúc gắn bó sâu sắc giữa con người.",
-    "Tips": "Ê/H/Ì/N/Y/T/U/V",
-    "Answer": "TÌNHYÊU"
+    "Q": "C\u1EA3m x\u00FAc g\u1EAFn b\u00F3 s\u00E2u s\u1EAFc gi\u1EEFa con ng\u01B0\u1EDDi.",
+    "Tips": "\u00CA/H/\u00CC/N/Y/T/U/V",
+    "Answer": "T\u00CCNHY\u00CAU"
   },
   {
-    "Q": "Trạng thái không có chiến tranh.",
-    "Tips": "H/B/A/N/H/Ò/Ì/O",
-    "Answer": "HÒABÌNH"
+    "Q": "Tr\u1EA1ng th\u00E1i kh\u00F4ng c\u00F3 chi\u1EBFn tranh.",
+    "Tips": "H/B/A/N/H/\u00D2/\u00CC/O",
+    "Answer": "H\u00D2AB\u00CCNH"
   }
 ]

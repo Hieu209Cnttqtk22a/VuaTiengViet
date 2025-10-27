@@ -162,7 +162,8 @@ namespace VuaTiengViet.ViewModels
         public ObservableCollection<CharSlot> CurrentAnswerChars { get; } = new ObservableCollection<CharSlot>();
         public ObservableCollection<AnswerSlot> AnswerSlots { get; } = new ObservableCollection<AnswerSlot>();
 
-        public string CurrentAnswer => new string(CurrentAnswerChars.Select(s => s.Value).ToArray());
+        // Build answer from AnswerSlots in order (not CurrentAnswerChars which may be out of order after remove/add)
+        public string CurrentAnswer => new string(AnswerSlots.Where(s => !s.IsEmpty).Select(s => s.CharSlot!.Value).ToArray());
         
         // Placeholder for answer slots
         public class AnswerSlot : INotifyPropertyChanged

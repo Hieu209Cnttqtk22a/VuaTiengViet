@@ -1,105 +1,305 @@
 {
-  "chars": "AÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬBCDĐEÈÉẺẼẸÊỀẾỂỄỆGHIÌÍỈĨỊKLMNOÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢPQRSTUÙÚỦŨỤƯỪỨỬỮỰVXYỲÝỶỸY",
-  
+  "chars": "A\u00C0\u00C1\u1EA2\u00C3\u1EA0\u0102\u1EB0\u1EAE\u1EB2\u1EB4\u1EB6\u00C2\u1EA6\u1EA4\u1EA8\u1EAA\u1EACBCD\u0110E\u00C8\u00C9\u1EBA\u1EBC\u1EB8\u00CA\u1EC0\u1EBE\u1EC2\u1EC4\u1EC6GHI\u00CC\u00CD\u1EC8\u0128\u1ECAKLMNO\u00D2\u00D3\u1ECE\u00D5\u1ECC\u00D4\u1ED2\u1ED0\u1ED4\u1ED6\u1ED8\u01A0\u1EDC\u1EDA\u1EDE\u1EE0\u1EE2PQRSTU\u00D9\u00DA\u1EE6\u0168\u1EE4\u01AF\u1EEA\u1EE8\u1EEC\u1EEE\u1EF0VXY\u1EF2\u00DD\u1EF6\u1EF8Y",
   "questions": [
-    { "Answers": "MÈO" },
-    { "Answers": "CHÓ" },
-    { "Answers": "CÂY" },
-    { "Answers": "BÚT" },
-    { "Answers": "SÁCH" },
-    { "Answers": "CÁCH" },
-    { "Answers": "MÂY" },
-    { "Answers": "LÚA" },
-    { "Answers": "HOA" },
-    { "Answers": "GẠO" },
-    { "Answers": "BƠM" },
-    { "Answers": "ĐÈN" },
-    { "Answers": "NÚI" },
-    { "Answers": "SÔNG" },
-    { "Answers": "BÀN" },
-    { "Answers": "GHẾ" },
-    { "Answers": "CƠM" },
-    { "Answers": "MƯA" },
-    { "Answers": "GIÓ" },
-    { "Answers": "BÃO" },
-    { "Answers": "VIẾT" },
-    { "Answers": "TỐI" },
-    { "Answers": "HỌC" },
-    { "Answers": "NÓI" },
-    { "Answers": "ĐẦM" },
-    { "Answers": "BIỂN" },
-    { "Answers": "ĐỌC" },
-    { "Answers": "ĐẬP" },
-    { "Answers": "CẦU" },
-    { "Answers": "CỐNG" },
-    { "Answers": "PHÀ" },
-    { "Answers": "BƠI" },
-    { "Answers": "TÀU" },
-    { "Answers": "ÔTÔ" },
-    { "Answers": "NẾP" },
-    { "Answers": "MUỐI" },
-    { "Answers": "MÍA" },
-    { "Answers": "LỢN" },
-    { "Answers": "VỊT" },
-    { "Answers": "NGAN" },
-    { "Answers": "CUA" },
-    { "Answers": "TÔM" },
-    { "Answers": "HỌA" },
-    { "Answers": "HẾN" },
-    { "Answers": "SÂU" },
-    { "Answers": "NGAO" },
-    { "Answers": "TRAI" },
-    { "Answers": "NEM" },
-    { "Answers": "CHẢ" },
-    { "Answers": "GIÒ" },
-    { "Answers": "HEO" },
-    { "Answers": "CỪU" },
-    { "Answers": "NAI" },
-    { "Answers": "GẤU" },
-    { "Answers": "BÁO" },
-    { "Answers": "VOI" },
-    { "Answers": "SÓC" },
-    { "Answers": "CÁO" },
-    { "Answers": "CHỒN" },
-    { "Answers": "DƠI" },
-    { "Answers": "KIẾN" },
-    { "Answers": "MỐI" },
-    { "Answers": "ONG" },
-    { "Answers": "BƯỚM" },
-    { "Answers": "RUỒI" },
-    { "Answers": "MUỖI" },
-    { "Answers": "RỆP" },
-    { "Answers": "RÙA" },
-    { "Answers": "RẮN" },
-    { "Answers": "TRĂN" },
-    { "Answers": "TẰM" },
-    { "Answers": "VẢI" },
-    { "Answers": "LEN" },
-    { "Answers": "LỤA" },
-    { "Answers": "BÓNG" },
-    { "Answers": "VỢT" },
-    { "Answers": "LƯỚI" },
-    { "Answers": "CHẠY" },
-    { "Answers": "NHẢY" },
-    { "Answers": "ĐỨNG" },
-    { "Answers": "NGỒI" },
-    { "Answers": "UỐNG" },
-    { "Answers": "THỨC" },
-    { "Answers": "VÀNG" },
-    { "Answers": "TÍM" },
-    { "Answers": "CAM" },
-    { "Answers": "LỤC" },
-    { "Answers": "LAM" },
-    { "Answers": "CHÀM" },
-    { "Answers": "ĐEN" },
-    { "Answers": "NÂU" },
-    { "Answers": "XÁM" },
-    { "Answers": "HỒNG" },
-    { "Answers": "CÁM" },
-    { "Answers": "THÓC" },
-    { "Answers": "KÉO" },
-    { "Answers": "DAO" },
-    { "Answers": "THÌA" },
-    { "Answers": "ĐŨA" }
+    {
+      "Answers": "MEO"
+    },
+    {
+      "Answers": "M\u00C8O"
+    },
+    {
+      "Answers": "CH\u00D3"
+    },
+    {
+      "Answers": "C\u00C2Y"
+    },
+    {
+      "Answers": "B\u00DAT"
+    },
+    {
+      "Answers": "S\u00C1CH"
+    },
+    {
+      "Answers": "C\u00C1CH"
+    },
+    {
+      "Answers": "M\u00C2Y"
+    },
+    {
+      "Answers": "L\u00DAA"
+    },
+    {
+      "Answers": "HOA"
+    },
+    {
+      "Answers": "G\u1EA0O"
+    },
+    {
+      "Answers": "B\u01A0M"
+    },
+    {
+      "Answers": "\u0110\u00C8N"
+    },
+    {
+      "Answers": "N\u00DAI"
+    },
+    {
+      "Answers": "S\u00D4NG"
+    },
+    {
+      "Answers": "B\u00C0N"
+    },
+    {
+      "Answers": "GH\u1EBE"
+    },
+    {
+      "Answers": "C\u01A0M"
+    },
+    {
+      "Answers": "M\u01AFA"
+    },
+    {
+      "Answers": "GI\u00D3"
+    },
+    {
+      "Answers": "B\u00C3O"
+    },
+    {
+      "Answers": "VI\u1EBET"
+    },
+    {
+      "Answers": "T\u1ED0I"
+    },
+    {
+      "Answers": "H\u1ECCC"
+    },
+    {
+      "Answers": "N\u00D3I"
+    },
+    {
+      "Answers": "\u0110\u1EA6M"
+    },
+    {
+      "Answers": "BI\u1EC2N"
+    },
+    {
+      "Answers": "\u0110\u1ECCC"
+    },
+    {
+      "Answers": "\u0110\u1EACP"
+    },
+    {
+      "Answers": "C\u1EA6U"
+    },
+    {
+      "Answers": "C\u1ED0NG"
+    },
+    {
+      "Answers": "PH\u00C0"
+    },
+    {
+      "Answers": "B\u01A0I"
+    },
+    {
+      "Answers": "T\u00C0U"
+    },
+    {
+      "Answers": "\u00D4T\u00D4"
+    },
+    {
+      "Answers": "N\u1EBEP"
+    },
+    {
+      "Answers": "MU\u1ED0I"
+    },
+    {
+      "Answers": "M\u00CDA"
+    },
+    {
+      "Answers": "L\u1EE2N"
+    },
+    {
+      "Answers": "V\u1ECAT"
+    },
+    {
+      "Answers": "NGAN"
+    },
+    {
+      "Answers": "CUA"
+    },
+    {
+      "Answers": "T\u00D4M"
+    },
+    {
+      "Answers": "H\u1ECCA"
+    },
+    {
+      "Answers": "H\u1EBEN"
+    },
+    {
+      "Answers": "S\u00C2U"
+    },
+    {
+      "Answers": "NGAO"
+    },
+    {
+      "Answers": "TRAI"
+    },
+    {
+      "Answers": "NEM"
+    },
+    {
+      "Answers": "CH\u1EA2"
+    },
+    {
+      "Answers": "GI\u00D2"
+    },
+    {
+      "Answers": "HEO"
+    },
+    {
+      "Answers": "C\u1EEAU"
+    },
+    {
+      "Answers": "NAI"
+    },
+    {
+      "Answers": "G\u1EA4U"
+    },
+    {
+      "Answers": "B\u00C1O"
+    },
+    {
+      "Answers": "VOI"
+    },
+    {
+      "Answers": "S\u00D3C"
+    },
+    {
+      "Answers": "C\u00C1O"
+    },
+    {
+      "Answers": "CH\u1ED2N"
+    },
+    {
+      "Answers": "D\u01A0I"
+    },
+    {
+      "Answers": "KI\u1EBEN"
+    },
+    {
+      "Answers": "M\u1ED0I"
+    },
+    {
+      "Answers": "ONG"
+    },
+    {
+      "Answers": "B\u01AF\u1EDAM"
+    },
+    {
+      "Answers": "RU\u1ED2I"
+    },
+    {
+      "Answers": "MU\u1ED6I"
+    },
+    {
+      "Answers": "R\u1EC6P"
+    },
+    {
+      "Answers": "R\u00D9A"
+    },
+    {
+      "Answers": "R\u1EAEN"
+    },
+    {
+      "Answers": "TR\u0102N"
+    },
+    {
+      "Answers": "T\u1EB0M"
+    },
+    {
+      "Answers": "V\u1EA2I"
+    },
+    {
+      "Answers": "LEN"
+    },
+    {
+      "Answers": "L\u1EE4A"
+    },
+    {
+      "Answers": "B\u00D3NG"
+    },
+    {
+      "Answers": "V\u1EE2T"
+    },
+    {
+      "Answers": "L\u01AF\u1EDAI"
+    },
+    {
+      "Answers": "CH\u1EA0Y"
+    },
+    {
+      "Answers": "NH\u1EA2Y"
+    },
+    {
+      "Answers": "\u0110\u1EE8NG"
+    },
+    {
+      "Answers": "NG\u1ED2I"
+    },
+    {
+      "Answers": "U\u1ED0NG"
+    },
+    {
+      "Answers": "TH\u1EE8C"
+    },
+    {
+      "Answers": "V\u00C0NG"
+    },
+    {
+      "Answers": "T\u00CDM"
+    },
+    {
+      "Answers": "CAM"
+    },
+    {
+      "Answers": "L\u1EE4C"
+    },
+    {
+      "Answers": "LAM"
+    },
+    {
+      "Answers": "CH\u00C0M"
+    },
+    {
+      "Answers": "\u0110EN"
+    },
+    {
+      "Answers": "N\u00C2U"
+    },
+    {
+      "Answers": "X\u00C1M"
+    },
+    {
+      "Answers": "H\u1ED2NG"
+    },
+    {
+      "Answers": "C\u00C1M"
+    },
+    {
+      "Answers": "TH\u00D3C"
+    },
+    {
+      "Answers": "K\u00C9O"
+    },
+    {
+      "Answers": "DAO"
+    },
+    {
+      "Answers": "TH\u00CCA"
+    },
+    {
+      "Answers": "\u0110\u0168A"
+    }
   ]
 }

@@ -37,97 +37,171 @@
         </x:Array>
     </Window.Resources>
 
-    <DockPanel>
-        <Border DockPanel.Dock="Top" Background="#F8FAFC" Padding="12,16,12,8">
-            <WrapPanel VerticalAlignment="Center" ItemHeight="38" ItemWidth="Auto" Orientation="Horizontal" Margin="0">
-                <TextBlock Text="Chọn file:" VerticalAlignment="Center" FontSize="16" Margin="0,0,8,0"/>
-                <ComboBox x:Name="FileCombo"
-                          Width="260"
-                          DisplayMemberPath="DisplayName"
-                          SelectedValuePath="FullPath"
-                          Margin="0,0,24,0"
-                          VerticalAlignment="Center"/>
+    <TabControl>
+        <TabItem Header="Vòng 1 &amp; 2">
+            <DockPanel>
+                <Border DockPanel.Dock="Top" Background="#F8FAFC" Padding="12,16,12,8">
+                    <WrapPanel VerticalAlignment="Center" ItemHeight="38" ItemWidth="Auto" Orientation="Horizontal" Margin="0">
+                        <TextBlock Text="Chọn file:" VerticalAlignment="Center" FontSize="16" Margin="0,0,8,0"/>
+                        <ComboBox x:Name="FileCombo"
+                                  Width="260"
+                                  DisplayMemberPath="DisplayName"
+                                  SelectedValuePath="FullPath"
+                                  Margin="0,0,24,0"
+                                  VerticalAlignment="Center"/>
 
-                <Button x:Name="BtnSave" Content="Lưu thay đổi" Style="{StaticResource ToolbarButton}" Background="{StaticResource Accent}" Foreground="White" Margin="0,0,8,0"/>
-                <Button x:Name="BtnAdd" Content="Thêm câu hỏi" Style="{StaticResource ToolbarButton}"/>
-                <Button x:Name="BtnCancelNew" Content="Hủy thêm" Style="{StaticResource ToolbarButton}"/>
-                <Button x:Name="BtnSelectAll" Content="Chọn tất cả" Style="{StaticResource ToolbarButton}"/>
-                <Button x:Name="BtnDelete" Content="Xóa đã chọn" Style="{StaticResource ToolbarButton}"/>
-            </WrapPanel>
-        </Border>
+                        <Button x:Name="BtnSave" Content="Lưu thay đổi" Style="{StaticResource ToolbarButton}" Background="{StaticResource Accent}" Foreground="White" Margin="0,0,8,0"/>
+                        <Button x:Name="BtnAdd" Content="Thêm câu hỏi" Style="{StaticResource ToolbarButton}"/>
+                        <Button x:Name="BtnCancelNew" Content="Hủy thêm" Style="{StaticResource ToolbarButton}"/>
+                        <Button x:Name="BtnSelectAll" Content="Chọn tất cả" Style="{StaticResource ToolbarButton}"/>
+                        <Button x:Name="BtnDelete" Content="Xóa đã chọn" Style="{StaticResource ToolbarButton}"/>
+                    </WrapPanel>
+                </Border>
+                <Border Style="{StaticResource Card}">
+                    <DataGrid x:Name="Grid"
+                              AutoGenerateColumns="False"
+                              CanUserAddRows="False"
+                              CanUserDeleteRows="False"
+                              IsReadOnly="False"
+                              SelectionMode="Extended"
+                              SelectionUnit="FullRow"
+                              HeadersVisibility="Column"
+                              GridLinesVisibility="Horizontal"
+                              RowHeaderWidth="0"
+                              FontSize="15"
+                              RowHeight="38"
+                              ColumnHeaderHeight="40"
+                              ItemsSource="{Binding RelativeSource={RelativeSource AncestorType=Window}, Path=Rows}">
+                        <DataGrid.Resources>
+                            <Style TargetType="DataGridCell">
+                                <Setter Property="Padding" Value="10,6"/>
+                            </Style>
+                            <Style TargetType="DataGridColumnHeader">
+                                <Setter Property="FontSize" Value="15"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                            </Style>
+                        </DataGrid.Resources>
 
-        <Border Style="{StaticResource Card}">
-            <DataGrid x:Name="Grid"
-                      AutoGenerateColumns="False"
-                      CanUserAddRows="False"
-                      CanUserDeleteRows="False"
-                      IsReadOnly="False"
-                      SelectionMode="Extended"
-                      SelectionUnit="FullRow"
-                      HeadersVisibility="Column"
-                      GridLinesVisibility="Horizontal"
-                      RowHeaderWidth="0"
-                      FontSize="15"
-                      RowHeight="38"
-                      ColumnHeaderHeight="40"
-                      ItemsSource="{Binding RelativeSource={RelativeSource AncestorType=Window}, Path=Rows}">
-                <DataGrid.Resources>
-                    <Style TargetType="DataGridCell">
-                        <Setter Property="Padding" Value="10,6"/>
-                    </Style>
-                    <Style TargetType="DataGridColumnHeader">
-                        <Setter Property="FontSize" Value="15"/>
-                        <Setter Property="FontWeight" Value="SemiBold"/>
-                        <Setter Property="HorizontalContentAlignment" Value="Center"/>
-                    </Style>
-                </DataGrid.Resources>
+                        <DataGrid.RowStyle>
+                            <Style TargetType="DataGridRow">
+                                <Setter Property="ToolTip" Value="{Binding ErrorDetail}"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding HasError}" Value="True">
+                                        <Setter Property="Background" Value="#FFFDE8E8"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </DataGrid.RowStyle>
 
-                <DataGrid.RowStyle>
-                    <Style TargetType="DataGridRow">
-                        <Setter Property="ToolTip" Value="{Binding ErrorDetail}"/>
-                        <Style.Triggers>
-                            <DataTrigger Binding="{Binding HasError}" Value="True">
-                                <Setter Property="Background" Value="#FFFDE8E8"/>
-                            </DataTrigger>
-                        </Style.Triggers>
-                    </Style>
-                </DataGrid.RowStyle>
+                        <DataGrid.Columns>
+                            <DataGridTemplateColumn Header="Chọn" Width="70">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <CheckBox HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center"
+                                                  IsChecked="{Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
 
-                <DataGrid.Columns>
-                    <DataGridTemplateColumn Header="Chọn" Width="70">
-                        <DataGridTemplateColumn.CellTemplate>
-                            <DataTemplate>
-                                <CheckBox HorizontalAlignment="Center"
-                                          VerticalAlignment="Center"
-                                          IsChecked="{Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
-                            </DataTemplate>
-                        </DataGridTemplateColumn.CellTemplate>
-                    </DataGridTemplateColumn>
+                            <DataGridTextColumn Header="Câu hỏi" Width="2.5*"
+                                                Binding="{Binding QuestionText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
 
-                    <DataGridTextColumn Header="Câu hỏi" Width="2.5*"
-                                        Binding="{Binding QuestionText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                            <DataGridTextColumn Header="Lựa chọn 1" Width="*"
+                                                Binding="{Binding Option1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                            <DataGridTextColumn Header="Lựa chọn 2" Width="*"
+                                                Binding="{Binding Option2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                            <DataGridTextColumn Header="Lựa chọn 3" Width="*"
+                                                Binding="{Binding Option3, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                            <DataGridTextColumn Header="Lựa chọn 4" Width="*"
+                                                Binding="{Binding Option4, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
 
-                    <DataGridTextColumn Header="Lựa chọn 1" Width="*"
-                                        Binding="{Binding Option1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
-                    <DataGridTextColumn Header="Lựa chọn 2" Width="*"
-                                        Binding="{Binding Option2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
-                    <DataGridTextColumn Header="Lựa chọn 3" Width="*"
-                                        Binding="{Binding Option3, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
-                    <DataGridTextColumn Header="Lựa chọn 4" Width="*"
-                                        Binding="{Binding Option4, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                            <DataGridComboBoxColumn Header="Đáp án đúng"
+                                                    Width="140"
+                                                    ItemsSource="{StaticResource AnswerIndexChoices}"
+                                                    SelectedItemBinding="{Binding AnswerIndex, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
 
-                    <DataGridComboBoxColumn Header="Đáp án đúng"
-                                            Width="140"
-                                            ItemsSource="{StaticResource AnswerIndexChoices}"
-                                            SelectedItemBinding="{Binding AnswerIndex, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                            <DataGridTextColumn Header="Đáp án" Width="1.2*"
+                                                Binding="{Binding AnswerText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
 
-                    <DataGridTextColumn Header="Đáp án" Width="1.2*"
-                                        Binding="{Binding AnswerText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                            <DataGridTextColumn Header="Gợi ý" Width="1.5*"
+                                                Binding="{Binding Tips, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Border>
+            </DockPanel>
+        </TabItem>
+        <TabItem Header="Vòng 3">
+            <DockPanel>
+                <Border DockPanel.Dock="Top" Background="#F8FAFC" Padding="12,16,12,8">
+                    <WrapPanel VerticalAlignment="Center" ItemHeight="38" ItemWidth="Auto" Orientation="Horizontal" Margin="0">
+                        <TextBlock Text="Chọn file vòng 3:" VerticalAlignment="Center" FontSize="16" Margin="0,0,8,0"/>
+                        <ComboBox x:Name="FileComboV3"
+                                  Width="260"
+                                  DisplayMemberPath="DisplayName"
+                                  SelectedValuePath="FullPath"
+                                  Margin="0,0,24,0"
+                                  VerticalAlignment="Center"/>
+                        <Button x:Name="BtnSaveV3" Content="Lưu thay đổi" Style="{StaticResource ToolbarButton}" Background="{StaticResource Accent}" Foreground="White" Margin="0,0,8,0"/>
+                        <Button x:Name="BtnAddV3" Content="Thêm câu hỏi" Style="{StaticResource ToolbarButton}"/>
+                        <Button x:Name="BtnCancelNewV3" Content="Hủy thêm" Style="{StaticResource ToolbarButton}"/>
+                        <Button x:Name="BtnSelectAllV3" Content="Chọn tất cả" Style="{StaticResource ToolbarButton}"/>
+                        <Button x:Name="BtnDeleteV3" Content="Xóa đã chọn" Style="{StaticResource ToolbarButton}"/>
+                    </WrapPanel>
+                </Border>
+                <Border Style="{StaticResource Card}">
+                    <DataGrid x:Name="GridV3"
+                              AutoGenerateColumns="False"
+                              CanUserAddRows="False"
+                              CanUserDeleteRows="False"
+                              IsReadOnly="False"
+                              SelectionMode="Extended"
+                              SelectionUnit="FullRow"
+                              HeadersVisibility="Column"
+                              GridLinesVisibility="Horizontal"
+                              RowHeaderWidth="0"
+                              FontSize="15"
+                              RowHeight="38"
+                              ColumnHeaderHeight="40"
+                              ItemsSource="{Binding RelativeSource={RelativeSource AncestorType=Window}, Path=Vong3Rows}">
+                        <DataGrid.Resources>
+                            <Style TargetType="DataGridCell">
+                                <Setter Property="Padding" Value="10,6"/>
+                            </Style>
+                            <Style TargetType="DataGridColumnHeader">
+                                <Setter Property="FontSize" Value="15"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                            </Style>
+                        </DataGrid.Resources>
 
-                    <DataGridTextColumn Header="Gợi ý" Width="1.5*"
-                                        Binding="{Binding Tips, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
-                </DataGrid.Columns>
-            </DataGrid>
-        </Border>
-    </DockPanel>
+                        <DataGrid.RowStyle>
+                            <Style TargetType="DataGridRow">
+                                <Setter Property="ToolTip" Value="{Binding ErrorDetail}"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding HasError}" Value="True">
+                                        <Setter Property="Background" Value="#FFFDE8E8"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </DataGrid.RowStyle>
+                        <DataGrid.Columns>
+                            <DataGridTemplateColumn Header="Chọn" Width="70">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <CheckBox HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center"
+                                                  IsChecked="{Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTextColumn Header="Đáp án" Width="2.5*"
+                                                Binding="{Binding Answer, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Border>
+            </DockPanel>
+        </TabItem>
+    </TabControl>
 </Window>

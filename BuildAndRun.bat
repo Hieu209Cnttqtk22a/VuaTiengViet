@@ -11,7 +11,20 @@ echo.
 REM Change to script directory
 cd /d "%~dp0"
 
-echo [1/3] Cleaning previous build...
+echo [1/4] Closing running instances...
+REM Kill all VuaTiengViet.exe processes if running
+tasklist /FI "IMAGENAME eq VuaTiengViet.exe" 2>NUL | find /I /N "VuaTiengViet.exe">NUL
+if %ERRORLEVEL% EQU 0 (
+    echo       Found running instances, closing...
+    taskkill /F /IM VuaTiengViet.exe >NUL 2>&1
+    timeout /t 1 /nobreak >nul
+    echo       Done.
+) else (
+    echo       No running instances found.
+)
+echo.
+
+echo [2/4] Cleaning previous build...
 dotnet clean VuaTiengViet.sln --configuration Release --nologo --verbosity quiet
 if %ERRORLEVEL% NEQ 0 (
     echo ERROR: Clean failed!
@@ -21,7 +34,7 @@ if %ERRORLEVEL% NEQ 0 (
 echo       Done.
 echo.
 
-echo [2/3] Building project...
+echo [3/4] Building project...
 dotnet build VuaTiengViet.sln --configuration Release --nologo --verbosity minimal
 if %ERRORLEVEL% NEQ 0 (
     echo ERROR: Build failed!
@@ -31,7 +44,7 @@ if %ERRORLEVEL% NEQ 0 (
 echo       Done.
 echo.
 
-echo [3/3] Running VuaTiengViet...
+echo [4/4] Running VuaTiengViet...
 echo ========================================
 echo.
 
